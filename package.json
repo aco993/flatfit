@@ -19,7 +19,7 @@
     "format": "biome check --write ."
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.7.0",
+    "@anthropic-ai/sdk": "^1.14.0",
     "lz-string": "^1.5.0",
     "oidn-webgpu": "^0.6.0",
     "three": "^0.187.0",
