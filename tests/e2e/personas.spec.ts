@@ -293,11 +293,13 @@ test.describe('Emir · Sarajevo, 9,000 KM to spend, no measurements yet', () => 
     await page.goto('./#c=ba&l=bs');
     await ready(page);
     const start = num(await total(page));
-    await page.getByLabel('Budžet').fill('9000');
+    // 9,000 KM, or more once prices rise above it: the budget has to buy more than the look the page opens with
+    const budget = Math.max(9000, Math.ceil((start + 1000) / 500) * 500);
+    await page.getByLabel('Budžet').fill(String(budget));
     await page.getByRole('button', { name: 'Opremi za ovoliko' }).click();
-    await expect(page.locator('#summary')).toContainText('do 9.000');
+    await expect(page.locator('#summary')).toContainText(`do ${budget.toLocaleString('de-DE')}`);
     const spent = num(await total(page));
-    expect(spent).toBeLessThanOrEqual(9000);
+    expect(spent).toBeLessThanOrEqual(budget);
     expect(spent).toBeGreaterThan(start);
     await expect(page.getByTestId('issues').locator('li.hard')).toHaveCount(0);
     // delivery is shown store by store (JYSK free above 600 KM, Technoshop 10 KM)
