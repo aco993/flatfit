@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 // Builds src/data/catalogs/<country>.json from IKEA's public search endpoint and product pages.
-// Usage: node scripts/ikea-catalog.mjs de   (or: at, hr)
+// Usage: node scripts/ikea-catalog.mjs de   (or: at, hr, rs)
+// Serbia's catalogue has other stores and hand-picked IKEA pieces too: there the IKEA pieces found are added to it
+// (a piece already in it keeps its id, so saved choices stay valid) and nothing else is taken out.
 // Prices, sizes and colours come from the live pages; run it again whenever prices change.
 import { writeFile, readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
@@ -8,12 +10,18 @@ import path from 'node:path';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const country = process.argv[2] || 'de';
-const MARKETS = { de: { loc: 'de/de', lang: 'de' }, at: { loc: 'at/de', lang: 'de' }, hr: { loc: 'hr/hr', lang: 'hr' } };
+const MARKETS = {
+  de: { loc: 'de/de', lang: 'de' },
+  at: { loc: 'at/de', lang: 'de' },
+  hr: { loc: 'hr/hr', lang: 'hr' },
+  rs: { loc: 'rs/sr', lang: 'sr', store: 'ik', currency: 'RSD', merge: true },
+};
 if (!MARKETS[country]) {
   console.error('unknown country', country);
   process.exit(1);
 }
 const { loc, lang } = MARKETS[country];
+const STORE = MARKETS[country].store || 'ikea';
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36';
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -49,6 +57,48 @@ const QUERIES = {
     curtains: { q: 'Gardinen 1 Paar', type: /Gardinen|Vorhänge/i, keep: 4 },
     rods: { q: 'Gardinenstangenset', type: /Gardinenstange/i, keep: 3 },
     pendant: { q: 'Hängeleuchte', type: /Hängeleuchte$/i, not: /schirm/i, keep: 4 },
+  },
+  sr: {
+    kitchen: { q: 'KNOXHULT kuhinja', type: /^(Kuhinja|Ugaona kuhinja)$/i, keep: 4, wMax: 260 },
+    sink: { q: 'ugradna sudopera', type: /^Sud\. (koja se )?mont/i, keep: 3 },
+    faucet: { q: 'kuhinjska slavina', type: /^(Kuh|Kuhinjska|Jednoručna komb\.kuhinjska)/i, not: /kuhinja s/i, keep: 3 },
+    hob: { q: 'indukciona ploča', type: /^Indukciona ploča$/i, keep: 3 },
+    oven: { q: 'rerna', type: /^(Rerna s ventilatorom|Rerna|Ugradna rerna s vrelim vazduhom)$/i, keep: 3 },
+    hood: { q: 'aspirator', type: /^(Zidni|Ugradni) aspirator$/i, keep: 3 },
+    // a full-size fridge that stands on its own: no minibar, nothing built in
+    fridge: { q: 'frižider', type: /^(Frižider\/zamrzivač|Frižider|Frižider s komorom)$/i, not: /ugrađ/i, hMin: 120, keep: 3 },
+    table: { q: 'trpezarijski sto', type: /^(Sto|Produživi sto|Trpezarijski sto|Sto i 4 stolice)$/i, keep: 6, wMax: 160 },
+    chairs: { q: 'stolica', type: /^Stolica$/i, keep: 6 },
+    sofa: {
+      q: 'trosed ležaj',
+      type: /^(Trosed ležaj|Sofa trosed|Trosed ležaj s lenjivcem|Sofa trosed s lenjivcem|Ugaona sofa.*)$/i,
+      not: /navlaka/i,
+      keep: 8,
+      wMax: 260,
+    },
+    armchair: { q: 'fotelja', type: /^Fotelja$/i, keep: 4 },
+    coffee: { q: 'stočić za kafu', type: /^Stočić za kafu$/i, keep: 6 },
+    tvunit: { q: 'TV komoda', type: /^(TV stalaža|TV stalaža s vratima|TV klupa s podokvirom)$/i, keep: 6, wMax: 200 },
+    rug: { q: 'tepih kratak flor', type: /^Tepih, niski flor$/i, keep: 5 },
+    floorlamp: { q: 'podna lampa', type: /^Podna lampa$/i, keep: 3 },
+    bed: { q: 'okvir kreveta 160x200', type: /okvir kreveta/i, not: /navlaka/i, keep: 8, needs160: true },
+    base: { q: 'LURÖY', type: /^Osnova kreveta od letvica$/i, keep: 2 },
+    mattress: {
+      q: 'dušek 160x200',
+      type: /^(Dušek s oprugama u džepu|Dušek od pene|Dušek s oprugama|Hibridni dušek)$/i,
+      keep: 6,
+      needs160: true,
+    },
+    wardrobe: { q: 'garderober', type: /^Garderober/i, not: /otvoren/i, keep: 8, wMax: 200 },
+    night: { q: 'noćni stočić', type: /^Noćni stočić$/i, keep: 6 },
+    lamps: { q: 'stona lampa', type: /^Stona lampa$/i, keep: 3 },
+    washer: { q: 'veš-mašina', type: /^Veš-mašina$/i, keep: 2 },
+    hall: { q: 'cipelarnik', type: /^Cipelarnik/i, keep: 4 },
+    hooks: { q: 'zidni čiviluk', type: /čiviluk|vešalica$/i, not: /dečj|vrata/i, keep: 3 },
+    terrace: { q: 'baštenski sto i 2 stolice', type: /^Sto i 2 (sklopive )?stolice, spolja$/i, keep: 3 },
+    curtains: { q: 'zavese 1 par', type: /^(Zavese|Tanke zavese|Zav\. za zamračivanje prost), 1 par$/i, keep: 4 },
+    rods: { q: 'set garnišni', type: /^Set garnišni$/i, keep: 3 },
+    pendant: { q: 'visilica', type: /^Visilica$/i, keep: 4 },
   },
   hr: {
     kitchen: { q: 'KNOXHULT blok kuhinja', type: /^Blok kuhinja$/i, keep: 4, wMax: 260 },
@@ -103,6 +153,20 @@ const WORDS = {
     worktopIncluded: /arbeitsplatte|knoxhult/i,
     withChairs: /stühle|stuhl/i,
     round: /rund/i,
+  },
+  sr: {
+    accept: 'sr-RS,sr;q=0.9',
+    width: ['Širina', 'Dužina', 'Prečnik', 'Dijagonala ekrana'],
+    depth: ['Dubina', 'Dužina'],
+    height: ['Visina', 'Maks. visina', 'Ukupna visina', 'Visina sa jastucima za leđa', 'Visina uzglavlja', 'Debljina'],
+    len: 'Dužina',
+    wid: 'Širina',
+    dia: 'Prečnik',
+    baseIncluded: /letvic.{0,40}(uključen|u kompletu)|lur[öo]y|lönset|leirsund|lindbåden/i,
+    baseMissing: /letvic.{0,30}(nije uključen|kupuje se posebno|prodaje se posebno)/i,
+    worktopIncluded: /radn.{0,4} ploč|knoxhult/i,
+    withChairs: /stolic/i,
+    round: /okrugl/i,
   },
   hr: {
     accept: 'hr-HR,hr;q=0.9',
@@ -212,6 +276,7 @@ async function slotProducts(slot, cfg) {
     }
     if (['kitchen', 'table', 'coffee', 'sofa', 'bed', 'wardrobe', 'tvunit', 'night', 'hall'].includes(slot) && !w) continue; // the planner needs a size
     if (cfg.wMax && w && w > cfg.wMax) continue;
+    if (cfg.hMin && !(h >= cfg.hMin)) continue;
     const color = (p.colors || []).map(c => c.name).join(' / ') || (p.validDesignText || '').trim();
     const name = `${p.name} ${p.typeName}${p.validDesignText ? ', ' + p.validDesignText : ''}${ref ? ', ' + ref : ''}`
       .replace(/\s+/g, ' ')
@@ -219,15 +284,17 @@ async function slotProducts(slot, cfg) {
     const prod = {
       id: `${country}-ik-${p.itemNoGlobal || p.id}`,
       slot,
-      store: 'ikea',
+      store: STORE,
       name,
       url: p.pipUrl,
       price: p.salesPrice.numeral,
       color,
       hex: p.colors?.[0]?.hex ? '#' + p.colors[0].hex : undefined,
     };
-    const prev = p.salesPrice.previous?.wholeNumber
-      ? parseFloat(p.salesPrice.previous.wholeNumber + '.' + (p.salesPrice.previous.decimals || '0'))
+    // "24.999" in Serbia: the dot groups thousands there, so only the digits count
+    const pv = p.salesPrice.previous;
+    const prev = pv?.wholeNumber
+      ? parseFloat(`${pv.wholeNumber.replace(/\D/g, '')}.${(pv.decimals || '0').replace(/\D/g, '')}`)
       : undefined;
     if (prev && prev > prod.price) {
       prod.regular = prev;
@@ -257,14 +324,18 @@ let extra = [],
 // products and stores that are not IKEA's (estimates and their source) are kept as they are
 try {
   const prev = JSON.parse(await readFile(prevPath, 'utf8'));
-  extra = prev.products.filter(p => p.store !== 'ikea');
-  extraStores = prev.stores.filter(s => s.id !== 'ikea');
+  extra = prev.products.filter(p => p.store !== STORE);
+  extraStores = prev.stores.filter(s => s.id !== STORE);
 } catch {}
 // optional: node scripts/ikea-catalog.mjs de base,bed  -> refresh only these slots
 const only = process.argv[3] ? new Set(process.argv[3].split(',')) : null;
 let kept = [];
 try {
-  kept = only ? JSON.parse(await readFile(prevPath, 'utf8')).products.filter(p => p.store === 'ikea' && !only.has(p.slot)) : [];
+  // (Serbia's pieces are merged into the catalogue below, so the other slots are left alone there anyway)
+  kept =
+    only && !MARKETS[country].merge
+      ? JSON.parse(await readFile(prevPath, 'utf8')).products.filter(p => p.store === STORE && !only.has(p.slot))
+      : [];
 } catch {}
 const products = [...kept];
 for (const [slot, cfg] of Object.entries(Q)) {
@@ -296,6 +367,47 @@ for (let i = products.length - 1; i >= 0; i--) {
   }
 }
 const today = new Date().toISOString().slice(0, 10);
+if (MARKETS[country].merge) {
+  // Serbia: the catalogue as it was, with the IKEA pieces found brought up to date and the new ones added after it.
+  // A piece already in it (by its item number) keeps its id and what was set by hand; only the facts IKEA states
+  // change. A hand-picked piece that was not found this time stays, and the daily price check still covers it.
+  const prev = JSON.parse(await readFile(prevPath, 'utf8'));
+  const itemOf = p => (/-(s?\d{8})\/?$/.exec(p.url || '') || [])[1]?.replace(/^s/, '');
+  const byItem = new Map(prev.products.filter(p => p.store === STORE && itemOf(p)).map(p => [itemOf(p), p]));
+  const seen = new Set(prev.products.map(p => p.id));
+  let added = 0,
+    updated = 0;
+  for (const p of products) {
+    const old = byItem.get(itemOf(p));
+    if (old) {
+      for (const k of ['price', 'regular', 'until', 'w', 'd', 'h']) if (p[k] !== undefined) old[k] = p[k];
+      if (p.regular === undefined) delete old.regular;
+      if (p.until === undefined) delete old.until;
+      old.checked = today;
+      updated++;
+      continue;
+    }
+    p.id = `${STORE}-${itemOf(p) || p.id.replace(/^.*-/, '')}`;
+    if (seen.has(p.id)) continue;
+    seen.add(p.id);
+    p.checked = today;
+    prev.products.push(p);
+    added++;
+  }
+  // a piece this script added earlier (id ik-<item number>) and did not find again has dropped out of IKEA's top
+  // results for its slot, or out of the range: it goes, as in the other countries' weekly rebuild, so the catalogue
+  // does not grow week by week. Hand-picked pieces have names for ids and always stay.
+  const found = new Set(products.map(p => itemOf(p)));
+  const before = prev.products.length;
+  prev.products = prev.products.filter(
+    p => !(p.store === STORE && /^ik-\d{8}$/.test(p.id) && (!only || only.has(p.slot)) && !found.has(itemOf(p))),
+  );
+  if (prev.products.length < before) console.log(`\n${before - prev.products.length} pieces no longer found, taken out`);
+  prev.checked = today;
+  await writeFile(prevPath, `${JSON.stringify(prev, null, 1)}\n`);
+  console.log(`\n${updated} IKEA pieces brought up to date, ${added} new ones added to ${path.relative(ROOT, prevPath)}`);
+  process.exit(0);
+}
 const cat = {
   country,
   currency: 'EUR',

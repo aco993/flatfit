@@ -276,23 +276,65 @@ export function fitIssues(proj: Project, sel: Selection, ix: Index, layout?: Lay
   const m = get(ix, sel, 'mattress');
   if (b && m && b.w && m.w && Math.abs(b.w - (b.w > m.w + 12 ? 10 : 0) - m.w) > 12)
     out.push({ slot: 'mattress', hard: false, code: 'mattressSize', v: { bed: b.w, mattress: m.w } });
+  out.push(...useIssues(sel, ix, pl('wardrobe')?.maxW));
+  return out;
+}
+
+/**
+ * Pieces that fit the room but not the use (soft, "check this"): a TV wider than its bench, a mattress too thin
+ * to sleep on every night, a one-person wardrobe next to a double bed where a wider one would fit. Each is a common
+ * first-flat mistake that the cheapest piece makes.
+ */
+/** codes of these use warnings: fine to place, worth a second look */
+export const USE = new Set(['tvWide', 'thinMattress', 'smallWardrobe']);
+export const THIN_MATTRESS = 15;
+export const WARDROBE_FOR_TWO = 100;
+function useIssues(sel: Selection, ix: Index, wardrobeWall?: number): Issue[] {
+  const out: Issue[] = [];
+  const tv = get(ix, sel, 'tv'),
+    bench = get(ix, sel, 'tvunit');
+  if (tv?.w && bench?.w && tv.w > bench.w + 1)
+    out.push({ slot: 'tvunit', hard: false, code: 'tvWide', v: { tv: Math.round(tv.w), unit: Math.round(bench.w) } });
+  const m = get(ix, sel, 'mattress');
+  if (m?.h && m.h < THIN_MATTRESS) out.push({ slot: 'mattress', hard: false, code: 'thinMattress', v: { have: m.h, need: THIN_MATTRESS } });
+  const w = get(ix, sel, 'wardrobe');
+  // for two: a double mattress (or a double bed when the mattress is not chosen yet)
+  const double = (m?.w ?? get(ix, sel, 'bed')?.w ?? 0) >= 140;
+  if (w?.w && double && w.w < WARDROBE_FOR_TWO && (wardrobeWall ?? 0) * 100 >= WARDROBE_FOR_TWO)
+    out.push({ slot: 'wardrobe', hard: false, code: 'smallWardrobe', v: { have: Math.round(w.w), need: WARDROBE_FOR_TWO } });
   return out;
 }
 
 // ---- automatic proposals ----
 /** How much more a piece without a fit warning may cost before the generator takes the one with the warning. */
 export const SOFT = 2;
+/**
+ * The same for a use warning (thin mattress, small wardrobe): worth avoiding, but less than a tight walkway. On a
+ * cheap piece a factor alone changes nothing (a 20 € TV bench that is too narrow stays cheaper than any wide one),
+ * so the warning also costs half a typical piece of the catalogue.
+ */
+export const SOFT_USE = 1.5;
+export const SOFT_USE_EXTRA = 0.5;
+/** and a tight fit a whole one, so it always weighs more than a use warning */
+export const SOFT_EXTRA = 1;
 
 export function generate(style: Style, proj: Project, ix: Index, today: string): Selection {
   let sel: Selection = {};
   const want = style === 'cheap' ? null : style;
+  const prices = [...ix.byId.values()]
+    .map(p => p.price)
+    .filter(v => v > 0)
+    .sort((a, b) => a - b);
+  const typical = prices[Math.floor(prices.length / 2)] || 0;
   // misfits by weight: hard ones ("does not fit") rule a piece out, soft ones ("measure first", a tight walkway)
   // make it the second choice, so a piece without a warning wins unless it costs over SOFT times as much
   const issueKeys = (sl: Selection) => {
     const hard = new Set<string>(),
-      soft = new Set<string>();
-    for (const i of fitIssues(proj, sl, ix)) if (!/needs/.test(i.code)) (i.hard ? hard : soft).add(i.slot + ':' + i.code);
-    return { hard, soft };
+      soft = new Set<string>(),
+      use = new Set<string>();
+    for (const i of fitIssues(proj, sl, ix))
+      if (!/needs/.test(i.code)) (i.hard ? hard : USE.has(i.code) ? use : soft).add(i.slot + ':' + i.code);
+    return { hard, soft, use };
   };
   const added = (now: Set<string>, before: Set<string>, slot: SlotId) => [...now].some(k => !before.has(k) || k.startsWith(slot + ':'));
   // the cheapest piece in the look for one slot, next to the pieces already in `base`
@@ -304,14 +346,18 @@ export function generate(style: Style, proj: Project, ix: Index, today: string):
       const trial = fixDeps({ ...base, [sd.id]: p.id }, ix);
       const ls = lines(proj, trial, ix, today);
       let sc = total(ls.filter(l => l.slot === sd.id || slotDef(l.slot).dependent));
-      if (want) {
+      // the colour of a mattress or a slatted base is under the sheets: the look does not choose it
+      if (want && sd.id !== 'mattress' && sd.id !== 'base') {
         const f = family(p.hex);
         if (f !== want) sc *= f === '' ? 1.25 : (f === 'warm' && want === 'light') || (f === 'light' && want === 'warm') ? 1.2 : 1.6;
       }
       // a candidate is out if it causes a misfit that was not there before (the fridge can break the kitchen run)
       const now = issueKeys(trial);
       if (added(now.hard, before.hard, sd.id)) sc += 1e9;
-      else if (added(now.soft, before.soft, sd.id)) sc *= SOFT;
+      else {
+        if (added(now.soft, before.soft, sd.id)) sc = sc * SOFT + SOFT_EXTRA * typical;
+        if (added(now.use, before.use, sd.id)) sc = sc * SOFT_USE + SOFT_USE_EXTRA * typical;
+      }
       if (sc < bs) {
         bs = sc;
         best = p;
@@ -326,7 +372,8 @@ export function generate(style: Style, proj: Project, ix: Index, today: string):
   }
   // pieces are picked one after another, so a warning can come from a later piece (the fridge makes the kitchen
   // run too long): pick each piece a warning is about once more, now that the others are known
-  const warned = new Set([...issueKeys(sel).soft].map(k => k.split(':')[0]));
+  const last = issueKeys(sel);
+  const warned = new Set([...last.soft, ...last.use].map(k => k.split(':')[0]));
   for (const sd of slots.filter(sd => warned.has(sd.id))) {
     const base = { ...sel };
     delete base[sd.id];

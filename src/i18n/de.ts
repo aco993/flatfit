@@ -192,6 +192,11 @@ const de: Record<Key, string> = {
   'issue.needsChairs': 'Der Tisch kommt ohne Stühle; bitte welche wählen.',
   'issue.mattressSize': 'Matratzenbreite ({mattress} cm) passt nicht zum Bett ({bed} cm).',
   'issue.soft': 'Knapp, bitte nachmessen: ',
+  'issue.use': 'Lohnt einen zweiten Blick: ',
+  'issue.tvWide': 'Der Fernseher ({tv} cm) ist breiter als sein Lowboard ({unit} cm).',
+  'issue.thinMattress': 'Die Matratze ist {have} cm dick; zum täglichen Schlafen besser {need} cm oder mehr.',
+  'issue.smallWardrobe':
+    'Ein Schrank mit {have} cm ist klein für zwei (üblich sind {need} cm oder mehr); ein breiterer kann den Durchgang verengen.',
   'issue.hard': 'Passt nicht: ',
   'issue.outside': 'Steht außerhalb der Wohnung oder in einer Wand.',
   'issue.overlap': 'Ragt {over} cm hinein in: {other}.',

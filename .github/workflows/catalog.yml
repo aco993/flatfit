@@ -2,7 +2,9 @@ name: Refresh catalogues
 
 # Prices change, sales start and end. Every morning each price in every catalogue is re-checked on the
 # store's own page (prices only, so product ids and saved choices stay valid). On Mondays the IKEA
-# catalogues (DE, AT, HR) are rebuilt from the live pages as well, which brings in new products.
+# catalogues (DE, AT, HR) are rebuilt from the live pages as well, and Serbia's catalogue gets IKEA's new pieces,
+# which brings in new products. To get all of that on any other day: Actions → Refresh catalogues → Run workflow,
+# with "Also look for new products" ticked.
 # The unit tests validate the new data; if they pass, the data is committed straight to main ("git scraping":
 # the history of every price stays in the repository) and the site is redeployed. The app's "Refresh prices"
 # button also reads these files from main, so an open page can pick up today's prices without a reload.
@@ -12,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       rebuild:
-        description: 'Also rebuild the IKEA catalogues (new products)'
+        description: 'Also look for new products (IKEA DE, AT, HR, RS)'
         type: boolean
         default: false
 
@@ -34,12 +36,13 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
-      - name: Rebuild IKEA catalogues (Mondays, or when asked)
+      - name: Rebuild IKEA catalogues and add new pieces in Serbia (Mondays, or when asked)
         run: |
           if [ "$(date -u +%u)" = "1" ] || [ "${{ inputs.rebuild }}" = "true" ]; then
             node scripts/ikea-catalog.mjs de
             node scripts/ikea-catalog.mjs at
             node scripts/ikea-catalog.mjs hr
+            node scripts/ikea-catalog.mjs rs
           fi
       - name: Re-check every price
         run: |

@@ -23,6 +23,7 @@ import {
   lines,
   total,
   unitsNeeded,
+  USE,
 } from '../../src/domain/selection';
 
 const ixRS = indexCatalog(rs as Catalog),
@@ -126,10 +127,40 @@ describe('generated proposals', () => {
       expect(soft(DEMO, generate(st, DEMO, ixAT, TODAY), ixAT), st).not.toContain('wardrobe:passage');
   });
   it('keeps a warning only where no piece avoids it, and says so', () => {
+    const sel = generate('cheap', DEMO, ixBA, TODAY);
+    expect(soft(DEMO, sel, ixBA)).toContain('wardrobe:passage');
+    // with this bed, every wardrobe in the Bosnian catalogue leaves less than 60 cm in the demo bedroom
+    for (const w of ixBA.bySlot.get('wardrobe')!) expect(soft(DEMO, { ...sel, wardrobe: w.id }, ixBA), w.id).toContain('wardrobe:passage');
+    // since Serbia has IKEA's whole range, a narrow wardrobe there leaves room in front of the bed
+    expect(soft(DEMO, generate('cheap', DEMO, ixRS, TODAY), ixRS)).not.toContain('wardrobe:passage');
+  });
+  it('warns about pieces that fit the room but not the use, and the proposal avoids them', () => {
     const sel = generate('cheap', DEMO, ixRS, TODAY);
-    expect(soft(DEMO, sel, ixRS)).toContain('wardrobe:passage');
-    // with this bed, every wardrobe sold in Serbia leaves less than 60 cm in the demo bedroom
-    for (const w of ixRS.bySlot.get('wardrobe')!) expect(soft(DEMO, { ...sel, wardrobe: w.id }, ixRS), w.id).toContain('wardrobe:passage');
+    const use = (s: typeof sel) => fitIssues(DEMO, s, ixRS).filter(i => USE.has(i.code));
+    // a 90 cm bench under a 43" TV, a 10 cm foam mattress, a 79 cm wardrobe for two
+    const bench = ixRS.bySlot.get('tvunit')!.find(p => p.w === 90)!,
+      tv = ixRS.bySlot.get('tv')!.find(p => (p.w || 0) > 95)!,
+      thin = ixRS.bySlot.get('mattress')!.find(p => (p.h || 99) < 15)!,
+      small = ixRS.bySlot.get('wardrobe')!.find(p => (p.w || 999) < 80)!;
+    const bad = use({ ...sel, tvunit: bench.id, tv: tv.id, mattress: thin.id, wardrobe: small.id }).map(i => i.slot + ':' + i.code);
+    expect(bad).toEqual(expect.arrayContaining(['tvunit:tvWide', 'mattress:thinMattress', 'wardrobe:smallWardrobe']));
+    // no proposal goes for a bench narrower than its TV or a mattress too thin to sleep on; a small wardrobe only
+    // where a wider one would make the walkway in front of the bed tight (the demo bedroom is 3.2 m deep)
+    for (const st of ['cheap', 'light', 'warm', 'dark', 'color'] as const) {
+      const s = generate(st, DEMO, ixRS, TODAY);
+      expect(
+        use(s)
+          .map(i => i.slot + ':' + i.code)
+          .filter(k => k !== 'wardrobe:smallWardrobe'),
+        st,
+      ).toEqual([]);
+      if (use(s).some(i => i.code === 'smallWardrobe'))
+        for (const w of ixRS.bySlot.get('wardrobe')!.filter(p => (p.w || 0) >= 100))
+          expect(
+            fitIssues(DEMO, { ...s, wardrobe: w.id }, ixRS).some(i => !USE.has(i.code) && i.slot === 'wardrobe'),
+            `${st} ${w.id}`,
+          ).toBe(true);
+    }
   });
   it('"dark" prefers dark colours more often than "light"', () => {
     const dark = generate('dark', DEMO, ixRS, TODAY),
@@ -226,7 +257,10 @@ describe('wardrobe and bed in a bedroom that is wide but not deep', () => {
   ] as const)
     it(`${name}: leaves at least 60 cm in front of the wardrobe, with the bed and both bedside tables in place`, () => {
       const sel = generate('light', flat, ix, TODAY);
-      const issues = fitIssues(flat, sel, ix).filter(i => i.slot === 'wardrobe' || i.slot === 'bed' || i.slot === 'night');
+      // (a use warning such as a small wardrobe is not about fitting the room)
+      const issues = fitIssues(flat, sel, ix).filter(
+        i => (i.slot === 'wardrobe' || i.slot === 'bed' || i.slot === 'night') && !USE.has(i.code),
+      );
       expect(issues.map(i => i.slot + ':' + i.code)).toEqual([]);
       const D = (s: SlotId) => dimsOf(sel[s] ? ix.byId.get(sel[s]!) : undefined, s);
       const w = autoLayout(flat, D).placements.find(p => p.slot === 'wardrobe');

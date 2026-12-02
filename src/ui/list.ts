@@ -6,7 +6,7 @@ import { GROUPS, activeSlots, slotDef } from '../domain/slots';
 import { deliveryFor } from '../domain/delivery';
 import { assemblyFor } from '../domain/assembly';
 import { ASSEMBLY } from '../data/assembly';
-import { effectivePrice, fitIssues, lines, total, type Issue, type Line } from '../domain/selection';
+import { effectivePrice, fitIssues, lines, total, USE, type Issue, type Line } from '../domain/selection';
 import type { PriceStats } from '../domain/history';
 import type { App } from './app';
 import { $, esc } from './dom';
@@ -115,7 +115,7 @@ function slotHtml(app: App, slot: SlotId, l: Line, iss: Issue[]) {
       <label for="sel-${slot}"><span>${esc(t(('slot.' + slot) as Key))}</span>${price}</label>
       <select id="sel-${slot}" data-slot="${slot}">${options}</select>
       ${meta}
-      ${iss.map(i => `<p class="issue ${i.hard ? 'hard' : 'soft'}">${esc((i.hard ? t('issue.hard') : t('issue.soft')) + issueText(i))}</p>`).join('')}
+      ${iss.map(i => `<p class="issue ${i.hard ? 'hard' : 'soft'}">${esc((i.hard ? t('issue.hard') : USE.has(i.code) ? t('issue.use') : t('issue.soft')) + issueText(i))}</p>`).join('')}
     </div>`;
 }
 
