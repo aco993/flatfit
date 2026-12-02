@@ -276,6 +276,25 @@ for (const [slot, cfg] of Object.entries(Q)) {
     console.warn(' skipped', e.message);
   }
 }
+// IKEA's product data sometimes comes without a measure for a day (on 30 November a few pieces had no height,
+// and the tests stopped the whole daily price update). A piece we already know keeps the size it had; a new one
+// without a full size is left out until it has one: the planner and the 3D view need all three.
+const STANDS = ['sofa', 'bed', 'wardrobe', 'tvunit', 'kitchen', 'table', 'coffee', 'night', 'hall', 'washer', 'fridge'];
+let before = new Map();
+try {
+  before = new Map(JSON.parse(await readFile(prevPath, 'utf8')).products.map(p => [p.id, p]));
+} catch {}
+for (let i = products.length - 1; i >= 0; i--) {
+  const p = products[i];
+  if (!STANDS.includes(p.slot)) continue;
+  const o = before.get(p.id);
+  for (const k of ['w', 'd', 'h']) if (p[k] == null && o?.[k] != null) p[k] = o[k];
+  if (p.w == null || p.h == null || (p.d == null && !p.round)) {
+    console.warn(`
+  left out ${p.id} (${p.name.slice(0, 50)}): no ${['w', 'd', 'h'].filter(k => p[k] == null).join(', ')}`);
+    products.splice(i, 1);
+  }
+}
 const today = new Date().toISOString().slice(0, 10);
 const cat = {
   country,

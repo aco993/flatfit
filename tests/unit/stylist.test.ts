@@ -122,6 +122,14 @@ describe('AI stylist as a conversation', () => {
     expect(diff.map(d => d.slot)).toEqual(['sofa']);
     expect(r.sel.sofa).not.toBe(first.sel.sofa);
   });
+  it('does not bring back a piece the budget left out, when the follow-up names another one', () => {
+    // the first wish wanted a TV but the budget cut it; the model repeats "include tv" with "another coffee table"
+    const noTv = { ...first.sel };
+    delete noTv.tv;
+    const r = applyBrief(brief({ include: ['tv'], exclude: ['hooks'], only: ['coffee'], direction: 'other' }), DEMO, ix, TODAY, noTv);
+    expect(r.sel.tv).toBeUndefined();
+    expect(changes(noTv, r.sel, ix).map(d => d.slot)).toEqual(['coffee']);
+  });
   it('finds a cheaper one when asked, and leaves it as it is when there is none', () => {
     const tvs = ix.bySlot
       .get('tv')!

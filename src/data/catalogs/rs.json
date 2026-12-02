@@ -1,7 +1,7 @@
 {
  "country": "rs",
  "currency": "RSD",
- "checked": "2026-11-26",
+ "checked": "2026-12-01",
  "stores": [
   {
    "id": "fi",
@@ -58,7 +58,7 @@
    "w": 190,
    "d": 83,
    "h": 91,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-quatro",
@@ -72,7 +72,7 @@
    "w": 200,
    "d": 88,
    "h": 77,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-enco",
@@ -80,13 +80,14 @@
    "store": "fi",
    "name": "Ležaj ENCO, svijetlosiva (na razvlačenje)",
    "url": "https://formaideale.rs/artikal/lezaj-enco-2",
-   "price": 52488,
+   "price": 38411,
    "color": "svetlosiva",
    "hex": "#c6c5c1",
    "w": 220,
    "d": 88,
    "h": 77,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 52488
   },
   {
    "id": "fi-mirello",
@@ -94,14 +95,13 @@
    "store": "fi",
    "name": "Ležaj MIRELLO, plava (na razvlačenje)",
    "url": "https://formaideale.rs/artikal/lezaj-mirello",
-   "price": 41042,
+   "price": 52488,
    "color": "tamnoplava",
    "hex": "#2f3f5c",
    "w": 198,
    "d": 95,
    "h": 78,
-   "checked": "2026-11-26",
-   "regular": 52488
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-luella",
@@ -109,14 +109,15 @@
    "store": "fi",
    "name": "Ugaona garnitura LUELLA, svijetlozelena",
    "url": "https://formaideale.rs/artikal/ugaona-garnitura-luella",
-   "price": 52488,
+   "price": 38937,
    "color": "svetlo zelena",
    "hex": "#9fbb9a",
    "w": 202,
    "d": 152,
    "h": 80,
    "corner": true,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 52488
   },
   {
    "id": "les-krem",
@@ -175,7 +176,7 @@
    "w": 200,
    "d": 95,
    "h": 90,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "ik-alvdalen",
@@ -189,7 +190,7 @@
    "w": 194,
    "d": 82,
    "h": 81,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "ik-friheten",
@@ -203,7 +204,7 @@
    "w": 225,
    "d": 105,
    "h": 83,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-teddy",
@@ -211,13 +212,14 @@
    "store": "fi",
    "name": "Fotelja TEDDY, siva / crna",
    "url": "https://formaideale.rs/artikal/fotelja-teddy",
-   "price": 12488,
+   "price": 7358,
    "color": "siva",
    "hex": "#9a9b9c",
    "w": 57.5,
    "d": 57,
    "h": 69,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 12488
   },
   {
    "id": "fi-zora",
@@ -231,7 +233,7 @@
    "w": 59,
    "d": 64,
    "h": 83,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "les-fot",
@@ -261,7 +263,7 @@
    "w": 110,
    "d": 60,
    "h": 44,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-clent",
@@ -275,7 +277,7 @@
    "w": 90,
    "d": 49.5,
    "h": 45.5,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-seaford",
@@ -290,7 +292,7 @@
    "w": 80,
    "d": 80,
    "h": 45,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-belfort-k",
@@ -298,14 +300,15 @@
    "store": "fi",
    "name": "Klub sto BELFORT, artisan hrast / kašmir",
    "url": "https://formaideale.rs/artikal/klub-sto-belfort",
-   "price": 9988,
+   "price": 7358,
    "color": "artisan hrast, kašmir",
    "hex": "#c9a679",
    "hex2": "#d8ccb9",
    "w": 101,
    "d": 54.5,
    "h": 46,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 9988
   },
   {
    "id": "ik-lack",
@@ -319,7 +322,7 @@
    "w": 90,
    "d": 55,
    "h": 45,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "ik-vittsjo",
@@ -334,7 +337,7 @@
    "d": 75,
    "h": 40,
    "round": true,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "les-xora-k",
@@ -358,14 +361,15 @@
    "store": "fi",
    "name": "TV polica REMO, artisan hrast / bijela",
    "url": "https://formaideale.rs/artikal/tv-polica-remo",
-   "price": 14987,
+   "price": 10516,
    "color": "artisan hrast, bela",
    "hex": "#c9a679",
    "hex2": "#f2f1ec",
    "w": 162,
    "d": 41.5,
    "h": 43.5,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 14987
   },
   {
    "id": "fi-essex",
@@ -373,14 +377,15 @@
    "store": "fi",
    "name": "TV polica ESSEX 154, artisan hrast / kašmir",
    "url": "https://formaideale.rs/artikal/tv-polica-essex-tv-154-3k2v",
-   "price": 13737,
+   "price": 10516,
    "color": "artisan hrast, kašmir",
    "hex": "#c9a679",
    "hex2": "#d8ccb9",
    "w": 154,
    "d": 41.5,
    "h": 50.5,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 13737
   },
   {
    "id": "fi-laval",
@@ -395,7 +400,7 @@
    "w": 131.5,
    "d": 40,
    "h": 52,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-valencia",
@@ -410,7 +415,7 @@
    "w": 147,
    "d": 41,
    "h": 47.5,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "ik-kallax",
@@ -424,7 +429,7 @@
    "w": 147,
    "d": 39,
    "h": 78,
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "regular": 11999,
    "until": "2027-03-03"
   },
@@ -470,7 +475,7 @@
    "w": 159.6,
    "d": 34.8,
    "h": 49.7,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-sam43",
@@ -478,14 +483,15 @@
    "store": "fi",
    "name": "SAMSUNG TV 43\" UE43U8072",
    "url": "https://formaideale.rs/artikal/samsung-tv-ue43u8072fuxxh",
-   "price": 43738,
+   "price": 31568,
    "color": "crna",
    "hex": "#1d1e20",
    "w": 96.5,
    "d": 8,
    "h": 56,
-   "checked": "2026-11-26",
-   "model": "UE43U8072"
+   "checked": "2026-12-01",
+   "model": "UE43U8072",
+   "regular": 43738
   },
   {
    "id": "fi-his43",
@@ -499,7 +505,7 @@
    "w": 96.5,
    "d": 8,
    "h": 56,
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "model": "43E6ST"
   },
   {
@@ -514,7 +520,7 @@
    "w": 122.5,
    "d": 8,
    "h": 71,
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "model": "55E6ST"
   },
   {
@@ -529,7 +535,7 @@
    "w": 140,
    "d": 200,
    "storeOnly": true,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "jysk-lingon-p",
@@ -543,7 +549,7 @@
    "w": 140,
    "d": 200,
    "storeOnly": true,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "jysk-storrapp",
@@ -551,15 +557,13 @@
    "store": "jysk",
    "name": "Tepih STORRAPP 140×200, antracit siva",
    "url": "https://jysk.rs/pokucstvo/tepisi/unutrasnji-i-spoljasnji-tepisi/tepih-storrapp-140x200-antracit-siva",
-   "price": 8000,
+   "price": 12999,
    "color": "antracit",
    "hex": "#3d4044",
    "w": 140,
    "d": 200,
-   "regular": 11999,
    "storeOnly": true,
-   "checked": "2026-11-26",
-   "until": "2026-11-29"
+   "checked": "2026-12-01"
   },
   {
    "id": "jysk-balsatre",
@@ -567,15 +571,13 @@
    "store": "jysk",
    "name": "Tepih BALSATRE 160×230, siva / bijela",
    "url": "https://jysk.rs/pokucstvo/tepisi/unutrasnji-i-spoljasnji-tepisi/tepih-balsatre-160x230-siva-bela",
-   "price": 8000,
+   "price": 10999,
    "color": "svetlosiva",
    "hex": "#c6c5c1",
    "w": 160,
    "d": 230,
-   "regular": 9999,
    "storeOnly": true,
-   "checked": "2026-11-26",
-   "until": "2026-11-29"
+   "checked": "2026-12-01"
   },
   {
    "id": "moe-selma",
@@ -616,7 +618,7 @@
    "w": 120,
    "d": 75,
    "h": 75,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-domus",
@@ -624,14 +626,15 @@
    "store": "fi",
    "name": "Trpezarijski sto DOMUS 135×80, bijela / sonoma",
    "url": "https://formaideale.rs/artikal/trpezarijski-sto-domus-135x80",
-   "price": 9987,
+   "price": 7358,
    "color": "bela, sonoma",
    "hex": "#f2f1ec",
    "hex2": "#d0b48a",
    "w": 135,
    "d": 80.5,
    "h": 74.5,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 9987
   },
   {
    "id": "fi-adrian",
@@ -646,7 +649,7 @@
    "w": 80,
    "d": 80,
    "h": 76,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-coburg",
@@ -654,14 +657,15 @@
    "store": "fi",
    "name": "Sto COBURG 80+40×80, artisan hrast / crna (razvlači se)",
    "url": "https://formaideale.rs/artikal/trpezarijski-sto-coburg-80-40x80",
-   "price": 16238,
+   "price": 11568,
    "color": "artisan hrast, crna",
    "hex": "#c9a679",
    "hex2": "#1d1e20",
    "w": 80,
    "d": 80,
    "h": 76.5,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 16238
   },
   {
    "id": "fi-yale",
@@ -676,7 +680,7 @@
    "d": 120,
    "h": 75,
    "round": true,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "moe-crni",
@@ -737,7 +741,7 @@
    "h": 75,
    "includesChairs": "bela",
    "round": true,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "ik-hagernas",
@@ -752,7 +756,7 @@
    "d": 74,
    "h": 75,
    "includesChairs": "borovina",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-htc118",
@@ -760,13 +764,14 @@
    "store": "fi",
    "name": "Stolica HTC-118, bijela / natur",
    "url": "https://formaideale.rs/artikal/trpezarijska-stolica-htc-118",
-   "price": 3738,
+   "price": 2621,
    "color": "bela",
    "hex": "#f2f1ec",
    "w": 46,
    "d": 54,
    "h": 83,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 3738
   },
   {
    "id": "fi-kjc29",
@@ -780,7 +785,7 @@
    "w": 45,
    "d": 57.5,
    "h": 88,
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "regular": 4988
   },
   {
@@ -795,7 +800,7 @@
    "w": 46.5,
    "d": 55.5,
    "h": 85.5,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-asama",
@@ -803,13 +808,14 @@
    "store": "fi",
    "name": "Stolica ASAMA, crna",
    "url": "https://formaideale.rs/artikal/trpezarijska-stolica-asama",
-   "price": 9363,
+   "price": 6305,
    "color": "crna",
    "hex": "#1d1e20",
    "w": 56,
    "d": 44,
    "h": 95,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 9363
   },
   {
    "id": "moe-svsiva",
@@ -860,7 +866,7 @@
    "store": "fi",
    "name": "Kuhinja SAVONA 180, bijela / artisan hrast",
    "url": "https://formaideale.rs/artikal/kuhinja-savona-180",
-   "price": 28411,
+   "price": 37488,
    "color": "bela, artisan hrast",
    "hex": "#f2f1ec",
    "hex2": "#c9a679",
@@ -869,8 +875,7 @@
    "h": 200,
    "needsWorktop": true,
    "note": "cijena je bez radne ploče",
-   "checked": "2026-11-26",
-   "regular": 37488
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-belfort-kuh",
@@ -878,7 +883,7 @@
    "store": "fi",
    "name": "Kuhinja BELFORT 200, kašmir mat / artisan hrast",
    "url": "https://formaideale.rs/artikal/kuhinja-belfort-200",
-   "price": 38937,
+   "price": 49987,
    "color": "kašmir, artisan hrast",
    "hex": "#d8ccb9",
    "hex2": "#c9a679",
@@ -887,8 +892,7 @@
    "h": 200,
    "needsWorktop": true,
    "note": "cijena je bez radne ploče",
-   "checked": "2026-11-26",
-   "regular": 49987
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-rajna",
@@ -896,7 +900,7 @@
    "store": "fi",
    "name": "Kuhinja RAJNA 200, bijela / crna mat",
    "url": "https://formaideale.rs/artikal/kuhinja-rajna-200",
-   "price": 29463,
+   "price": 46238,
    "color": "crna, bela",
    "hex": "#1d1e20",
    "hex2": "#f2f1ec",
@@ -905,8 +909,7 @@
    "h": 200,
    "needsWorktop": true,
    "note": "cijena je bez radne ploče",
-   "checked": "2026-11-26",
-   "regular": 46238
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-diana",
@@ -923,7 +926,7 @@
    "h": 200,
    "needsWorktop": true,
    "note": "cijena je bez radne ploče i ugradnih elemenata",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-diva",
@@ -939,7 +942,7 @@
    "h": 200,
    "needsWorktop": true,
    "note": "cijena je bez radne ploče i sudopere",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "les-xora-kuh",
@@ -971,7 +974,7 @@
    "d": 60,
    "h": 200,
    "note": "provjeriti u radnji da li je radna ploča uključena",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "ik-knoxhult",
@@ -1000,7 +1003,7 @@
    "w": 202,
    "d": 60,
    "h": 2.8,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-wt-pesak",
@@ -1014,7 +1017,7 @@
    "w": 200,
    "d": 60,
    "h": 3.8,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-wt-hrast",
@@ -1028,7 +1031,7 @@
    "w": 100,
    "d": 60,
    "h": 3.8,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-nera",
@@ -1041,7 +1044,7 @@
    "hex": "#b9bcbe",
    "w": 79,
    "d": 50,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-atos",
@@ -1054,7 +1057,7 @@
    "hex": "#1d1e20",
    "w": 50,
    "d": 50,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-xvenera",
@@ -1067,7 +1070,7 @@
    "hex": "#1d1e20",
    "w": 51,
    "d": 51,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-eco",
@@ -1078,7 +1081,7 @@
    "price": 6238,
    "color": "inox",
    "hex": "#b9bcbe",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-mamba",
@@ -1089,7 +1092,7 @@
    "price": 8737,
    "color": "crna",
    "hex": "#1d1e20",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-lux",
@@ -1100,7 +1103,7 @@
    "price": 9988,
    "color": "inox",
    "hex": "#b9bcbe",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-hic",
@@ -1113,7 +1116,7 @@
    "hex": "#1d1e20",
    "w": 59,
    "d": 52,
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "model": "HIC 64404 T"
   },
   {
@@ -1127,7 +1130,7 @@
    "hex": "#1d1e20",
    "w": 59,
    "d": 52,
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "model": "HII 64400 TO"
   },
   {
@@ -1141,7 +1144,7 @@
    "hex": "#1d1e20",
    "w": 59,
    "d": 51,
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "model": "WS Q2160 NE"
   },
   {
@@ -1156,7 +1159,7 @@
    "w": 59.5,
    "d": 56.5,
    "h": 59.5,
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "model": "7NM30E0B"
   },
   {
@@ -1171,7 +1174,7 @@
    "w": 59.5,
    "d": 31,
    "h": 25.5,
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "model": "PIO6L07W"
   },
   {
@@ -1186,7 +1189,7 @@
    "w": 52,
    "d": 28.5,
    "h": 30,
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "model": "MH52BI3200X"
   },
   {
@@ -1201,7 +1204,7 @@
    "w": 60,
    "d": 28,
    "h": 18,
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "model": "CTB 6250 B"
   },
   {
@@ -1217,7 +1220,7 @@
    "d": 20.5,
    "h": 48,
    "chimney": true,
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "model": "CGL6V17BL"
   },
   {
@@ -1232,7 +1235,7 @@
    "w": 54,
    "d": 55,
    "h": 177,
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "model": "B1RCSO264W",
    "regular": 39988
   },
@@ -1242,14 +1245,15 @@
    "store": "fi",
    "name": "BEKO kombinovani frižider B1RCNO254S, srebrni",
    "url": "https://formaideale.rs/artikal/beko-kombinovani-fri-ider-b1rcno254s",
-   "price": 52488,
+   "price": 35779,
    "color": "inox",
    "hex": "#b9bcbe",
    "w": 54,
    "d": 57.5,
    "h": 180,
-   "checked": "2026-11-26",
-   "model": "B1RCNO254S"
+   "checked": "2026-12-01",
+   "model": "B1RCNO254S",
+   "regular": 52488
   },
   {
    "id": "giga-candy",
@@ -1264,7 +1268,7 @@
    "d": 55,
    "h": 145,
    "note": "dimenzije približne, provjeriti na stranici",
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "model": "CNDQ2S514EW"
   },
   {
@@ -1273,14 +1277,14 @@
    "store": "giga",
    "name": "GORENJE RK4182PS4 kombinovani frižider, srebrni",
    "url": "https://gigatron.rs/proizvod/gorenje-rk4182ps4-kombinovani-frizider-3838782408465",
-   "price": 33299,
+   "price": 35799,
    "color": "inox",
    "hex": "#b9bcbe",
    "w": 55,
    "d": 56,
    "h": 180,
    "note": "dimenzije približne, provjeriti na stranici",
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "model": "RK4182PS4"
   },
   {
@@ -1295,7 +1299,7 @@
    "w": 58,
    "d": 60,
    "h": 84.5,
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "model": "B3WFU410415WW"
   },
   {
@@ -1310,7 +1314,7 @@
    "w": 59.5,
    "d": 47,
    "h": 85,
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "model": "MF200W80WB"
   },
   {
@@ -1319,7 +1323,7 @@
    "store": "fi",
    "name": "Bračni krevet VARADERO 160, artisan hrast",
    "url": "https://formaideale.rs/artikal/bracni-krevet-varadero-160",
-   "price": 18738,
+   "price": 13674,
    "color": "artisan hrast",
    "hex": "#c9a679",
    "w": 175,
@@ -1327,7 +1331,8 @@
    "h": 92,
    "needsBase": true,
    "note": "cijena je bez podnice i dušeka",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 18738
   },
   {
    "id": "fi-salona",
@@ -1335,7 +1340,7 @@
    "store": "fi",
    "name": "Bračni krevet SALONA 160, kašmir",
    "url": "https://formaideale.rs/artikal/bracni-krevet-salona-160",
-   "price": 24988,
+   "price": 17884,
    "color": "kašmir",
    "hex": "#d8ccb9",
    "w": 172.5,
@@ -1343,7 +1348,8 @@
    "h": 102,
    "needsBase": true,
    "note": "cijena je bez podnice i dušeka",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 24988
   },
   {
    "id": "fi-belfort-b",
@@ -1351,7 +1357,7 @@
    "store": "fi",
    "name": "Bračni krevet BELFORT 160, kašmir / artisan hrast",
    "url": "https://formaideale.rs/artikal/bracni-krevet-belfort-160",
-   "price": 22488,
+   "price": 18738,
    "color": "kašmir, artisan hrast",
    "hex": "#d8ccb9",
    "hex2": "#c9a679",
@@ -1360,7 +1366,7 @@
    "h": 115.5,
    "needsBase": true,
    "note": "cijena je bez dodatne opreme",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-astor",
@@ -1376,7 +1382,8 @@
    "h": 100.5,
    "needsBase": true,
    "note": "cijena je bez podnice i dušeka",
-   "checked": "2026-11-26"
+   "checked": "2026-11-26",
+   "unavailable": true
   },
   {
    "id": "fi-aberdeen",
@@ -1384,7 +1391,7 @@
    "store": "fi",
    "name": "Bračni krevet ABERDEEN 160, bijeli",
    "url": "https://formaideale.rs/artikal/bracni-krevet-aberdeen-160",
-   "price": 41238,
+   "price": 27358,
    "color": "bela",
    "hex": "#f2f1ec",
    "w": 178,
@@ -1392,7 +1399,8 @@
    "h": 115,
    "needsBase": true,
    "note": "cijena je bez podnice i dušeka",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 41238
   },
   {
    "id": "ik-tarva",
@@ -1407,7 +1415,7 @@
    "d": 209,
    "h": 92,
    "note": "podnica LURÖY uključena; IKEA Family cijena 16.999",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "ik-slattum",
@@ -1422,7 +1430,7 @@
    "d": 206,
    "h": 85,
    "note": "podnica uključena",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "ik-fagel",
@@ -1430,16 +1438,14 @@
    "store": "ik",
    "name": "FÅGELFJÄLLET krevet sa podnicom, prljavobijela, 160×200",
    "url": "https://www.ikea.com/rs/sr/p/fagelfjaellet-okvir-kreveta-prljavobela-luroey-s89620817/",
-   "price": 20999,
+   "price": 24999,
    "color": "prljavobela",
    "hex": "#ece6da",
    "w": 172,
    "d": 207,
    "h": 101,
    "note": "podnica LURÖY uključena",
-   "checked": "2026-11-26",
-   "regular": 24999,
-   "until": "2026-11-30"
+   "checked": "2026-12-01"
   },
   {
    "id": "ik-ramne",
@@ -1447,14 +1453,16 @@
    "store": "ik",
    "name": "RAMNEFJÄLL tapecirani krevet sa podnicom, bež, 160×200",
    "url": "https://www.ikea.com/rs/sr/p/ramnefjaell-tapecirani-okvir-kreveta-idekulla-bez-lindbaden-s79627268/",
-   "price": 28499,
+   "price": 24999,
    "color": "bež",
    "hex": "#d6c8b0",
    "w": 174,
    "d": 210,
    "h": 100,
    "note": "podnica LINDBÅDEN uključena",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 28499,
+   "until": "2026-12-31"
   },
   {
    "id": "moe-madrid",
@@ -1512,7 +1520,7 @@
    "price": 11238,
    "color": "",
    "hex": "#d9d6d0",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-cloud",
@@ -1520,13 +1528,14 @@
    "store": "fi",
    "name": "Dušek CLOUD 160×200, 20 cm",
    "url": "https://formaideale.rs/artikal/dusek-cloud-dimenzija-160x200",
-   "price": 31238,
+   "price": 21568,
    "color": "bela",
    "hex": "#f2f1ec",
    "w": 160,
    "d": 200,
    "h": 20,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 31238
   },
   {
    "id": "fi-fortuna",
@@ -1534,14 +1543,13 @@
    "store": "fi",
    "name": "Dušek FORTUNA 160×200, 21 cm",
    "url": "https://formaideale.rs/artikal/dusek-fortuna-dimenzija-160x200",
-   "price": 23147,
+   "price": 32488,
    "color": "bela",
    "hex": "#f2f1ec",
    "w": 160,
    "d": 200,
    "h": 21,
-   "checked": "2026-11-26",
-   "regular": 32488
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-green",
@@ -1549,13 +1557,14 @@
    "store": "fi",
    "name": "Dušek GREEN PLUS 160×200, 26 cm",
    "url": "https://formaideale.rs/artikal/dusek-green-plus-160x200",
-   "price": 47488,
+   "price": 36832,
    "color": "bela",
    "hex": "#f2f1ec",
    "w": 160,
    "d": 200,
    "h": 26,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 47488
   },
   {
    "id": "ik-vesteroy",
@@ -1569,7 +1578,7 @@
    "w": 160,
    "d": 200,
    "h": 20,
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "regular": 24999,
    "until": "2027-03-03"
   },
@@ -1585,7 +1594,7 @@
    "w": 160,
    "d": 200,
    "h": 18,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "moe-star",
@@ -1635,13 +1644,14 @@
    "store": "fi",
    "name": "Ormar MOKKARIS 3K2F, bijeli",
    "url": "https://formaideale.rs/artikal/ormar-mokkaris-3k2f",
-   "price": 24988,
+   "price": 18937,
    "color": "bela",
    "hex": "#f2f1ec",
    "w": 145,
    "d": 53,
    "h": 200,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 24988
   },
   {
    "id": "fi-charlotta",
@@ -1649,13 +1659,14 @@
    "store": "fi",
    "name": "Ormar CHARLOTTA 3V2F, kašmir",
    "url": "https://formaideale.rs/artikal/ormar-charlotta-3v2f",
-   "price": 31238,
+   "price": 21042,
    "color": "kašmir",
    "hex": "#d8ccb9",
    "w": 120,
    "d": 54,
    "h": 196,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 31238
   },
   {
    "id": "fi-mont",
@@ -1670,7 +1681,7 @@
    "w": 158,
    "d": 55,
    "h": 207,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-varadero-o",
@@ -1678,14 +1689,15 @@
    "store": "fi",
    "name": "Ormar VARADERO 4K1F1O, artisan hrast / crna",
    "url": "https://formaideale.rs/artikal/ormar-varadero-4k1f1o",
-   "price": 37488,
+   "price": 29463,
    "color": "artisan hrast, crna",
    "hex": "#c9a679",
    "hex2": "#1d1e20",
    "w": 157.5,
    "d": 53,
    "h": 203.5,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 37488
   },
   {
    "id": "ik-kleppstad",
@@ -1693,13 +1705,15 @@
    "store": "ik",
    "name": "KLEPPSTAD garderober sa 3 vrata, bijeli",
    "url": "https://www.ikea.com/rs/sr/p/kleppstad-garderober-s-3-vrata-bela-00441758/",
-   "price": 16999,
+   "price": 13499,
    "color": "bela",
    "hex": "#f2f1ec",
    "w": 117,
    "d": 55,
    "h": 176,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 16999,
+   "until": "2026-12-31"
   },
   {
    "id": "ik-brimnes",
@@ -1713,7 +1727,7 @@
    "w": 117,
    "d": 50,
    "h": 190,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "moe-olli",
@@ -1782,14 +1796,15 @@
    "store": "fi",
    "name": "Noćni ormarić PEPE, bijela / natur",
    "url": "https://formaideale.rs/artikal/nocni-ormaric-pepe",
-   "price": 6238,
+   "price": 4726,
    "color": "bela, natur",
    "hex": "#f2f1ec",
    "hex2": "#d9c49c",
    "w": 40,
    "d": 40.5,
    "h": 42.5,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 6238
   },
   {
    "id": "fi-salona-n",
@@ -1797,13 +1812,14 @@
    "store": "fi",
    "name": "Noćni ormarić SALONA, kašmir",
    "url": "https://formaideale.rs/artikal/nocni-ormaric-salona-no1f",
-   "price": 7488,
+   "price": 5253,
    "color": "kašmir",
    "hex": "#d8ccb9",
    "w": 48,
    "d": 40,
    "h": 52,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 7488
   },
   {
    "id": "fi-marron",
@@ -1811,14 +1827,15 @@
    "store": "fi",
    "name": "Noćni ormarić MARRON, kašmir / crna",
    "url": "https://formaideale.rs/artikal/nocni-ormaric-marron-no2f",
-   "price": 8738,
+   "price": 6832,
    "color": "kašmir, crna",
    "hex": "#d8ccb9",
    "hex2": "#1d1e20",
    "w": 48,
    "d": 40,
    "h": 55,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 8738
   },
   {
    "id": "fi-varadero-n",
@@ -1834,7 +1851,7 @@
    "d": 33,
    "h": 42,
    "pack": 2,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "ik-kronoren",
@@ -1848,7 +1865,7 @@
    "w": 39,
    "d": 32,
    "h": 55,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "ik-grafjallet",
@@ -1862,7 +1879,7 @@
    "w": 45,
    "d": 36,
    "h": 59,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "moe-pepe",
@@ -1907,7 +1924,7 @@
    "w": 50,
    "d": 32,
    "h": 182,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "fi-neo",
@@ -1915,13 +1932,14 @@
    "store": "fi",
    "name": "Cipelar NEO, artisan hrast",
    "url": "https://formaideale.rs/artikal/cipelar-neo",
-   "price": 16238,
+   "price": 9463,
    "color": "artisan hrast",
    "hex": "#c9a679",
    "w": 60,
    "d": 33,
    "h": 191.5,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 16238
   },
   {
    "id": "fi-magic",
@@ -1929,13 +1947,14 @@
    "store": "fi",
    "name": "Cipelar MAGIC 2V, bijeli",
    "url": "https://formaideale.rs/artikal/cipelar-magic-2v",
-   "price": 16238,
+   "price": 11568,
    "color": "bela",
    "hex": "#f2f1ec",
    "w": 63,
    "d": 35,
    "h": 116,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 16238
   },
   {
    "id": "moe-rudi",
@@ -1972,10 +1991,11 @@
    "store": "fi",
    "name": "Čiviluk LOVE, sonoma",
    "url": "https://formaideale.rs/artikal/civiluk-love",
-   "price": 3738,
+   "price": 2621,
    "color": "sonoma",
    "hex": "#d0b48a",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 3738
   },
   {
    "id": "fi-zoom",
@@ -1983,10 +2003,11 @@
    "store": "fi",
    "name": "Čiviluk ZOOM, bijeli (stojeći)",
    "url": "https://formaideale.rs/artikal/civiluk-zoom",
-   "price": 7488,
+   "price": 5779,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01",
+   "regular": 7488
   },
   {
    "id": "jysk-stad-b",
@@ -1999,7 +2020,7 @@
    "hex": "#d6c8b0",
    "storeOnly": true,
    "pack": 1,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "jysk-stad-s",
@@ -2012,7 +2033,7 @@
    "hex": "#9a9b9c",
    "storeOnly": true,
    "pack": 1,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "jysk-amungen",
@@ -2026,7 +2047,7 @@
    "storeOnly": true,
    "pack": 1,
    "note": "treba skratiti",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "jysk-madrid",
@@ -2038,7 +2059,7 @@
    "color": "bela",
    "hex": "#f2f1ec",
    "storeOnly": true,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "jysk-ball",
@@ -2050,7 +2071,7 @@
    "color": "crna",
    "hex": "#1d1e20",
    "storeOnly": true,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "jysk-eivin",
@@ -2062,7 +2083,7 @@
    "color": "bela",
    "hex": "#f2f1ec",
    "storeOnly": true,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "jysk-markus",
@@ -2075,8 +2096,8 @@
    "hex": "#9a9b9c",
    "regular": 3999,
    "storeOnly": true,
-   "checked": "2026-11-26",
-   "until": "2026-11-29"
+   "checked": "2026-12-01",
+   "until": "2026-12-30"
   },
   {
    "id": "jysk-hjalte",
@@ -2088,9 +2109,9 @@
    "color": "inox",
    "hex": "#b9bcbe",
    "storeOnly": true,
-   "checked": "2026-11-26",
+   "checked": "2026-12-01",
    "regular": 4499,
-   "until": "2026-11-29"
+   "until": "2026-12-30"
   },
   {
    "id": "jysk-kent",
@@ -2098,13 +2119,11 @@
    "store": "jysk",
    "name": "Podna lampa KENT V140, bež",
    "url": "https://jysk.rs/pokucstvo/rasveta/lampe/podna-lampa-kent-o30xv140cm-bez",
-   "price": 4500,
+   "price": 5999,
    "color": "bež",
    "hex": "#d6c8b0",
-   "regular": 5999,
    "storeOnly": true,
-   "checked": "2026-11-26",
-   "until": "2026-11-29"
+   "checked": "2026-12-01"
   },
   {
    "id": "jysk-hugo",
@@ -2112,13 +2131,11 @@
    "store": "jysk",
    "name": "Podna lampa HUGO V154, crna",
    "url": "https://jysk.rs/pokucstvo/rasveta/lampe/podna-lampa-hugo-v154cm-crna",
-   "price": 2400,
+   "price": 5999,
    "color": "crna",
    "hex": "#1d1e20",
-   "regular": 5999,
    "storeOnly": true,
-   "checked": "2026-11-26",
-   "until": "2026-11-29"
+   "checked": "2026-12-01"
   },
   {
    "id": "jysk-aborg-p",
@@ -2129,7 +2146,7 @@
    "price": 9500,
    "color": "pesak",
    "hex": "#cdbb9b",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "jysk-aborg-z",
@@ -2141,7 +2158,7 @@
    "color": "zelena",
    "hex": "#6f8f6f",
    "storeOnly": true,
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "jysk-aborg-c",
@@ -2152,7 +2169,7 @@
    "price": 9500,
    "color": "patlidžan",
    "hex": "#5b3a4a",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "ww-vox-kg2730e",
@@ -2160,14 +2177,14 @@
    "store": "ww",
    "name": "VOX kombinovani frižider KG2730E, beli",
    "url": "https://www.winwin.rs/bela-tehnika/frizideri/kombinovani-frizideri/vox-kombinovani-frizider-kg2730e-1263112",
-   "price": 18999,
+   "price": 25999,
    "color": "bela",
    "hex": "#f2f1ec",
    "w": 55,
    "d": 55,
    "h": 143,
    "model": "KG2730E",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "ww-indesit-ima762b",
@@ -2182,7 +2199,7 @@
    "d": 47.4,
    "h": 85,
    "model": "IMA 762B MY TIME EE",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "ww-beko-bbie11100b",
@@ -2190,14 +2207,14 @@
    "store": "ww",
    "name": "BEKO ugradna rerna BBIE11100B",
    "url": "https://www.winwin.rs/bela-tehnika/ugradne-rerne-i-ploce/ugradne-rerne/beko-ugradna-rerna-bbie11100b-1231223",
-   "price": 21999,
+   "price": 24999,
    "color": "crna",
    "hex": "#1d1e20",
    "w": 59.4,
    "d": 56.7,
    "h": 59.5,
    "model": "BBIE11100B",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "ww-candy-ch64ccb",
@@ -2212,7 +2229,7 @@
    "d": 52,
    "h": 4.5,
    "model": "CH64CCB/4U2",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "ww-vox-pio6l03w",
@@ -2220,14 +2237,14 @@
    "store": "ww",
    "name": "VOX ugradni aspirator PIO6L03W, beli",
    "url": "https://www.winwin.rs/bela-tehnika/aspiratori/ugradni-aspiratori/vox-ugradni-aspirator-pio6l03w-1200081",
-   "price": 7999,
+   "price": 9999,
    "color": "bela",
    "hex": "#f2f1ec",
    "w": 59.5,
    "d": 30.8,
    "h": 17.5,
    "model": "PIO6L03W",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   },
   {
    "id": "ww-tcl-43v6c",
@@ -2235,14 +2252,14 @@
    "store": "ww",
    "name": "TCL TV 43\" 43V6C (4K)",
    "url": "https://www.winwin.rs/tv-foto-audio-i-video/televizori/smart-tv/tcl-smart-televizor-43v6c-1267457",
-   "price": 29999,
+   "price": 34999,
    "color": "crna",
    "hex": "#1d1e20",
    "w": 95.7,
    "d": 7.2,
    "h": 55.8,
    "model": "43V6C",
-   "checked": "2026-11-26"
+   "checked": "2026-12-01"
   }
  ]
 }
