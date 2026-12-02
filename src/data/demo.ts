@@ -103,7 +103,7 @@ export const RS_PRESETS: Record<string, Selection> = {
     tv: 'fi-his55',
     rug: 'jysk-storrapp',
     floorlamp: 'jysk-hugo',
-    bed: 'fi-astor',
+    bed: 'ik-slattum',
     mattress: 'fi-green',
     wardrobe: 'fi-varadero-o',
     night: 'fi-marron',

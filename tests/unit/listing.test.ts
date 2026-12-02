@@ -4,6 +4,7 @@ import type { Catalog } from '../../src/types';
 import { DEMO } from '../../src/data/demo';
 import { useLang } from '../../src/i18n';
 import { generate, indexCatalog, lines, total } from '../../src/domain/selection';
+import { today } from '../../src/ui/format';
 import { itemText, listingData } from '../../src/ui/listing';
 
 const ix = indexCatalog(ba as Catalog);
@@ -33,7 +34,8 @@ describe('listing sheet', () => {
   });
   it('lists every bought item once, grouped by room, and adds up to the shopping list', () => {
     const items = d.groups.flatMap(g => g.items);
-    const bought = lines(DEMO, sel, ix, '2026-11-09').filter(l => l.product && l.units);
+    // the sheet prices the list as of today (a sale may have ended since the selection was made)
+    const bought = lines(DEMO, sel, ix, today()).filter(l => l.product && l.units);
     expect(items).toHaveLength(bought.length);
     expect(d.total).toBe(total(bought));
     expect(d.groups.map(g => g.name)).toContain('Kuhinja');

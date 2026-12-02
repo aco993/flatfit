@@ -42,6 +42,14 @@ describe('shopping list', () => {
     expect(s.boughtCount).toBe(0);
     expect(keepTicks([L('sofa', other)], [tickKey('sofa', sofa)])).toEqual([]);
   });
+  it('keeps the stores where they were while the list is open, so a tick does not move the next item away', () => {
+    // jysk has the most left to pay; ticking its sofa would put ik first, but not while the list is open
+    const first = shoppingList(ls, []);
+    expect(first.stores.map(x => x.store)).toEqual(['jysk', 'ik']);
+    const order = first.stores.map(x => x.store);
+    expect(shoppingList(ls, [tickKey('sofa', sofa)]).stores.map(x => x.store)).toEqual(['ik', 'jysk']);
+    expect(shoppingList(ls, [tickKey('sofa', sofa)], order).stores.map(x => x.store)).toEqual(['jysk', 'ik']);
+  });
   it('keeps only ticks of products still on the list, once each', () => {
     const k = tickKey('rug', rug);
     expect(keepTicks(ls, [k, k, 'gone:x'])).toEqual([k]);
