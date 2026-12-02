@@ -131,6 +131,8 @@ test.describe('Refresh prices', () => {
     // stores are stubbed so the test does not depend on today's prices
     await page.route('https://raw.githubusercontent.com/**', r => r.fulfill({ status: 404, body: '' }));
     let first = '';
+    // the sale runs well past today, whenever the test runs
+    const until = new Date(Date.now() + 60 * 86_400_000).toISOString().slice(0, 10);
     await page.route('https://sik.search.blue.cdtapps.com/**', async r => {
       const no = /q=(\d+)/.exec(r.request().url())![1];
       first ||= no;
@@ -151,7 +153,7 @@ test.describe('Refresh prices', () => {
                         numeral: sale ? 1 : 9999,
                         currencyCode: 'EUR',
                         previous: sale ? { wholeNumber: '9999' } : undefined,
-                        validTo: '2026-12-01',
+                        validTo: until,
                       },
                     },
                   },
