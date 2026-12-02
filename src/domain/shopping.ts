@@ -28,7 +28,11 @@ export interface ShoppingList {
   boughtCount: number;
 }
 
-export function shoppingList(ls: Line[], bought: Iterable<string>): ShoppingList {
+/**
+ * `order`: the stores in the order the list was first shown. While the list is open a tick does not move the
+ * stores around: the next item stays under the finger. A store not shown before goes last.
+ */
+export function shoppingList(ls: Line[], bought: Iterable<string>, order?: string[]): ShoppingList {
   const ticks = new Set(bought);
   const by = new Map<string, ShopStore>();
   for (const l of ls) {
@@ -47,7 +51,8 @@ export function shoppingList(ls: Line[], bought: Iterable<string>): ShoppingList
     by.set(l.product.store, s);
   }
   // the store with the most left to pay first: that is where the shopping trip starts
-  const stores = [...by.values()].sort((a, b) => b.left - a.left || b.total - a.total);
+  const at = (s: ShopStore) => (order?.includes(s.store) ? order.indexOf(s.store) : Number.MAX_SAFE_INTEGER);
+  const stores = [...by.values()].sort((a, b) => (order ? at(a) - at(b) : 0) || b.left - a.left || b.total - a.total);
   const items = stores.flatMap(s => s.items);
   return {
     stores,

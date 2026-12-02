@@ -147,8 +147,11 @@ export function applyBrief(
   const pinned: Partial<Record<SlotId, string>> = {};
   if (b.only.length) for (const s of PIECES) if (active.has(s) && !b.only.includes(s)) pinned[s] = current[s] ?? '';
   for (const s of b.keep) if (current[s]) pinned[s] = current[s];
-  for (const s of b.exclude) pinned[s] = '';
-  for (const s of b.include) if (pinned[s] === '' && !b.exclude.includes(s)) delete pinned[s];
+  // in an "only" wish the earlier wishes the model repeats (a TV, no coat stand) do not touch the pieces it does not
+  // name: a TV the budget left out the first time does not come back with "another coffee table"
+  const named = (s: SlotId) => !b.only.length || b.only.includes(s);
+  for (const s of b.exclude) if (named(s)) pinned[s] = '';
+  for (const s of b.include) if (named(s) && pinned[s] === '' && !b.exclude.includes(s)) delete pinned[s];
 
   let sel: Selection = pin(generate(b.style, proj, ix, today), pinned, ix);
   for (const slot of b.include)

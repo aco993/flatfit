@@ -13,8 +13,12 @@ import { today } from './format';
  * The shopping list as a checklist for the shopping trip: one block per store with its delivery, a tick for
  * every item bought, and what is still left to pay. Ticks stay in this browser with the flat's choices.
  */
+// the store order of the open list (see shoppingList)
+let order: string[] | undefined;
+
 export function openShopping(app: App) {
   const d = $('#shop-dlg') as HTMLDialogElement;
+  order = undefined;
   draw(app, d);
   d.showModal();
 }
@@ -23,7 +27,8 @@ function draw(app: App, d: HTMLDialogElement) {
   if (!app.ix) return;
   const ls = lines(app.project, app.sel, app.ix, today());
   app.bought = keepTicks(ls, app.bought);
-  const list = shoppingList(ls, app.bought);
+  const list = shoppingList(ls, app.bought, order);
+  order = list.stores.map(s => s.store);
   const del = new Map(deliveryFor(ls, DELIVERY[app.prefs.country!]).stores.map(s => [s.store, s]));
   const delText = (store: string) => {
     const s = del.get(store);
