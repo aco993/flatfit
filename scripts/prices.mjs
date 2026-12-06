@@ -21,7 +21,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 class Gone extends Error {}
 class Blocked extends Error {}
 
-async function get(url, json = false) {
+async function get(url, json = false, sameAddress = false) {
   let last;
   for (let i = 0; i < 3; i++) {
     try {
@@ -32,6 +32,14 @@ async function get(url, json = false) {
       });
       if (r.status === 404 || r.status === 410) throw new Gone(url);
       const body = await r.text();
+      // JYSK sends the address of a product it no longer sells on to its category page, and that of a renamed one
+      // (or sometimes a similar one) on to another product page: never read the price of whatever is there. A
+      // category page means the product is gone; another product page is left for a check by hand (its price keeps
+      // the date it was last confirmed, and the app says when that is old).
+      if (sameAddress && r.redirected && new URL(r.url).pathname.replace(/\/$/, '') !== new URL(url).pathname.replace(/\/$/, '')) {
+        if (/"@type":\s*"(Product|ProductGroup)"/.test(body)) throw new Error(`moved to ${r.url}`);
+        throw new Gone(url);
+      }
       if (r.status === 403 && /Just a moment|cf-chl|challenge-platform/i.test(body)) throw new Blocked(url);
       if (r.ok) return json ? JSON.parse(body) : body;
       last = new Error(`${r.status} ${url}`);
@@ -101,7 +109,7 @@ const READERS = {
   },
   // JYSK: the offer has the sale price and its end date, the tracking data the regular price
   async jysk(p) {
-    const html = await get(p.url),
+    const html = await get(p.url, false, true),
       o = ldOffer(html, p.url);
     if (!o?.price) throw new Error('no price on ' + p.url);
     const regular = num((html.match(/"priceAmount":"([\d.]+)"/) || [])[1]);

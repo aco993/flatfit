@@ -394,15 +394,16 @@ if (MARKETS[country].merge) {
     prev.products.push(p);
     added++;
   }
-  // a piece this script added earlier (id ik-<item number>) and did not find again has dropped out of IKEA's top
-  // results for its slot, or out of the range: it goes, as in the other countries' weekly rebuild, so the catalogue
-  // does not grow week by week. Hand-picked pieces have names for ids and always stay.
+  // A piece this script added earlier (id ik-<item number>) and did not find again has usually only dropped out of
+  // IKEA's first results for its slot, which reshuffle from week to week: it is still sold, often among the
+  // cheapest, so it stays. It goes only once the daily price check has found it no longer sold (unavailable).
+  // Hand-picked pieces have names for ids and always stay.
   const found = new Set(products.map(p => itemOf(p)));
   const before = prev.products.length;
   prev.products = prev.products.filter(
-    p => !(p.store === STORE && /^ik-\d{8}$/.test(p.id) && (!only || only.has(p.slot)) && !found.has(itemOf(p))),
+    p => !(p.store === STORE && /^ik-\d{8}$/.test(p.id) && (!only || only.has(p.slot)) && !found.has(itemOf(p)) && p.unavailable),
   );
-  if (prev.products.length < before) console.log(`\n${before - prev.products.length} pieces no longer found, taken out`);
+  if (prev.products.length < before) console.log(`\n${before - prev.products.length} pieces no longer sold, taken out`);
   prev.checked = today;
   await writeFile(prevPath, `${JSON.stringify(prev, null, 1)}\n`);
   console.log(`\n${updated} IKEA pieces brought up to date, ${added} new ones added to ${path.relative(ROOT, prevPath)}`);

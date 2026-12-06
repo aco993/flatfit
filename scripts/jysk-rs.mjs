@@ -3,7 +3,7 @@
 // Usage: node scripts/jysk-rs.mjs [slots]   (e.g. node scripts/jysk-rs.mjs bed,mattress)
 // The Serbian catalogue has other stores and hand-picked JYSK pieces (rugs, curtains, lamps) too, so like
 // scripts/ikea-catalog.mjs rs this merges: a piece already in it (same address) is brought up to date and keeps
-// its id, new ones are added (ids jysk-rs-…), pieces this script added and does not find again go, and the
+// its id, new ones are added (ids jysk-rs-…), pieces this script added go once the daily price check finds them no longer sold, and the
 // hand-picked ones always stay. Beds and mattresses are listed in 140x200 and 80x200 on jysk.rs: the 160x200
 // variant in the same colour is read from its own page.
 import { readFile, writeFile } from 'node:fs/promises';
@@ -104,10 +104,11 @@ for (const p of found) {
   cat.products.push(p);
   added++;
 }
-// pieces this script added earlier and did not find again have left JYSK's range or its first pages
+// a piece this script added earlier and did not find again has mostly just moved off the category's first pages:
+// it stays until the daily price check finds it no longer sold (unavailable)
 const urls = new Set(found.map(p => p.url));
 const before = cat.products.length;
-cat.products = cat.products.filter(p => !(p.id.startsWith(ID) && (!only || only.has(p.slot)) && !urls.has(p.url)));
+cat.products = cat.products.filter(p => !(p.id.startsWith(ID) && (!only || only.has(p.slot)) && !urls.has(p.url) && p.unavailable));
 cat.checked = today;
 await writeFile(FILE, `${JSON.stringify(cat, null, 1)}\n`);
 console.log(
