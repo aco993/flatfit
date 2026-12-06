@@ -1,7 +1,7 @@
 {
  "country": "rs",
  "currency": "RSD",
- "checked": "2026-12-05",
+ "checked": "2026-12-06",
  "stores": [
   {
    "id": "fi",
@@ -58,7 +58,7 @@
    "w": 190,
    "d": 83,
    "h": 91,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-quatro",
@@ -72,7 +72,7 @@
    "w": 200,
    "d": 88,
    "h": 77,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-enco",
@@ -86,7 +86,7 @@
    "w": 220,
    "d": 88,
    "h": 77,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 52488
   },
   {
@@ -101,7 +101,7 @@
    "w": 198,
    "d": 95,
    "h": 78,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-luella",
@@ -116,7 +116,7 @@
    "d": 152,
    "h": 80,
    "corner": true,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 52488
   },
   {
@@ -176,7 +176,7 @@
    "w": 200,
    "d": 95,
    "h": 90,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-alvdalen",
@@ -190,7 +190,7 @@
    "w": 194,
    "d": 82,
    "h": 81,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-friheten",
@@ -204,7 +204,7 @@
    "w": 225,
    "d": 105,
    "h": 83,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-teddy",
@@ -218,7 +218,7 @@
    "w": 57.5,
    "d": 57,
    "h": 69,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 12488
   },
   {
@@ -233,7 +233,7 @@
    "w": 59,
    "d": 64,
    "h": 83,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "les-fot",
@@ -263,7 +263,7 @@
    "w": 110,
    "d": 60,
    "h": 44,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-clent",
@@ -277,7 +277,7 @@
    "w": 90,
    "d": 49.5,
    "h": 45.5,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-seaford",
@@ -292,7 +292,7 @@
    "w": 80,
    "d": 80,
    "h": 45,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-belfort-k",
@@ -307,7 +307,7 @@
    "w": 101,
    "d": 54.5,
    "h": 46,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 9988
   },
   {
@@ -322,7 +322,7 @@
    "w": 90,
    "d": 55,
    "h": 45,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-vittsjo",
@@ -337,7 +337,7 @@
    "d": 75,
    "h": 45,
    "round": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "les-xora-k",
@@ -368,7 +368,7 @@
    "w": 162,
    "d": 41.5,
    "h": 43.5,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 14987
   },
   {
@@ -384,7 +384,7 @@
    "w": 154,
    "d": 41.5,
    "h": 50.5,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 13737
   },
   {
@@ -400,7 +400,7 @@
    "w": 131.5,
    "d": 40,
    "h": 52,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-valencia",
@@ -415,7 +415,7 @@
    "w": 147,
    "d": 41,
    "h": 47.5,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-kallax",
@@ -429,7 +429,7 @@
    "w": 147,
    "d": 39,
    "h": 78,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 11999,
    "until": "2027-03-03"
   },
@@ -475,7 +475,7 @@
    "w": 159.6,
    "d": 34.8,
    "h": 49.7,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-sam43",
@@ -489,7 +489,7 @@
    "w": 96.5,
    "d": 8,
    "h": 56,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "model": "UE43U8072",
    "regular": 43738
   },
@@ -505,7 +505,7 @@
    "w": 96.5,
    "d": 8,
    "h": 56,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "model": "43E6ST"
   },
   {
@@ -520,7 +520,7 @@
    "w": 122.5,
    "d": 8,
    "h": 71,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "model": "55E6ST"
   },
   {
@@ -535,7 +535,7 @@
    "w": 140,
    "d": 200,
    "storeOnly": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "jysk-lingon-p",
@@ -549,7 +549,7 @@
    "w": 140,
    "d": 200,
    "storeOnly": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "jysk-storrapp",
@@ -563,7 +563,7 @@
    "w": 140,
    "d": 200,
    "storeOnly": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "jysk-balsatre",
@@ -577,7 +577,7 @@
    "w": 160,
    "d": 230,
    "storeOnly": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "moe-selma",
@@ -633,7 +633,7 @@
    "w": 135,
    "d": 80.5,
    "h": 74.5,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 9987
   },
   {
@@ -649,7 +649,7 @@
    "w": 80,
    "d": 80,
    "h": 76,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-coburg",
@@ -664,7 +664,7 @@
    "w": 80,
    "d": 80,
    "h": 76.5,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 16238
   },
   {
@@ -680,7 +680,7 @@
    "d": 120,
    "h": 75,
    "round": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "moe-crni",
@@ -741,7 +741,7 @@
    "h": 75,
    "includesChairs": "bela",
    "round": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-hagernas",
@@ -756,7 +756,7 @@
    "d": 74,
    "h": 75,
    "includesChairs": "borovina",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-htc118",
@@ -770,7 +770,7 @@
    "w": 46,
    "d": 54,
    "h": 83,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 3738
   },
   {
@@ -785,7 +785,7 @@
    "w": 45,
    "d": 57.5,
    "h": 88,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 4988
   },
   {
@@ -800,7 +800,7 @@
    "w": 46.5,
    "d": 55.5,
    "h": 85.5,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-asama",
@@ -814,7 +814,7 @@
    "w": 56,
    "d": 44,
    "h": 95,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 9363
   },
   {
@@ -875,7 +875,7 @@
    "h": 200,
    "needsWorktop": true,
    "note": "cijena je bez radne ploče",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-belfort-kuh",
@@ -892,7 +892,7 @@
    "h": 200,
    "needsWorktop": true,
    "note": "cijena je bez radne ploče",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-rajna",
@@ -909,7 +909,7 @@
    "h": 200,
    "needsWorktop": true,
    "note": "cijena je bez radne ploče",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-diana",
@@ -926,7 +926,7 @@
    "h": 200,
    "needsWorktop": true,
    "note": "cijena je bez radne ploče i ugradnih elemenata",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-diva",
@@ -942,7 +942,7 @@
    "h": 200,
    "needsWorktop": true,
    "note": "cijena je bez radne ploče i sudopere",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "les-xora-kuh",
@@ -974,7 +974,7 @@
    "d": 60,
    "h": 200,
    "note": "provjeriti u radnji da li je radna ploča uključena",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-knoxhult",
@@ -1003,7 +1003,7 @@
    "w": 202,
    "d": 60,
    "h": 2.8,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-wt-pesak",
@@ -1017,7 +1017,7 @@
    "w": 200,
    "d": 60,
    "h": 3.8,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-wt-hrast",
@@ -1031,7 +1031,7 @@
    "w": 100,
    "d": 60,
    "h": 3.8,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-nera",
@@ -1044,7 +1044,7 @@
    "hex": "#b9bcbe",
    "w": 79,
    "d": 50,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-atos",
@@ -1057,7 +1057,7 @@
    "hex": "#1d1e20",
    "w": 50,
    "d": 50,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-xvenera",
@@ -1070,7 +1070,7 @@
    "hex": "#1d1e20",
    "w": 51,
    "d": 51,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-eco",
@@ -1081,7 +1081,7 @@
    "price": 6238,
    "color": "inox",
    "hex": "#b9bcbe",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-mamba",
@@ -1092,7 +1092,7 @@
    "price": 8737,
    "color": "crna",
    "hex": "#1d1e20",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-lux",
@@ -1103,7 +1103,7 @@
    "price": 9988,
    "color": "inox",
    "hex": "#b9bcbe",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-hic",
@@ -1116,7 +1116,7 @@
    "hex": "#1d1e20",
    "w": 59,
    "d": 52,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "model": "HIC 64404 T"
   },
   {
@@ -1130,7 +1130,7 @@
    "hex": "#1d1e20",
    "w": 59,
    "d": 52,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "model": "HII 64400 TO"
   },
   {
@@ -1144,7 +1144,7 @@
    "hex": "#1d1e20",
    "w": 59,
    "d": 51,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "model": "WS Q2160 NE"
   },
   {
@@ -1159,7 +1159,7 @@
    "w": 59.5,
    "d": 56.5,
    "h": 59.5,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "model": "7NM30E0B"
   },
   {
@@ -1174,7 +1174,7 @@
    "w": 59.5,
    "d": 31,
    "h": 25.5,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "model": "PIO6L07W"
   },
   {
@@ -1189,7 +1189,7 @@
    "w": 52,
    "d": 28.5,
    "h": 30,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "model": "MH52BI3200X"
   },
   {
@@ -1204,7 +1204,7 @@
    "w": 60,
    "d": 28,
    "h": 18,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "model": "CTB 6250 B"
   },
   {
@@ -1220,7 +1220,7 @@
    "d": 20.5,
    "h": 48,
    "chimney": true,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "model": "CGL6V17BL"
   },
   {
@@ -1235,7 +1235,7 @@
    "w": 54,
    "d": 55,
    "h": 177,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "model": "B1RCSO264W",
    "regular": 39988
   },
@@ -1251,7 +1251,7 @@
    "w": 54,
    "d": 57.5,
    "h": 180,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "model": "B1RCNO254S",
    "regular": 52488
   },
@@ -1268,7 +1268,7 @@
    "d": 55,
    "h": 145,
    "note": "dimenzije približne, provjeriti na stranici",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "model": "CNDQ2S514EW"
   },
   {
@@ -1300,7 +1300,7 @@
    "w": 58,
    "d": 60,
    "h": 84.5,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "model": "B3WFU410415WW"
   },
   {
@@ -1315,7 +1315,7 @@
    "w": 59.5,
    "d": 47,
    "h": 85,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "model": "MF200W80WB"
   },
   {
@@ -1332,7 +1332,7 @@
    "h": 92,
    "needsBase": true,
    "note": "cijena je bez podnice i dušeka",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 18738
   },
   {
@@ -1349,7 +1349,7 @@
    "h": 102,
    "needsBase": true,
    "note": "cijena je bez podnice i dušeka",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 24988
   },
   {
@@ -1367,7 +1367,7 @@
    "h": 115.5,
    "needsBase": true,
    "note": "cijena je bez dodatne opreme",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-astor",
@@ -1400,7 +1400,7 @@
    "h": 115,
    "needsBase": true,
    "note": "cijena je bez podnice i dušeka",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 41238
   },
   {
@@ -1416,7 +1416,7 @@
    "d": 209,
    "h": 92,
    "note": "podnica LURÖY uključena; IKEA Family cijena 16.999",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-slattum",
@@ -1431,7 +1431,7 @@
    "d": 206,
    "h": 85,
    "note": "podnica uključena",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-fagel",
@@ -1446,7 +1446,7 @@
    "d": 207,
    "h": 101,
    "note": "podnica LURÖY uključena",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-ramne",
@@ -1461,7 +1461,7 @@
    "d": 210,
    "h": 100,
    "note": "podnica LINDBÅDEN uključena",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 28499,
    "until": "2026-12-31"
   },
@@ -1521,7 +1521,7 @@
    "price": 11238,
    "color": "",
    "hex": "#d9d6d0",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-cloud",
@@ -1535,7 +1535,7 @@
    "w": 160,
    "d": 200,
    "h": 20,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 31238
   },
   {
@@ -1550,7 +1550,7 @@
    "w": 160,
    "d": 200,
    "h": 21,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-green",
@@ -1564,7 +1564,7 @@
    "w": 160,
    "d": 200,
    "h": 26,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 47488
   },
   {
@@ -1579,7 +1579,7 @@
    "w": 160,
    "d": 200,
    "h": 20,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 24999,
    "until": "2027-03-03"
   },
@@ -1595,7 +1595,7 @@
    "w": 160,
    "d": 200,
    "h": 12,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "moe-star",
@@ -1651,7 +1651,7 @@
    "w": 145,
    "d": 53,
    "h": 200,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 24988
   },
   {
@@ -1666,7 +1666,7 @@
    "w": 120,
    "d": 54,
    "h": 196,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 31238
   },
   {
@@ -1682,7 +1682,7 @@
    "w": 158,
    "d": 55,
    "h": 207,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-varadero-o",
@@ -1697,7 +1697,7 @@
    "w": 157.5,
    "d": 53,
    "h": 203.5,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 37488
   },
   {
@@ -1712,7 +1712,7 @@
    "w": 117,
    "d": 55,
    "h": 176,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 16999,
    "until": "2026-12-31"
   },
@@ -1728,7 +1728,7 @@
    "w": 117,
    "d": 50,
    "h": 190,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "moe-olli",
@@ -1804,7 +1804,7 @@
    "w": 40,
    "d": 40.5,
    "h": 42.5,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 6238
   },
   {
@@ -1819,7 +1819,7 @@
    "w": 48,
    "d": 40,
    "h": 52,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 7488
   },
   {
@@ -1835,7 +1835,7 @@
    "w": 48,
    "d": 40,
    "h": 55,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 8738
   },
   {
@@ -1852,7 +1852,7 @@
    "d": 33,
    "h": 42,
    "pack": 2,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-kronoren",
@@ -1866,7 +1866,7 @@
    "w": 39,
    "d": 32,
    "h": 55,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-grafjallet",
@@ -1880,7 +1880,7 @@
    "w": 45,
    "d": 36,
    "h": 59,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "moe-pepe",
@@ -1925,7 +1925,7 @@
    "w": 50,
    "d": 32,
    "h": 182,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "fi-neo",
@@ -1939,7 +1939,7 @@
    "w": 60,
    "d": 33,
    "h": 191.5,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 16238
   },
   {
@@ -1954,7 +1954,7 @@
    "w": 63,
    "d": 35,
    "h": 116,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 16238
   },
   {
@@ -1995,7 +1995,7 @@
    "price": 2621,
    "color": "sonoma",
    "hex": "#d0b48a",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 3738
   },
   {
@@ -2007,7 +2007,7 @@
    "price": 5779,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 7488
   },
   {
@@ -2021,7 +2021,7 @@
    "hex": "#d6c8b0",
    "storeOnly": true,
    "pack": 1,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "jysk-stad-s",
@@ -2034,7 +2034,7 @@
    "hex": "#9a9b9c",
    "storeOnly": true,
    "pack": 1,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "jysk-amungen",
@@ -2048,7 +2048,7 @@
    "storeOnly": true,
    "pack": 1,
    "note": "treba skratiti",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "jysk-madrid",
@@ -2060,7 +2060,7 @@
    "color": "bela",
    "hex": "#f2f1ec",
    "storeOnly": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "jysk-ball",
@@ -2072,7 +2072,7 @@
    "color": "crna",
    "hex": "#1d1e20",
    "storeOnly": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "jysk-eivin",
@@ -2084,7 +2084,7 @@
    "color": "bela",
    "hex": "#f2f1ec",
    "storeOnly": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "jysk-markus",
@@ -2097,7 +2097,7 @@
    "hex": "#9a9b9c",
    "regular": 3999,
    "storeOnly": true,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "until": "2026-12-30"
   },
   {
@@ -2110,7 +2110,7 @@
    "color": "inox",
    "hex": "#b9bcbe",
    "storeOnly": true,
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 4499,
    "until": "2026-12-30"
   },
@@ -2124,7 +2124,7 @@
    "color": "bež",
    "hex": "#d6c8b0",
    "storeOnly": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "jysk-hugo",
@@ -2136,7 +2136,7 @@
    "color": "crna",
    "hex": "#1d1e20",
    "storeOnly": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "jysk-aborg-p",
@@ -2147,7 +2147,7 @@
    "price": 9500,
    "color": "pesak",
    "hex": "#cdbb9b",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "jysk-aborg-z",
@@ -2159,7 +2159,7 @@
    "color": "zelena",
    "hex": "#6f8f6f",
    "storeOnly": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "jysk-aborg-c",
@@ -2170,7 +2170,7 @@
    "price": 9500,
    "color": "patlidžan",
    "hex": "#5b3a4a",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ww-vox-kg2730e",
@@ -2185,7 +2185,7 @@
    "d": 55,
    "h": 143,
    "model": "KG2730E",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ww-indesit-ima762b",
@@ -2200,7 +2200,7 @@
    "d": 47.4,
    "h": 85,
    "model": "IMA 762B MY TIME EE",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ww-beko-bbie11100b",
@@ -2215,7 +2215,7 @@
    "d": 56.7,
    "h": 59.5,
    "model": "BBIE11100B",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ww-candy-ch64ccb",
@@ -2230,7 +2230,7 @@
    "d": 52,
    "h": 4.5,
    "model": "CH64CCB/4U2",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ww-vox-pio6l03w",
@@ -2245,7 +2245,7 @@
    "d": 30.8,
    "h": 17.5,
    "model": "PIO6L03W",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ww-tcl-43v6c",
@@ -2260,7 +2260,7 @@
    "d": 7.2,
    "h": 55.8,
    "model": "43V6C",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-79581128",
@@ -2275,7 +2275,7 @@
    "d": 61,
    "h": 220,
    "needsWorktop": false,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-19581433",
@@ -2290,7 +2290,7 @@
    "d": 61,
    "h": 220,
    "needsWorktop": false,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-39581427",
@@ -2305,7 +2305,7 @@
    "d": 61,
    "h": 220,
    "needsWorktop": false,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-99614948",
@@ -2320,7 +2320,7 @@
    "d": 61,
    "h": 220,
    "needsWorktop": false,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-59157391",
@@ -2333,7 +2333,7 @@
    "hex": "#949494",
    "w": 46,
    "d": 45.5,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-99425721",
@@ -2346,7 +2346,7 @@
    "hex": "#949494",
    "w": 54,
    "d": 44,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-19157487",
@@ -2359,7 +2359,7 @@
    "hex": "#949494",
    "w": 75,
    "d": 52.5,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-90608937",
@@ -2370,7 +2370,7 @@
    "price": 14999,
    "color": "boja nerđajućeg čelika",
    "h": 37,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-10085027",
@@ -2382,7 +2382,7 @@
    "color": "siva",
    "hex": "#949494",
    "h": 16,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-50602027",
@@ -2394,7 +2394,7 @@
    "color": "crna",
    "hex": "#000000",
    "h": 48,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-20467592",
@@ -2408,7 +2408,7 @@
    "w": 29,
    "d": 52,
    "h": 5.8,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-90557725",
@@ -2422,7 +2422,7 @@
    "w": 59,
    "d": 52,
    "h": 5.3,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-10467093",
@@ -2436,7 +2436,7 @@
    "w": 59,
    "d": 52,
    "h": 4.9,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-80600244",
@@ -2450,21 +2450,7 @@
    "w": 59.4,
    "d": 56.7,
    "h": 59.5,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-60600056",
-   "slot": "oven",
-   "store": "ik",
-   "name": "LAGAN Rerna, boja nerđajućeg čelika",
-   "url": "https://www.ikea.com/rs/sr/p/lagan-rerna-boja-nerdajuceg-celika-60600056/",
-   "price": 27999,
-   "color": "siva",
-   "hex": "#949494",
-   "w": 59.4,
-   "d": 56.7,
-   "h": 59.5,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-10600054",
@@ -2478,7 +2464,7 @@
    "w": 59.4,
    "d": 56.7,
    "h": 59.5,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-50401383",
@@ -2492,7 +2478,7 @@
    "w": 60,
    "d": 51,
    "h": 13,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-10389142",
@@ -2505,7 +2491,7 @@
    "hex": "#949494",
    "w": 60,
    "h": 21.5,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-20388967",
@@ -2519,7 +2505,7 @@
    "w": 60,
    "d": 51,
    "h": 13,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-50619457",
@@ -2533,7 +2519,7 @@
    "w": 47,
    "d": 51.5,
    "h": 150,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-70560842",
@@ -2547,7 +2533,7 @@
    "w": 59.5,
    "d": 66.3,
    "h": 203.5,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-00571293",
@@ -2561,7 +2547,7 @@
    "w": 54.7,
    "d": 56.8,
    "h": 177.3,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-29420393",
@@ -2575,7 +2561,7 @@
    "w": 110,
    "d": 67,
    "h": 75,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-20589777",
@@ -2589,7 +2575,7 @@
    "w": 120,
    "d": 74,
    "h": 75,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-39578509",
@@ -2603,7 +2589,7 @@
    "w": 125,
    "d": 74,
    "h": 75,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-70492645",
@@ -2620,7 +2606,7 @@
    "d": 105,
    "h": 75,
    "round": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-40593882",
@@ -2634,22 +2620,7 @@
    "w": 140,
    "d": 85,
    "h": 75,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-19324995",
-   "slot": "table",
-   "store": "ik",
-   "name": "DOCKSTA Sto, bela/bela, 103 cm",
-   "url": "https://www.ikea.com/rs/sr/p/docksta-sto-bela-bela-s19324995/",
-   "price": 19999,
-   "color": "bela",
-   "hex": "#ffffff",
-   "w": 103,
-   "d": 103,
-   "h": 75,
-   "round": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-30605423",
@@ -2664,7 +2635,7 @@
    "d": 47,
    "h": 77,
    "qty": 1,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-10610425",
@@ -2679,22 +2650,7 @@
    "d": 44,
    "h": 80,
    "qty": 1,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-00590480",
-   "slot": "chairs",
-   "store": "ik",
-   "name": "PINNTORP Stolica, svetlosmeđe bajcovano/borovina",
-   "url": "https://www.ikea.com/rs/sr/p/pinntorp-stolica-svetlosmede-bajcovano-borovina-00590480/",
-   "price": 4499,
-   "color": "smeđa",
-   "hex": "#814820",
-   "w": 42,
-   "d": 49,
-   "h": 90,
-   "qty": 1,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-60566745",
@@ -2709,7 +2665,7 @@
    "d": 51,
    "h": 75,
    "qty": 1,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-40605253",
@@ -2724,7 +2680,7 @@
    "d": 45,
    "h": 76,
    "qty": 1,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-90530627",
@@ -2739,7 +2695,7 @@
    "d": 54,
    "h": 80,
    "qty": 1,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-50629951",
@@ -2753,7 +2709,7 @@
    "w": 222,
    "d": 96,
    "h": 78,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-49440597",
@@ -2769,21 +2725,7 @@
    "w": 228,
    "d": 95,
    "h": 83,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-30541582",
-   "slot": "sofa",
-   "store": "ik",
-   "name": "BÅRSLÖV Trosed ležaj, Tibbleby svetlosiva-tirkizna",
-   "url": "https://www.ikea.com/rs/sr/p/barsloev-trosed-lezaj-tibbleby-svetlosiva-tirkizna-30541582/",
-   "price": 64999,
-   "color": "bež",
-   "hex": "#f4f3d7",
-   "w": 236,
-   "d": 109,
-   "h": 75,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-30583384",
@@ -2796,7 +2738,7 @@
    "w": 232,
    "d": 89,
    "h": 80,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-09491254",
@@ -2810,7 +2752,7 @@
    "w": 244,
    "d": 96,
    "h": 91,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-00535894",
@@ -2824,7 +2766,7 @@
    "w": 66.2,
    "d": 72.3,
    "h": 99.6,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-20594750",
@@ -2838,7 +2780,7 @@
    "w": 76,
    "d": 72,
    "h": 68,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-10624328",
@@ -2851,37 +2793,7 @@
    "w": 65,
    "d": 74,
    "h": 75,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-69240823",
-   "slot": "armchair",
-   "store": "ik",
-   "name": "POÄNG Fotelja, brezov furnir/Knisa crna",
-   "url": "https://www.ikea.com/rs/sr/p/poaeng-fotelja-brezov-furnir-knisa-crna-s69240823/",
-   "price": 7999,
-   "color": "bež / crna",
-   "hex": "#f4f3d7",
-   "regular": 9499,
-   "until": "2027-03-03",
-   "w": 68,
-   "d": 82,
-   "h": 100,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-40104294",
-   "slot": "coffee",
-   "store": "ik",
-   "name": "LACK Stočić za kafu, crnosmeđa, 90x55 cm",
-   "url": "https://www.ikea.com/rs/sr/p/lack-stocic-za-kafu-crnosmeda-40104294/",
-   "price": 2499,
-   "color": "smeđa / crna",
-   "hex": "#814820",
-   "w": 90,
-   "d": 55,
-   "h": 45,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-20586552",
@@ -2895,22 +2807,7 @@
    "d": 97,
    "h": 38,
    "round": true,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-70497582",
-   "slot": "coffee",
-   "store": "ik",
-   "name": "FRÖTORP Stočić za kafu, boja antracita im. mermera/crna staklo, 88 cm",
-   "url": "https://www.ikea.com/rs/sr/p/froetorp-stocic-za-kafu-boja-antracita-im-mermera-crna-staklo-70497582/",
-   "price": 14999,
-   "color": "crna",
-   "hex": "#000000",
-   "w": 88,
-   "d": 88,
-   "h": 35,
-   "round": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-30635849",
@@ -2924,37 +2821,7 @@
    "w": 110,
    "d": 68,
    "h": 35,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-30500355",
-   "slot": "coffee",
-   "store": "ik",
-   "name": "BORGEBY Stočić za kafu, crna, 70 cm",
-   "url": "https://www.ikea.com/rs/sr/p/borgeby-stocic-za-kafu-crna-30500355/",
-   "price": 12999,
-   "color": "crna",
-   "hex": "#000000",
-   "w": 70,
-   "d": 70,
-   "h": 42,
-   "round": true,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-79507893",
-   "slot": "tvunit",
-   "store": "ik",
-   "name": "BESTÅ TV stalaža s vratima, tamnosiva/Lappviken tamnosiva, 180x42x38 cm",
-   "url": "https://www.ikea.com/rs/sr/p/besta-tv-stalaza-s-vratima-tamnosiva-lappviken-tamnosiva-s79507893/",
-   "price": 13900,
-   "color": "tamnosiva/Lappviken tamnosiva",
-   "regular": 16400,
-   "until": "2027-03-03",
-   "w": 180,
-   "d": 42,
-   "h": 38,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-40597818",
@@ -2968,7 +2835,7 @@
    "w": 176.4,
    "d": 48.2,
    "h": 66.1,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-90339290",
@@ -2982,7 +2849,7 @@
    "w": 150,
    "d": 36,
    "h": 54,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-40337694",
@@ -2996,7 +2863,7 @@
    "w": 120,
    "d": 41,
    "h": 53,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-00625521",
@@ -3009,7 +2876,7 @@
    "w": 90,
    "d": 36,
    "h": 45,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-60488880",
@@ -3023,7 +2890,7 @@
    "w": 176.8,
    "d": 37.1,
    "h": 55.8,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-20426808",
@@ -3037,7 +2904,7 @@
    "w": 300,
    "d": 200,
    "h": 1,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-20595698",
@@ -3051,7 +2918,7 @@
    "w": 230,
    "d": 160,
    "h": 1,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-40636966",
@@ -3065,7 +2932,7 @@
    "w": 300,
    "d": 200,
    "h": 1,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-10623220",
@@ -3079,7 +2946,7 @@
    "w": 230,
    "d": 160,
    "h": 1,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-30580922",
@@ -3093,7 +2960,7 @@
    "w": 195,
    "d": 133,
    "h": 1,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-10430368",
@@ -3105,19 +2972,7 @@
    "color": "crna / bela",
    "hex": "#000000",
    "h": 150,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-30566737",
-   "slot": "floorlamp",
-   "store": "ik",
-   "name": "STRANDAD Podna lampa, bela/crna",
-   "url": "https://www.ikea.com/rs/sr/p/strandad-podna-lampa-bela-crna-30566737/",
-   "price": 1199,
-   "color": "crna / bela",
-   "hex": "#000000",
-   "h": 112,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-00321317",
@@ -3129,7 +2984,7 @@
    "color": "žuta / bela",
    "hex": "#ffdb00",
    "h": 155,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-69929233",
@@ -3144,7 +2999,7 @@
    "d": 209,
    "h": 92,
    "needsBase": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-30629985",
@@ -3159,22 +3014,7 @@
    "d": 209,
    "h": 116,
    "needsBase": true,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-69627985",
-   "slot": "bed",
-   "store": "ik",
-   "name": "STORKLINTA Okvir kreveta, im. hrastovine/Luröy, 160x200 cm",
-   "url": "https://www.ikea.com/rs/sr/p/storklinta-okvir-kreveta-im-hrastovine-luroey-s69627985/",
-   "price": 29999,
-   "color": "smeđa",
-   "hex": "#814820",
-   "w": 169,
-   "d": 209,
-   "h": 101,
-   "needsBase": false,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-00458895",
@@ -3189,7 +3029,7 @@
    "d": 207,
    "h": 112,
    "needsBase": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-90608126",
@@ -3204,7 +3044,7 @@
    "d": 208,
    "h": 113,
    "needsBase": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-10492672",
@@ -3219,7 +3059,7 @@
    "d": 207,
    "h": 86,
    "needsBase": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-50570187",
@@ -3234,7 +3074,7 @@
    "d": 209,
    "h": 135,
    "needsBase": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-90160211",
@@ -3248,7 +3088,7 @@
    "w": 90,
    "d": 200,
    "h": 4,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-09481354",
@@ -3262,7 +3102,7 @@
    "w": 140,
    "d": 200,
    "h": 4,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-20469949",
@@ -3278,21 +3118,7 @@
    "w": 160,
    "d": 200,
    "h": 24,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-10480848",
-   "slot": "mattress",
-   "store": "ik",
-   "name": "ÅGOTNES Dušek od pene, tvrdo,/svetloplava, 160x200 cm",
-   "url": "https://www.ikea.com/rs/sr/p/agotnes-dusek-od-pene-tvrdo-svetloplava-10480848/",
-   "price": 8999,
-   "color": "plava",
-   "hex": "#0058a3",
-   "w": 160,
-   "d": 200,
-   "h": 10,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-30450751",
@@ -3306,7 +3132,7 @@
    "w": 160,
    "d": 200,
    "h": 28,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-90478479",
@@ -3320,7 +3146,7 @@
    "w": 160,
    "d": 200,
    "h": 26,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-70611629",
@@ -3334,7 +3160,7 @@
    "w": 82,
    "d": 60,
    "h": 194,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-40400478",
@@ -3348,7 +3174,7 @@
    "w": 78,
    "d": 50,
    "h": 190,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-39624912",
@@ -3362,7 +3188,7 @@
    "w": 120,
    "d": 56.8,
    "h": 241.1,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-80437234",
@@ -3376,7 +3202,7 @@
    "w": 79,
    "d": 55,
    "h": 176,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-90437238",
@@ -3390,21 +3216,7 @@
    "w": 117,
    "d": 55,
    "h": 176,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-79502796",
-   "slot": "wardrobe",
-   "store": "ik",
-   "name": "PAX / HASVIK Garderober, bela/bela, 150x66x201 cm",
-   "url": "https://www.ikea.com/rs/sr/p/pax-hasvik-garderober-bela-bela-s79502796/",
-   "price": 45000,
-   "color": "bela",
-   "hex": "#ffffff",
-   "w": 150,
-   "d": 66,
-   "h": 201.2,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-40627684",
@@ -3418,7 +3230,7 @@
    "w": 42,
    "d": 41,
    "h": 56,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-00576318",
@@ -3432,7 +3244,7 @@
    "w": 37,
    "d": 28,
    "h": 45,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-40561763",
@@ -3448,7 +3260,7 @@
    "w": 38,
    "d": 40,
    "h": 75,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-10234942",
@@ -3462,7 +3274,7 @@
    "w": 39,
    "d": 41,
    "h": 53,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-80593597",
@@ -3476,7 +3288,7 @@
    "w": 54,
    "d": 38,
    "h": 58,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-60573538",
@@ -3489,7 +3301,7 @@
    "hex": "#f4f3d7",
    "w": 18,
    "h": 30,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-30321373",
@@ -3501,19 +3313,7 @@
    "color": "žuta / bela",
    "hex": "#ffdb00",
    "h": 55,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-20046988",
-   "slot": "lamps",
-   "store": "ik",
-   "name": "LAMPAN Stona lampa, bela, 29 cm",
-   "url": "https://www.ikea.com/rs/sr/p/lampan-stona-lampa-bela-20046988/",
-   "price": 599,
-   "color": "bela",
-   "hex": "#ffffff",
-   "h": 29,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-60523765",
@@ -3527,7 +3327,7 @@
    "w": 59.5,
    "d": 57.2,
    "h": 85.5,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-70525467",
@@ -3541,7 +3341,7 @@
    "w": 59.5,
    "d": 62.8,
    "h": 85.5,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-00397307",
@@ -3555,7 +3355,7 @@
    "w": 52,
    "d": 18,
    "h": 39,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-10530259",
@@ -3569,36 +3369,7 @@
    "w": 49,
    "d": 28,
    "h": 135,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-40587697",
-   "slot": "hall",
-   "store": "ik",
-   "name": "GULLABERG Cipelarnik s 2 odeljka, siva, 88x30x122 cm",
-   "url": "https://www.ikea.com/rs/sr/p/gullaberg-cipelarnik-s-2-odeljka-siva-40587697/",
-   "price": 12999,
-   "color": "siva",
-   "regular": 16999,
-   "until": "2027-03-03",
-   "w": 88,
-   "d": 30,
-   "h": 122,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-70530256",
-   "slot": "hall",
-   "store": "ik",
-   "name": "BISSA Cipelarnik s 2 odeljka, bela, 49x28x93 cm",
-   "url": "https://www.ikea.com/rs/sr/p/bissa-cipelarnik-s-2-odeljka-bela-70530256/",
-   "price": 3999,
-   "color": "bela",
-   "hex": "#ffffff",
-   "w": 49,
-   "d": 28,
-   "h": 93,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-60531893",
@@ -3612,7 +3383,7 @@
    "w": 50,
    "d": 8,
    "h": 13,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-10500059",
@@ -3626,7 +3397,7 @@
    "w": 57,
    "d": 5,
    "h": 5,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-40519887",
@@ -3640,7 +3411,7 @@
    "w": 28,
    "d": 2,
    "h": 3,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-39269016",
@@ -3651,7 +3422,7 @@
    "price": 11799,
    "color": "bež / siva",
    "hex": "#f4f3d7",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-79529098",
@@ -3664,19 +3435,7 @@
    "hex": "#814820",
    "w": 60,
    "d": 62,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-29575342",
-   "slot": "terrace",
-   "store": "ik",
-   "name": "TÄRNÖ Sto i 2 stolice, spolja, crno/svetlosmeđe bajcovano sklopivo/sklopivo Kuddarna svetlosivobež, 55x54 cm",
-   "url": "https://www.ikea.com/rs/sr/p/taernoe-sto-i-2-stolice-spolja-crno-svetlosmede-bajcovano-sklopivo-sklopivo-kuddarna-svetlosivobez-s29575342/",
-   "price": 8999,
-   "color": "crno/svetlosmeđe bajcovano sklopivo/sklopivo Kuddarna svetlosivobež",
-   "w": 55,
-   "d": 54,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-00602567",
@@ -3690,22 +3449,7 @@
    "d": 2,
    "h": 300,
    "pack": 2,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-50562125",
-   "slot": "curtains",
-   "store": "ik",
-   "name": "STENFRÖ Tanke zavese, 1 par, bela/s trakom za nabiranje, 145x300 cm",
-   "url": "https://www.ikea.com/rs/sr/p/stenfroe-tanke-zavese-1-par-bela-s-trakom-za-nabiranje-50562125/",
-   "price": 1999,
-   "color": "bela",
-   "hex": "#ffffff",
-   "w": 145,
-   "d": 2,
-   "h": 300,
-   "pack": 2,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-20491040",
@@ -3720,22 +3464,7 @@
    "d": 2,
    "h": 300,
    "pack": 2,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-40597173",
-   "slot": "curtains",
-   "store": "ik",
-   "name": "GINSTMOTT Zavese, 1 par, bež/s trakom za nabiranje, 145x300 cm",
-   "url": "https://www.ikea.com/rs/sr/p/ginstmott-zavese-1-par-bez-s-trakom-za-nabiranje-40597173/",
-   "price": 3499,
-   "color": "bež",
-   "hex": "#f4f3d7",
-   "w": 145,
-   "d": 2,
-   "h": 300,
-   "pack": 2,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-30489536",
@@ -3747,7 +3476,7 @@
    "color": "bela",
    "hex": "#ffffff",
    "w": 210,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-70117172",
@@ -3758,7 +3487,7 @@
    "price": 299,
    "color": "bela",
    "hex": "#ffffff",
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-10549409",
@@ -3770,7 +3499,7 @@
    "color": "žuta / bela",
    "hex": "#ffdb00",
    "h": 170,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "ik-29613301",
@@ -3782,32 +3511,7 @@
    "color": "bela",
    "hex": "#ffffff",
    "w": 45,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-00508536",
-   "slot": "pendant",
-   "store": "ik",
-   "name": "SINNERLIG Visilica, bambus/ručni rad, 27 cm",
-   "url": "https://www.ikea.com/rs/sr/p/sinnerlig-visilica-bambus-rucni-rad-00508536/",
-   "price": 4999,
-   "color": "bež",
-   "hex": "#f4f3d7",
-   "w": 27,
-   "h": 28,
-   "checked": "2026-12-05"
-  },
-  {
-   "id": "ik-10522481",
-   "slot": "pendant",
-   "store": "ik",
-   "name": "ZEBRASÄV Visilica, bela/plastika, 46 cm",
-   "url": "https://www.ikea.com/rs/sr/p/zebrasaev-visilica-bela-plastika-10522481/",
-   "price": 499,
-   "color": "bela",
-   "hex": "#ffffff",
-   "h": 24,
-   "checked": "2026-12-05"
+   "checked": "2026-12-06"
   },
   {
    "id": "jysk-rs-trosed-egense-tamno-siva-tkanina",
@@ -3818,7 +3522,7 @@
    "price": 32500,
    "color": "tamno siva tkanina",
    "hex": "#4d4e50",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 46999,
    "until": "2026-12-30",
    "w": 200,
@@ -3834,7 +3538,7 @@
    "price": 46999,
    "color": "pesak tkanina",
    "hex": "#d3c3a6",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 200,
    "d": 80,
    "h": 80
@@ -3848,7 +3552,7 @@
    "price": 35000,
    "color": "siva tkanina",
    "hex": "#9a9a97",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 44999,
    "until": "2026-12-30",
    "w": 216,
@@ -3864,7 +3568,7 @@
    "price": 40000,
    "color": "crna koža",
    "hex": "#1f1f20",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 49999,
    "until": "2026-12-30",
    "w": 216,
@@ -3880,7 +3584,7 @@
    "price": 32500,
    "color": "siva",
    "hex": "#9a9a97",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 64999,
    "until": "2026-12-30",
    "w": 210,
@@ -3896,7 +3600,7 @@
    "price": 64999,
    "color": "svetlo siva tkanina",
    "hex": "#c6c6c3",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 210,
    "d": 84,
    "h": 85
@@ -3910,7 +3614,7 @@
    "price": 37500,
    "color": "ovalni bež tkanina",
    "hex": "#d3c3a6",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 46999,
    "until": "2026-12-30",
    "w": 191,
@@ -3926,28 +3630,12 @@
    "price": 50000,
    "color": "bež tkanina",
    "hex": "#d3c3a6",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 64999,
    "until": "2026-12-30",
    "w": 223,
    "d": 84,
    "h": 86
-  },
-  {
-   "id": "jysk-rs-fotelja-uldum-siva-tkanina-crna",
-   "slot": "armchair",
-   "store": "jysk",
-   "name": "Fotelja ULDUM siva tkanina/crna",
-   "url": "https://jysk.rs/dnevna-soba/fotelje/fotelja-uldum-siva-tkanina-crna",
-   "price": 13500,
-   "color": "siva tkanina/crna",
-   "hex": "#9a9a97",
-   "checked": "2026-12-05",
-   "regular": 16999,
-   "until": "2026-12-30",
-   "w": 72,
-   "d": 80,
-   "h": 97
   },
   {
    "id": "jysk-rs-fotelja-hundested-prljavo-bela-tedi-natur-hrast",
@@ -3958,7 +3646,7 @@
    "price": 21999,
    "color": "prljavo bela tedi/natur hrast",
    "hex": "#f2f1ec",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 72,
    "d": 80,
    "h": 98
@@ -3972,7 +3660,7 @@
    "price": 8000,
    "color": "bež tkanina/hrast",
    "hex": "#d3c3a6",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 15999,
    "until": "2026-12-29",
    "w": 66,
@@ -3988,7 +3676,7 @@
    "price": 15999,
    "color": "siva tkanina/hrast",
    "hex": "#9a9a97",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 66,
    "d": 68,
    "h": 84
@@ -4002,7 +3690,7 @@
    "price": 1500,
    "color": "boja travertina",
    "hex": "#d8ccb6",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 2599,
    "w": 60,
    "d": 60,
@@ -4017,7 +3705,7 @@
    "price": 2750,
    "color": "bela/bambus",
    "hex": "#f2f1ec",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 55,
    "d": 55,
    "h": 45
@@ -4031,7 +3719,7 @@
    "price": 2999,
    "color": "boja hrasta/crna",
    "hex": "#1f1f20",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 55,
    "d": 55,
    "h": 45,
@@ -4046,7 +3734,7 @@
    "price": 4699,
    "color": "hrast/crna",
    "hex": "#1f1f20",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 70,
    "d": 70,
    "h": 43,
@@ -4061,7 +3749,7 @@
    "price": 3500,
    "color": "divlji natur hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 7999,
    "w": 55,
    "d": 55,
@@ -4077,7 +3765,7 @@
    "price": 11999,
    "color": "svetlo braon",
    "hex": "#6b4a33",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 61,
    "d": 101,
    "h": 40
@@ -4091,7 +3779,7 @@
    "price": 2000,
    "color": "crna",
    "hex": "#1f1f20",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 90,
    "d": 24,
    "h": 49
@@ -4105,7 +3793,7 @@
    "price": 11000,
    "color": "bež",
    "hex": "#d3c3a6",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 13999,
    "until": "2026-12-30",
    "w": 100,
@@ -4121,7 +3809,7 @@
    "price": 12500,
    "color": "boja hrasta/crna",
    "hex": "#1f1f20",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 15999,
    "until": "2026-12-30",
    "w": 130,
@@ -4137,7 +3825,7 @@
    "price": 12500,
    "color": "natur hrast",
    "hex": "#bf9767",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 15999,
    "until": "2026-12-30",
    "w": 108,
@@ -4153,7 +3841,7 @@
    "price": 13500,
    "color": "svetao hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 16999,
    "until": "2026-12-30",
    "w": 175,
@@ -4169,7 +3857,7 @@
    "price": 15000,
    "color": "natur hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 19999,
    "until": "2026-12-30",
    "w": 180,
@@ -4185,7 +3873,7 @@
    "price": 10000,
    "color": "natur hrast/crna",
    "hex": "#1f1f20",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 18999,
    "until": "2026-12-30",
    "w": 105,
@@ -4202,7 +3890,7 @@
    "price": 10500,
    "color": "natur hrast/crna",
    "hex": "#1f1f20",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 20999,
    "until": "2026-12-30",
    "w": 80,
@@ -4218,25 +3906,11 @@
    "price": 17999,
    "color": "bela/natur",
    "hex": "#f2f1ec",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 105,
    "d": 105,
    "h": 75,
    "round": true
-  },
-  {
-   "id": "jysk-rs-trpezarijski-sto-jegind-80x130-bela-natur",
-   "slot": "table",
-   "store": "jysk",
-   "name": "Trpezarijski sto JEGIND 80x130 bela/natur",
-   "url": "https://jysk.rs/trpezarija/trpezarijski-stolovi/trpezarijski-sto-jegind-80x130-bela-natur",
-   "price": 18999,
-   "color": "bela/natur",
-   "hex": "#f2f1ec",
-   "checked": "2026-12-04",
-   "w": 80,
-   "d": 130,
-   "h": 75
   },
   {
    "id": "jysk-rs-trpezarijski-sto-munkeby-90x180-topao-hrast-boja",
@@ -4247,7 +3921,7 @@
    "price": 11750,
    "color": "topao hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 25999,
    "w": 90,
    "d": 180,
@@ -4262,7 +3936,7 @@
    "price": 14000,
    "color": "topao hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 29999,
    "w": 100,
    "d": 220,
@@ -4277,7 +3951,7 @@
    "price": 2000,
    "color": "bež tkanina",
    "hex": "#d3c3a6",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 40,
    "d": 48,
    "h": 81,
@@ -4292,7 +3966,7 @@
    "price": 2350,
    "color": "crna koža/crna",
    "hex": "#1f1f20",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 44,
    "d": 49,
    "h": 99,
@@ -4307,7 +3981,7 @@
    "price": 3000,
    "color": "asfalt s. tk/natur hrast boja",
    "hex": "#4d4e50",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 5999,
    "until": "2026-12-30",
    "w": 44,
@@ -4324,7 +3998,7 @@
    "price": 3000,
    "color": "bela/natur hrast boja",
    "hex": "#f2f1ec",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 5999,
    "until": "2026-12-30",
    "w": 44,
@@ -4341,7 +4015,7 @@
    "price": 3000,
    "color": "crna koža/natur hrast",
    "hex": "#1f1f20",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 5999,
    "until": "2026-12-30",
    "w": 44,
@@ -4358,7 +4032,7 @@
    "price": 3000,
    "color": "tamno braon/natur hrast",
    "hex": "#bf9767",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 5999,
    "until": "2026-12-30",
    "w": 45,
@@ -4375,7 +4049,7 @@
    "price": 30000,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 39999,
    "until": "2026-12-30",
    "w": 164,
@@ -4392,7 +4066,7 @@
    "price": 30000,
    "color": "natur hrast",
    "hex": "#bf9767",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 39999,
    "until": "2026-12-30",
    "w": 164,
@@ -4409,7 +4083,7 @@
    "price": 44999,
    "color": "siva tkanina",
    "hex": "#9a9a97",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 174,
    "d": 216,
    "h": 101,
@@ -4424,7 +4098,7 @@
    "price": 35000,
    "color": "sa odlaganjem tamno siva tkanina",
    "hex": "#4d4e50",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 69999,
    "until": "2026-12-30",
    "w": 181,
@@ -4441,7 +4115,7 @@
    "price": 42500,
    "color": "bela/divlji natur hrast boja",
    "hex": "#f2f1ec",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 52999,
    "until": "2026-12-30",
    "w": 170,
@@ -4458,7 +4132,7 @@
    "price": 34999,
    "color": "divlji tamni hrast boja",
    "hex": "#6d4f36",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 170,
    "d": 207,
    "h": 101,
@@ -4473,7 +4147,7 @@
    "price": 35000,
    "color": "divlji natur hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 165,
    "d": 205,
    "h": 91,
@@ -4488,7 +4162,7 @@
    "price": 35000,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 165,
    "d": 205,
    "h": 91,
@@ -4503,7 +4177,7 @@
    "price": 14000,
    "color": "FLEX",
    "hex": "#cfcac2",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 89,
    "d": 196,
    "h": 5
@@ -4517,7 +4191,7 @@
    "price": 2250,
    "color": "",
    "hex": "#cfcac2",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 79.7,
    "d": 190,
    "h": 1.5
@@ -4531,7 +4205,7 @@
    "price": 16500,
    "color": "srednje",
    "hex": "#cfcac2",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 160,
    "d": 200,
    "h": 16
@@ -4545,24 +4219,10 @@
    "price": 54999,
    "color": "tvrd",
    "hex": "#cfcac2",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 160,
    "d": 200,
    "h": 19
-  },
-  {
-   "id": "jysk-rs-dusek-sa-oprugama-160x200cm-tenna-srednje",
-   "slot": "mattress",
-   "store": "jysk",
-   "name": "Dušek sa oprugama 160x200cm TENNA srednje",
-   "url": "https://jysk.rs/spavaca-soba/duseci/duseci-sa-oprugama/dusek-sa-oprugama-160x200cm-tenna-srednje",
-   "price": 89999,
-   "color": "srednje",
-   "hex": "#cfcac2",
-   "checked": "2026-12-05",
-   "w": 160,
-   "d": 200,
-   "h": 22
   },
   {
    "id": "jysk-rs-dusek-sa-oprugama-160x200cm-tya-veoma-tvrd-srednje",
@@ -4573,7 +4233,7 @@
    "price": 35000,
    "color": "tvrd/srednje",
    "hex": "#cfcac2",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 69999,
    "until": "2026-12-30",
    "w": 160,
@@ -4589,7 +4249,7 @@
    "price": 52000,
    "color": "bela tvrd",
    "hex": "#f2f1ec",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 129999,
    "until": "2026-12-30",
    "w": 160,
@@ -4605,7 +4265,7 @@
    "price": 9000,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 78,
    "d": 50,
    "h": 176
@@ -4619,7 +4279,7 @@
    "price": 18500,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 97,
    "d": 50,
    "h": 176
@@ -4633,7 +4293,7 @@
    "price": 20000,
    "color": "svetao hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 97,
    "d": 50,
    "h": 176
@@ -4647,7 +4307,7 @@
    "price": 21500,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 145,
    "d": 50,
    "h": 176
@@ -4661,7 +4321,7 @@
    "price": 23500,
    "color": "svetao hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 145,
    "d": 50,
    "h": 176
@@ -4675,7 +4335,7 @@
    "price": 20000,
    "color": "bela/beton siva",
    "hex": "#9a9a97",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 80,
    "d": 51,
    "h": 193
@@ -4689,7 +4349,7 @@
    "price": 20000,
    "color": "travertin/bež",
    "hex": "#d3c3a6",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 80,
    "d": 50,
    "h": 193
@@ -4703,7 +4363,7 @@
    "price": 20000,
    "color": "bela/natur hrast boja",
    "hex": "#f2f1ec",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 80,
    "d": 51,
    "h": 193
@@ -4717,7 +4377,7 @@
    "price": 2250,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 38,
    "d": 30,
    "h": 47
@@ -4731,7 +4391,7 @@
    "price": 2750,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 41,
    "d": 32,
    "h": 48
@@ -4745,7 +4405,7 @@
    "price": 3000,
    "color": "svetao hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 41,
    "d": 32,
    "h": 48
@@ -4759,7 +4419,7 @@
    "price": 4000,
    "color": "boja bambusa/bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "regular": 5499,
    "until": "2026-12-30",
    "w": 45,
@@ -4775,7 +4435,7 @@
    "price": 5000,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 41,
    "d": 48,
    "h": 56
@@ -4789,7 +4449,7 @@
    "price": 5500,
    "color": "svetao hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 41,
    "d": 48,
    "h": 56
@@ -4803,7 +4463,7 @@
    "price": 2500,
    "color": "tamno siva",
    "hex": "#4d4e50",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 70,
    "d": 34,
    "h": 90
@@ -4817,7 +4477,7 @@
    "price": 4000,
    "color": "bež",
    "hex": "#d3c3a6",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 50,
    "d": 28,
    "h": 88
@@ -4831,7 +4491,7 @@
    "price": 6000,
    "color": "hrast",
    "hex": "#bf9767",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 65,
    "d": 25,
    "h": 85
@@ -4845,10 +4505,341 @@
    "price": 6000,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-05",
+   "checked": "2026-12-06",
    "w": 65,
    "d": 25,
    "h": 85
+  },
+  {
+   "id": "ik-40600062",
+   "slot": "oven",
+   "store": "ik",
+   "name": "STENABY Rerna s ventilatorom, funkcija roštilja crna/IKEA 300",
+   "url": "https://www.ikea.com/rs/sr/p/stenaby-rerna-s-ventilatorom-funkcija-rostilja-crna-ikea-300-40600062/",
+   "price": 34999,
+   "color": "crna",
+   "hex": "#000000",
+   "w": 59.5,
+   "d": 54.6,
+   "h": 59,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "ik-80568239",
+   "slot": "table",
+   "store": "ik",
+   "name": "ROSENTORP Produživi sto, bela, 110/155 cm",
+   "url": "https://www.ikea.com/rs/sr/p/rosentorp-produzivi-sto-bela-80568239/",
+   "price": 37999,
+   "color": "bela",
+   "hex": "#ffffff",
+   "w": 110,
+   "d": 110,
+   "h": 75,
+   "round": true,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "ik-90635177",
+   "slot": "chairs",
+   "store": "ik",
+   "name": "PINNTORP Stolica, belo bajcovano/borovina",
+   "url": "https://www.ikea.com/rs/sr/p/pinntorp-stolica-belo-bajcovano-borovina-90635177/",
+   "price": 4499,
+   "color": "bela",
+   "hex": "#ffffff",
+   "w": 42,
+   "d": 49,
+   "h": 90,
+   "qty": 1,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "ik-80541589",
+   "slot": "sofa",
+   "store": "ik",
+   "name": "BÅRSLÖV Trosed ležaj, Tibbleby bež/siva",
+   "url": "https://www.ikea.com/rs/sr/p/barsloev-trosed-lezaj-tibbleby-bez-siva-80541589/",
+   "price": 64999,
+   "color": "bež / siva",
+   "hex": "#f4f3d7",
+   "w": 236,
+   "d": 109,
+   "h": 75,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "ik-40555309",
+   "slot": "armchair",
+   "store": "ik",
+   "name": "SKÅLBODA Fotelja, narandžasta",
+   "url": "https://www.ikea.com/rs/sr/p/skalboda-fotelja-narandzasta-40555309/",
+   "price": 9999,
+   "color": "narandžasta",
+   "hex": "#ff9a02",
+   "w": 64,
+   "d": 69,
+   "h": 71,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "ik-70622091",
+   "slot": "coffee",
+   "store": "ik",
+   "name": "FRÖTORP Stočić za kafu, bela hromirano/bela staklo, 88 cm",
+   "url": "https://www.ikea.com/rs/sr/p/froetorp-stocic-za-kafu-bela-hromirano-bela-staklo-70622091/",
+   "price": 17999,
+   "color": "bela",
+   "hex": "#ffffff",
+   "w": 88,
+   "d": 88,
+   "h": 35,
+   "round": true,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "ik-70239710",
+   "slot": "coffee",
+   "store": "ik",
+   "name": "STOCKHOLM Stočić za kafu, orahov furnir, 180x59 cm",
+   "url": "https://www.ikea.com/rs/sr/p/stockholm-stocic-za-kafu-orahov-furnir-70239710/",
+   "price": 37999,
+   "color": "orahov furnir",
+   "w": 180,
+   "d": 59,
+   "h": 40,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "ik-89330691",
+   "slot": "tvunit",
+   "store": "ik",
+   "name": "BESTÅ TV stalaža s vratima, bela/Lappviken bela, 180x42x38 cm",
+   "url": "https://www.ikea.com/rs/sr/p/besta-tv-stalaza-s-vratima-bela-lappviken-bela-s89330691/",
+   "price": 13900,
+   "color": "bela/Lappviken bela",
+   "regular": 16400,
+   "until": "2027-03-03",
+   "w": 180,
+   "d": 42,
+   "h": 38,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "ik-30543835",
+   "slot": "floorlamp",
+   "store": "ik",
+   "name": "FLYGHÖJD Podna lampa, mesing/zeleno-siva",
+   "url": "https://www.ikea.com/rs/sr/p/flyghoejd-podna-lampa-mesing-zeleno-siva-30543835/",
+   "price": 4999,
+   "color": "siva / zelena / žuta",
+   "hex": "#949494",
+   "h": 143,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "ik-30615549",
+   "slot": "bed",
+   "store": "ik",
+   "name": "STORKLINTA Okvir kreveta, bela, 160x200 cm",
+   "url": "https://www.ikea.com/rs/sr/p/storklinta-okvir-kreveta-bela-30615549/",
+   "price": 19999,
+   "color": "bela",
+   "hex": "#ffffff",
+   "w": 169,
+   "d": 209,
+   "h": 101,
+   "needsBase": true,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "ik-10451290",
+   "slot": "mattress",
+   "store": "ik",
+   "name": "VESTMARKA Dušek s oprugama, tvrdo,/svetloplava, 160x200 cm",
+   "url": "https://www.ikea.com/rs/sr/p/vestmarka-dusek-s-oprugama-tvrdo-svetloplava-10451290/",
+   "price": 19999,
+   "color": "plava / bela",
+   "hex": "#0058a3",
+   "w": 160,
+   "d": 200,
+   "h": 18,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "ik-00609903",
+   "slot": "wardrobe",
+   "store": "ik",
+   "name": "GULLABERG Garderober, siva, 128x64x201 cm",
+   "url": "https://www.ikea.com/rs/sr/p/gullaberg-garderober-siva-00609903/",
+   "price": 39999,
+   "color": "siva",
+   "hex": "#949494",
+   "regular": 49999,
+   "until": "2027-03-03",
+   "w": 128,
+   "d": 64,
+   "h": 201,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "ik-40643306",
+   "slot": "lamps",
+   "store": "ik",
+   "name": "SPETSBOJ Stona lampa, podesivog intenziteta/svetloplava, 22 cm",
+   "url": "https://www.ikea.com/rs/sr/p/spetsboj-stona-lampa-podesivog-intenziteta-svetloplava-40643306/",
+   "price": 1299,
+   "color": "plava",
+   "hex": "#0058a3",
+   "w": 12,
+   "h": 22,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "ik-50587692",
+   "slot": "hall",
+   "store": "ik",
+   "name": "GULLABERG Cipelarnik s 2 odeljka, bela, 88x30x122 cm",
+   "url": "https://www.ikea.com/rs/sr/p/gullaberg-cipelarnik-s-2-odeljka-bela-50587692/",
+   "price": 12999,
+   "color": "bela",
+   "hex": "#ffffff",
+   "regular": 16999,
+   "until": "2027-03-03",
+   "w": 88,
+   "d": 30,
+   "h": 122,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "ik-50587710",
+   "slot": "hall",
+   "store": "ik",
+   "name": "GULLABERG Cipelarnik s 4 odeljka, bela, 105x22x107 cm",
+   "url": "https://www.ikea.com/rs/sr/p/gullaberg-cipelarnik-s-4-odeljka-bela-50587710/",
+   "price": 9999,
+   "color": "bela",
+   "regular": 14999,
+   "until": "2027-03-03",
+   "w": 105,
+   "d": 22,
+   "h": 107,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "ik-99575254",
+   "slot": "terrace",
+   "store": "ik",
+   "name": "NÄMMARÖ Sto i 2 sklopive stolice, spolja, svetlosmeđe bajcovano/Kuddarna svetla sivobež, 75x63 cm",
+   "url": "https://www.ikea.com/rs/sr/p/naemmaroe-sto-i-2-sklopive-stolice-spolja-svetlosmede-bajcovano-kuddarna-svetla-sivobez-s99575254/",
+   "price": 16799,
+   "color": "svetlosmeđe bajcovano/Kuddarna svetla sivobež",
+   "w": 75,
+   "d": 63,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "ik-00594893",
+   "slot": "curtains",
+   "store": "ik",
+   "name": "STENFRÖ Tanke zavese, 1 par, roze/s trakom za nabiranje, 145x300 cm",
+   "url": "https://www.ikea.com/rs/sr/p/stenfroe-tanke-zavese-1-par-roze-s-trakom-za-nabiranje-00594893/",
+   "price": 2299,
+   "color": "roze",
+   "hex": "#ffb8c3",
+   "w": 145,
+   "d": 2,
+   "h": 300,
+   "pack": 2,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "ik-50605417",
+   "slot": "curtains",
+   "store": "ik",
+   "name": "GINSTMOTT Zavese, 1 par, tamnosiva/s nitnama, 145x300 cm",
+   "url": "https://www.ikea.com/rs/sr/p/ginstmott-zavese-1-par-tamnosiva-s-nitnama-50605417/",
+   "price": 3499,
+   "color": "siva",
+   "hex": "#949494",
+   "w": 145,
+   "d": 2,
+   "h": 300,
+   "pack": 2,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "ik-80397394",
+   "slot": "pendant",
+   "store": "ik",
+   "name": "SKURUP Visilica, crna, 19 cm",
+   "url": "https://www.ikea.com/rs/sr/p/skurup-visilica-crna-80397394/",
+   "price": 1299,
+   "color": "crna",
+   "hex": "#000000",
+   "w": 19,
+   "h": 14.5,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "ik-50610782",
+   "slot": "pendant",
+   "store": "ik",
+   "name": "VARPTROSS Visilica, bambus, 79 cm",
+   "url": "https://www.ikea.com/rs/sr/p/varptross-visilica-bambus-50610782/",
+   "price": 8499,
+   "color": "bež",
+   "hex": "#f4f3d7",
+   "w": 16,
+   "d": 79,
+   "h": 19,
+   "checked": "2026-12-06"
+  },
+  {
+   "id": "jysk-rs-fotelja-knudby-bez-tkanina-natur-hrast-boja",
+   "slot": "armchair",
+   "store": "jysk",
+   "name": "Fotelja KNUDBY bež tkanina/natur hrast boja",
+   "url": "https://jysk.rs/dnevna-soba/fotelje/fotelja-knudby-bez-tkanina-natur-hrast-boja",
+   "price": 9999,
+   "color": "bež tkanina/natur hrast boja",
+   "hex": "#d3c3a6",
+   "checked": "2026-12-06",
+   "w": 65,
+   "d": 78,
+   "h": 109
+  },
+  {
+   "id": "jysk-rs-trpezarijski-sto-krondal-90x180-mermer-crna-boja",
+   "slot": "table",
+   "store": "jysk",
+   "name": "Trpezarijski sto KRONDAL 90x180 mermer crna boja",
+   "url": "https://jysk.rs/trpezarija/trpezarijski-stolovi/trpezarijski-sto-krondal-90x180-mermer-crna-boja",
+   "price": 13500,
+   "color": "mermer crna boja",
+   "hex": "#1f1f20",
+   "checked": "2026-12-06",
+   "regular": 19999,
+   "until": "2026-12-30",
+   "w": 90,
+   "d": 180,
+   "h": 77
+  },
+  {
+   "id": "jysk-rs-dusek-sa-oprugama-160x200cm-tenna-tvrd",
+   "slot": "mattress",
+   "store": "jysk",
+   "name": "Dušek sa oprugama 160x200cm TENNA tvrd",
+   "url": "https://jysk.rs/spavaca-soba/duseci/duseci-sa-oprugama/dusek-sa-oprugama-160x200cm-tenna-tvrd",
+   "price": 36000,
+   "color": "tvrd",
+   "hex": "#cfcac2",
+   "checked": "2026-12-06",
+   "regular": 89999,
+   "until": "2026-12-30",
+   "w": 160,
+   "d": 200,
+   "h": 22
   }
  ]
 }
