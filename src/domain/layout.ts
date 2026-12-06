@@ -16,6 +16,8 @@ const opposite = (s: Side): Side => (({ n: 's', s: 'n', e: 'w', w: 'e' }) as con
 const perpendicular = (a: Side, b: Side) => (a === 'n' || a === 's') !== (b === 'n' || b === 's');
 
 type Span = [number, number];
+/** A door this close to a corner (m) swings over the wall beside it, where furniture is up to about this deep. */
+export const CORNER_DOOR = 0.6;
 function subtract(spans: Span[], cut: Span): Span[] {
   const out: Span[] = [];
   for (const [a, b] of spans) {
@@ -70,6 +72,22 @@ export function sideInfo(p: Project, r: Room, walls = deriveWalls(p)): SideInfo[
       // a door swings into the room that owns it: keep its whole width clear on that side plus the swing radius
       low = subtract(low, [s.a - pad, s.b + pad]);
       tall = subtract(tall, [s.a - pad, s.b + pad]);
+    }
+    // in a bedroom, a door close to a corner swings out over the start of the wall beside it: a bedside table or a
+    // wardrobe there would stop it from opening, so that stretch stays clear as well. (Kitchens and bathrooms are
+    // fitted around their doors by whoever plans them; their runs are left as drawn.)
+    for (const o of r.type === 'bedroom' ? p.openings : []) {
+      if (o.kind !== 'door' || o.room !== r.id) continue;
+      const s = openingSpan(o, p.rooms);
+      if (!s || s.axis === e.axis) continue;
+      const corner = Math.abs(s.c - e.a1) < 1e-3 ? e.a1 : Math.abs(s.c - e.a2) < 1e-3 ? e.a2 : null;
+      if (corner === null) continue;
+      const gap = e.c >= s.a && e.c <= s.b ? 0 : Math.min(Math.abs(s.a - e.c), Math.abs(s.b - e.c));
+      if (gap > CORNER_DOOR) continue;
+      const reach = s.b - s.a + 0.05;
+      const cut: Span = corner === e.a1 ? [e.a1, e.a1 + reach] : [e.a2 - reach, e.a2];
+      low = subtract(low, cut);
+      tall = subtract(tall, cut);
     }
     // radiators: nothing tall in front of them; a TV socket marks where the TV wants to be
     let tvAt: number | undefined;

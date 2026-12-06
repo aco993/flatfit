@@ -30,7 +30,7 @@ exports[`3D scene (geometry snapshot) > the demo flat, full height 1`] = `
   "terrace": "14 meshes · x 369..480 · y 0..84 · z -107..-6",
   "tv": "1 meshes · x 389..393 · y 80..136 · z 67..164",
   "tvunit": "7 meshes · x 353..394 · y 0..50 · z 41..191",
-  "wardrobe": "9 meshes · x 469..589 · y 0..200 · z 257..314",
+  "wardrobe": "9 meshes · x 506..626 · y 0..200 · z 257..314",
   "washer": "2 meshes · x 500..560 · y 0..85 · z 411..469",
   "worktop": "1 meshes · x 12..192 · y 86..90 · z 613..675",
 }
@@ -62,7 +62,7 @@ exports[`3D scene (geometry snapshot) > the demo flat, low walls of the overview
   "terrace": "14 meshes · x 369..480 · y 0..84 · z -107..-6",
   "tv": "1 meshes · x 389..393 · y 80..136 · z 67..164",
   "tvunit": "7 meshes · x 353..394 · y 0..50 · z 41..191",
-  "wardrobe": "9 meshes · x 469..589 · y 0..200 · z 257..314",
+  "wardrobe": "9 meshes · x 506..626 · y 0..200 · z 257..314",
   "washer": "2 meshes · x 500..560 · y 0..85 · z 411..469",
   "worktop": "1 meshes · x 12..192 · y 86..90 · z 613..675",
 }
@@ -71,7 +71,7 @@ exports[`3D scene (geometry snapshot) > the demo flat, low walls of the overview
 exports[`3D scene (geometry snapshot) > the two-room template 1`] = `
 {
   "armchair": "8 meshes · x 196..302 · y 0..80 · z 39..146",
-  "bed": "17 meshes · x 94..266 · y 0..100 · z 426..635",
+  "bed": "17 meshes · x 94..266 · y 0..100 · z 545..754",
   "chairs": "24 meshes · x 559..661 · y 0..84 · z 343..517",
   "coffee": "6 meshes · x 284..339 · y 0..45 · z 150..250",
   "curtains": "4 meshes · x 12..483 · y 2..247 · z 12..683",
@@ -84,9 +84,9 @@ exports[`3D scene (geometry snapshot) > the two-room template 1`] = `
   "hood": "1 meshes · x 702..732 · y 143..148 · z 149..207",
   "hooks": "1 meshes · x 471..474 · y 175..180 · z 510..560",
   "kitchen": "13 meshes · x 675..734 · y 0..218 · z 88..268",
-  "lamps": "6 meshes · x 62..298 · y 50..85 · z 434..458",
-  "mattress": "1 meshes · x 100..260 · y 24..44 · z 432..632",
-  "night": "2 meshes · x 54..306 · y 0..50 · z 426..466",
+  "lamps": "6 meshes · x 62..298 · y 50..85 · z 722..746",
+  "mattress": "1 meshes · x 100..260 · y 24..44 · z 548..748",
+  "night": "2 meshes · x 54..306 · y 0..50 · z 714..754",
   "oven": "1 meshes · x 676..678 · y 21..71 · z 149..207",
   "pendant": "6 meshes · x 163..627 · y 188..260 · z 183..607",
   "rods": "2 meshes · x 11..495 · y 246..249 · z 11..695",
@@ -98,7 +98,7 @@ exports[`3D scene (geometry snapshot) > the two-room template 1`] = `
   "terrace": "14 meshes · x 79..190 · y 0..84 · z -110..-9",
   "tv": "1 meshes · x 7..11 · y 80..136 · z 156..254",
   "tvunit": "7 meshes · x 6..47 · y 0..50 · z 130..280",
-  "wardrobe": "9 meshes · x 120..240 · y 0..200 · z 697..754",
+  "wardrobe": "9 meshes · x 80..201 · y 0..200 · z 426..483",
   "washer": "2 meshes · x 580..640 · y 0..85 · z 696..754",
   "worktop": "1 meshes · x 673..735 · y 86..90 · z 88..268",
 }

@@ -64,7 +64,9 @@ test.describe('Tea · walks through the flat', () => {
       await page.waitForTimeout(80);
       await settle(page);
       const p = await standing(page);
-      expect(p.x, key).toBeGreaterThan(4.2);
+      // the wall x = 4 stops her, except in the doorway (z 2.35–3.10), which nothing stands in front of
+      const inDoorway = p.z > 2.35 && p.z < 3.1;
+      expect(p.x, key).toBeGreaterThan(inDoorway ? 3.9 : 4.2);
       expect(p.x, key).toBeLessThan(6.8);
       expect(p.z, key).toBeGreaterThan(0.2);
       expect(p.z, key).toBeLessThan(3.0);

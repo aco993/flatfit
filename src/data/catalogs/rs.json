@@ -1415,8 +1415,9 @@
    "w": 168,
    "d": 209,
    "h": 92,
-   "note": "podnica LURÖY uključena; IKEA Family cijena 16.999",
-   "checked": "2026-12-06"
+   "note": "podnica LURÖY uključena",
+   "checked": "2026-12-06",
+   "includesBase": true
   },
   {
    "id": "ik-slattum",
@@ -1431,7 +1432,8 @@
    "d": 206,
    "h": 85,
    "note": "podnica uključena",
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "includesBase": true
   },
   {
    "id": "ik-fagel",
@@ -1446,7 +1448,8 @@
    "d": 207,
    "h": 101,
    "note": "podnica LURÖY uključena",
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "includesBase": true
   },
   {
    "id": "ik-ramne",
@@ -1463,7 +1466,8 @@
    "note": "podnica LINDBÅDEN uključena",
    "checked": "2026-12-06",
    "regular": 28499,
-   "until": "2026-12-31"
+   "until": "2026-12-31",
+   "includesBase": true
   },
   {
    "id": "moe-madrid",
@@ -3058,8 +3062,8 @@
    "w": 166,
    "d": 207,
    "h": 86,
-   "needsBase": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "includesBase": true
   },
   {
    "id": "ik-50570187",
@@ -4104,7 +4108,8 @@
    "w": 181,
    "d": 217,
    "h": 112,
-   "needsBase": false
+   "needsBase": false,
+   "includesBase": true
   },
   {
    "id": "jysk-rs-ram-kreveta-markskel-160x200-bela",
@@ -4999,7 +5004,8 @@
    "d": 209,
    "h": 101,
    "needsBase": false,
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "includesBase": true
   },
   {
    "id": "ik-10480848",

@@ -855,8 +855,8 @@
    "w": 164,
    "d": 206,
    "h": 85,
-   "needsBase": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "includesBase": true
   },
   {
    "id": "hr-ik-10492672",
@@ -870,8 +870,8 @@
    "w": 166,
    "d": 207,
    "h": 86,
-   "needsBase": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "includesBase": true
   },
   {
    "id": "hr-ik-30615549",

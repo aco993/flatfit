@@ -122,17 +122,26 @@ describe('generated proposals', () => {
   it('takes a piece without a fit warning over a cheaper one with a warning, even when a later piece causes it', () => {
     // the kitchen is picked before the fridge; every fridge makes a 2 m kitchen too long for the niche
     expect(soft(DEMO, generate('light', DEMO, ixRS, TODAY), ixRS)).not.toContain('kitchen:kitchenRun');
-    // in Austria a wardrobe that leaves 60 cm in front of the bed exists, in every look
-    for (const st of ['cheap', 'light', 'warm', 'dark', 'color'] as const)
-      expect(soft(DEMO, generate(st, DEMO, ixAT, TODAY), ixAT), st).not.toContain('wardrobe:passage');
+    // a tight walkway in front of the wardrobe stays only where every wardrobe in the catalogue makes it tight
+    for (const [ix, p] of [
+      [ixAT, DEMO],
+      [ixRS, fromTemplate('tworoom', 't', 'rs')],
+    ] as const)
+      for (const st of ['cheap', 'light', 'warm', 'dark', 'color'] as const) {
+        const sel = generate(st, p, ix, TODAY);
+        if (soft(p, sel, ix).includes('wardrobe:passage'))
+          for (const w of ix.bySlot.get('wardrobe')!)
+            expect(soft(p, { ...sel, wardrobe: w.id }, ix), `${st} ${w.id}`).toContain('wardrobe:passage');
+      }
   });
   it('keeps a warning only where no piece avoids it, and says so', () => {
     const sel = generate('cheap', DEMO, ixBA, TODAY);
     expect(soft(DEMO, sel, ixBA)).toContain('wardrobe:passage');
     // with this bed, every wardrobe in the Bosnian catalogue leaves less than 60 cm in the demo bedroom
     for (const w of ixBA.bySlot.get('wardrobe')!) expect(soft(DEMO, { ...sel, wardrobe: w.id }, ixBA), w.id).toContain('wardrobe:passage');
-    // since Serbia has IKEA's whole range, a narrow wardrobe there leaves room in front of the bed
-    expect(soft(DEMO, generate('cheap', DEMO, ixRS, TODAY), ixRS)).not.toContain('wardrobe:passage');
+    // in Serbia's two-room template a wardrobe leaves room in front of the bed, and the proposal takes it
+    const two = fromTemplate('tworoom', 't', 'rs');
+    expect(soft(two, generate('cheap', two, ixRS, TODAY), ixRS)).not.toContain('wardrobe:passage');
   });
   it('warns about pieces that fit the room but not the use, and the proposal avoids them', () => {
     const sel = generate('cheap', DEMO, ixRS, TODAY);
@@ -187,6 +196,32 @@ describe('layout', () => {
         s,
       ).toBe(true);
     expect(L.curtains.length).toBe(2);
+  });
+  it('keeps the bedside tables and the wardrobe out of the way of a bedroom door next to a corner', () => {
+    // the demo bedroom door is in the wall x = 4, z 2.35–3.10, 10 cm from the corner with the wall z = 3.2: open,
+    // it reaches 75 cm along that wall. Nothing of the bed group or the wardrobe may stand there, in any look.
+    const zone = { x0: 4, x1: 4.8, z0: 2.35, z1: 3.2 };
+    const box = (p: { x: number; z: number; rot: number }, w: number, d: number) => {
+      const [nx, nz] = [Math.round(Math.sin(p.rot)), Math.round(Math.cos(p.rot))]; // inward, away from the wall
+      const [ax, az] = [Math.abs(nz), Math.abs(nx)]; // along the wall
+      const xs = [p.x - (ax * w) / 2, p.x + (ax * w) / 2, p.x + nx * d - (ax * w) / 2, p.x + nx * d + (ax * w) / 2];
+      const zs = [p.z - (az * w) / 2, p.z + (az * w) / 2, p.z + nz * d - (az * w) / 2, p.z + nz * d + (az * w) / 2];
+      return { x0: Math.min(...xs), x1: Math.max(...xs), z0: Math.min(...zs), z1: Math.max(...zs) };
+    };
+    const hits = (b: ReturnType<typeof box>) =>
+      b.x0 < zone.x1 - 0.01 && b.x1 > zone.x0 + 0.01 && b.z0 < zone.z1 - 0.01 && b.z1 > zone.z0 + 0.01;
+    for (const st of ['cheap', 'light', 'warm', 'dark', 'color'] as const) {
+      const sel = generate(st, DEMO, ixRS, TODAY);
+      const D = (s: SlotId) => dimsOf(sel[s] ? ixRS.byId.get(sel[s]!) : undefined, s);
+      const L = autoLayout(DEMO, D);
+      const pl = (s: SlotId) => L.placements.find(p => p.slot === s && p.room === 'bedroom')!;
+      const bed = D('bed'),
+        night = D('night'),
+        ward = D('wardrobe');
+      expect(hits(box(pl('bed'), bed.w + 2 * night.w, night.d)), `${st}: bedside tables`).toBe(false);
+      expect(hits(box(pl('bed'), bed.w, bed.d)), `${st}: bed`).toBe(false);
+      expect(hits(box(pl('wardrobe'), ward.w, ward.d)), `${st}: wardrobe`).toBe(false);
+    }
   });
   it('puts the sofa and TV on opposite walls of the living room', () => {
     const L = autoLayout(DEMO, s => dimsOf(undefined, s));

@@ -186,6 +186,10 @@ const WORDS = {
 const Q = QUERIES[lang],
   L = WORDS[lang];
 
+/** a slatted base, in the languages of IKEA's product pages */
+const SLATS = /letvi|podnic|lattenrost|federholz|slatted/i;
+/** one of the 'good to know' lines of an IKEA product page ('Included', 'Sold separately'), in the page's language */
+const goodToKnow = (html, kind) => [...html.matchAll(new RegExp(`"name":"${kind}","text":"([^"]+)"`, 'g'))].map(m => m[1]).join(' ');
 async function get(url, json) {
   for (let i = 0; i < 3; i++) {
     try {
@@ -306,7 +310,17 @@ async function slotProducts(slot, cfg) {
     if (d2) prod.d = Math.round(d2 * 10) / 10;
     if (h) prod.h = Math.round(h * 10) / 10;
     const txt = (name + ' ' + html.slice(0, 200000)).toLowerCase();
-    if (slot === 'bed') prod.needsBase = !L.baseIncluded.test(name + ' ' + p.typeName) || L.baseMissing.test(txt.slice(0, 5000));
+    if (slot === 'bed') {
+      // the product page's own 'good to know' lines say what comes with the frame and what is sold separately
+      const sep = goodToKnow(html, 'Sold separately'),
+        inc = goodToKnow(html, 'Included');
+      prod.needsBase = SLATS.test(sep)
+        ? true
+        : SLATS.test(inc)
+          ? false
+          : !L.baseIncluded.test(name + ' ' + p.typeName) || L.baseMissing.test(txt.slice(0, 5000));
+      if (!prod.needsBase) prod.includesBase = true;
+    }
     if (slot === 'kitchen') prod.needsWorktop = !L.worktopIncluded.test(name);
     if (slot === 'curtains') prod.pack = 2;
     if (slot === 'chairs') prod.qty = 1;

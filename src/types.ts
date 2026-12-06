@@ -156,6 +156,8 @@ export interface Product {
   model?: string;
   needsWorktop?: boolean;
   needsBase?: boolean;
+  /** a bed whose price includes its slatted base (unset: not known, the store page says) */
+  includesBase?: boolean;
   /** colour name of the chairs that come with a table set */
   includesChairs?: string;
   round?: boolean;

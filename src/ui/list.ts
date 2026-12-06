@@ -7,6 +7,7 @@ import { deliveryFor } from '../domain/delivery';
 import { assemblyFor } from '../domain/assembly';
 import { ASSEMBLY } from '../data/assembly';
 import { effectivePrice, fitIssues, lines, total, USE, type Issue, type Line } from '../domain/selection';
+import { includes, missingShort } from '../domain/includes';
 import type { PriceStats } from '../domain/history';
 import type { App } from './app';
 import { $, esc } from './dom';
@@ -100,10 +101,10 @@ function slotHtml(app: App, slot: SlotId, l: Line, iss: Issue[]) {
   const options =
     none +
     opts
-      .map(
-        o =>
-          `<option value="${esc(o.id)}" ${o.id === p?.id ? 'selected' : ''}>${esc(o.name)} · ${esc(app.storeName(o.store))} · ${app.fmt(effectivePrice(o, today()).price)}</option>`,
-      )
+      .map(o => {
+        const miss = missingShort(o, slot);
+        return `<option value="${esc(o.id)}" ${o.id === p?.id ? 'selected' : ''}>${esc(o.name)} · ${esc(app.storeName(o.store))} · ${app.fmt(effectivePrice(o, today()).price)}${miss ? ` (${esc(t(miss))})` : ''}</option>`;
+      })
       .join('');
   const price = p
     ? `<span class="price">${l.units > 1 ? `<span class="muted">${esc(t('item.units', { n: l.units }))} ${app.fmt(l.unitPrice)} = </span>` : ''}${app.fmt(l.total)}</span>`
@@ -115,8 +116,15 @@ function slotHtml(app: App, slot: SlotId, l: Line, iss: Issue[]) {
       <label for="sel-${slot}"><span>${esc(t(('slot.' + slot) as Key))}</span>${price}</label>
       <select id="sel-${slot}" data-slot="${slot}">${options}</select>
       ${meta}
+      ${p ? includedHtml(p, slot) : ''}
       ${iss.map(i => `<p class="issue ${i.hard ? 'hard' : 'soft'}">${esc((i.hard ? t('issue.hard') : USE.has(i.code) ? t('issue.use') : t('issue.soft')) + issueText(i))}</p>`).join('')}
     </div>`;
+}
+
+/** What the price buys, and what has to be bought with it (domain/includes.ts). */
+function includedHtml(p: Product, slot: SlotId) {
+  const inc = includes(p, slot);
+  return inc.length ? `<ul class="inc">${inc.map(i => `<li>${esc('key' in i ? t(i.key, i.v) : i.note)}</li>`).join('')}</ul>` : '';
 }
 
 /** A link to the product's model on the country's price-comparison site (opened by the user; FlatFit never reads those sites). */

@@ -860,7 +860,8 @@
    "d": 210,
    "h": 100,
    "needsBase": false,
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "includesBase": true
   },
   {
    "id": "at-ik-90608126",
@@ -889,8 +890,8 @@
    "w": 164,
    "d": 206,
    "h": 85,
-   "needsBase": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "includesBase": true
   },
   {
    "id": "at-ik-69929233",
@@ -920,7 +921,8 @@
    "d": 209,
    "h": 101,
    "needsBase": false,
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "includesBase": true
   },
   {
    "id": "at-ik-20404806",
@@ -934,8 +936,8 @@
    "w": 175,
    "d": 210,
    "h": 100,
-   "needsBase": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "includesBase": true
   },
   {
    "id": "at-ik-09481354",

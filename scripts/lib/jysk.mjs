@@ -199,6 +199,7 @@ export async function jyskSlot(shop, slot, cfg) {
       p.h = 1;
     }
     if (slot === 'bed') p.needsBase = !/podnic[a-z]* (je )?uklju|sa podnicom|s podnicom|letvice uklju/i.test(html.slice(0, 400000));
+    if (slot === 'bed' && !p.needsBase) p.includesBase = true;
     out.push(p);
     process.stdout.write('.');
   }

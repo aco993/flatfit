@@ -859,8 +859,8 @@
    "w": 164,
    "d": 206,
    "h": 85,
-   "needsBase": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "includesBase": true
   },
   {
    "id": "de-ik-19627247",
@@ -875,7 +875,8 @@
    "d": 210,
    "h": 100,
    "needsBase": false,
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "includesBase": true
   },
   {
    "id": "de-ik-60602442",
@@ -920,7 +921,8 @@
    "d": 200,
    "h": 33,
    "needsBase": false,
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "includesBase": true
   },
   {
    "id": "de-ik-59019663",
@@ -936,7 +938,8 @@
    "d": 206,
    "h": 47,
    "needsBase": false,
-   "checked": "2026-12-06"
+   "checked": "2026-12-06",
+   "includesBase": true
   },
   {
    "id": "de-ik-09481354",
