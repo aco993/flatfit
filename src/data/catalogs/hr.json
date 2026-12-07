@@ -1,7 +1,7 @@
 {
  "country": "hr",
  "currency": "EUR",
- "checked": "2026-12-06",
+ "checked": "2026-12-07",
  "stores": [
   {
    "id": "ikea",
@@ -29,7 +29,7 @@
    "d": 61,
    "h": 220,
    "needsWorktop": false,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-39581432",
@@ -44,7 +44,7 @@
    "d": 61,
    "h": 220,
    "needsWorktop": false,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-39581130",
@@ -59,7 +59,7 @@
    "d": 61,
    "h": 220,
    "needsWorktop": false,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-89614944",
@@ -74,7 +74,7 @@
    "d": 61,
    "h": 220,
    "needsWorktop": false,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-59158003",
@@ -87,7 +87,7 @@
    "hex": "#949494",
    "w": 46,
    "d": 40,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-99157501",
@@ -101,7 +101,7 @@
    "w": 46.6,
    "d": 30,
    "h": 16,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-90602025",
@@ -112,7 +112,7 @@
    "price": 69.99,
    "color": "boja nehrđajućeg čelika",
    "h": 26.7,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-60488781",
@@ -125,7 +125,7 @@
    "w": 26,
    "d": 26,
    "h": 36,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-00603500",
@@ -139,7 +139,7 @@
    "w": 21,
    "d": 21,
    "h": 36,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-90557725",
@@ -153,7 +153,7 @@
    "w": 59,
    "d": 52,
    "h": 5.3,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-10467093",
@@ -167,7 +167,7 @@
    "w": 59,
    "d": 52,
    "h": 4.9,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-10559460",
@@ -181,7 +181,7 @@
    "w": 58,
    "d": 52,
    "h": 5.8,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-80600244",
@@ -197,7 +197,7 @@
    "w": 59.4,
    "d": 56.7,
    "h": 59.5,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-10600054",
@@ -211,7 +211,7 @@
    "w": 59.4,
    "d": 56.7,
    "h": 59.5,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-10600247",
@@ -225,7 +225,7 @@
    "w": 59.4,
    "d": 54.7,
    "h": 58.9,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-10602369",
@@ -239,7 +239,7 @@
    "w": 59.8,
    "d": 45,
    "h": 27,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-80388969",
@@ -252,7 +252,7 @@
    "hex": "#949494",
    "w": 59.8,
    "d": 47.1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-40593132",
@@ -266,7 +266,7 @@
    "w": 52,
    "d": 45.8,
    "h": 14.9,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-00572867",
@@ -279,7 +279,7 @@
    "w": 54,
    "d": 55,
    "h": 125.5,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-60600725",
@@ -293,7 +293,7 @@
    "w": 80,
    "d": 70,
    "h": 75,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-70563237",
@@ -308,7 +308,7 @@
    "d": 115,
    "h": 75,
    "round": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-39578509",
@@ -322,7 +322,7 @@
    "w": 125,
    "d": 74,
    "h": 75,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-50620564",
@@ -337,7 +337,7 @@
    "d": 105,
    "h": 75,
    "round": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-20635171",
@@ -351,7 +351,7 @@
    "w": 125,
    "d": 75,
    "h": 75,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-30605423",
@@ -366,7 +366,7 @@
    "d": 47,
    "h": 77,
    "qty": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-70544866",
@@ -381,7 +381,7 @@
    "d": 55,
    "h": 94,
    "qty": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-80569998",
@@ -396,7 +396,7 @@
    "d": 53,
    "h": 91,
    "qty": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-60566745",
@@ -411,7 +411,7 @@
    "d": 51,
    "h": 75,
    "qty": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-59618199",
@@ -426,7 +426,7 @@
    "d": 58,
    "h": 85,
    "qty": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-49440597",
@@ -442,7 +442,7 @@
    "w": 228,
    "d": 95,
    "h": 83,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-40618514",
@@ -450,46 +450,41 @@
    "store": "ikea",
    "name": "SALTMYRAN Trosjed, Öreryd sivo-bež",
    "url": "https://www.ikea.com/hr/hr/p/saltmyran-trosjed-oereryd-sivo-bez-40618514/",
-   "price": 169.15,
+   "price": 199,
    "color": "bež / siva",
    "hex": "#f4f3d7",
-   "regular": 199,
-   "until": "2026-12-06",
    "w": 187,
    "d": 79,
    "h": 77,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
-   "id": "hr-ik-89627201",
+   "id": "hr-ik-39508998",
    "slot": "sofa",
    "store": "ikea",
-   "name": "EKTORP Trosjed, Mångbyn smeđa/višebojno",
-   "url": "https://www.ikea.com/hr/hr/p/ektorp-trosjed-mangbyn-smeda-visebojno-s89627201/",
-   "price": 356.15,
-   "color": "višebojno",
-   "regular": 419,
-   "until": "2026-12-06",
+   "name": "EKTORP Trosjed, Hakebo tamno siva",
+   "url": "https://www.ikea.com/hr/hr/p/ektorp-trosjed-hakebo-tamno-siva-s39508998/",
+   "price": 399,
+   "color": "siva",
+   "hex": "#949494",
    "w": 218,
    "d": 88,
    "h": 88,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
-   "id": "hr-ik-60551225",
+   "id": "hr-ik-50341148",
    "slot": "sofa",
    "store": "ikea",
-   "name": "FRIHETEN Trosjed na razvlačenje, Faringe svijetlo siva",
-   "url": "https://www.ikea.com/hr/hr/p/friheten-trosjed-na-razvlacenje-faringe-svijetlo-siva-60551225/",
-   "price": 381.65,
+   "name": "FRIHETEN Trosjed na razvlačenje, Skiftebo tamno siva",
+   "url": "https://www.ikea.com/hr/hr/p/friheten-trosjed-na-razvlacenje-skiftebo-tamno-siva-50341148/",
+   "price": 399,
    "color": "siva",
    "hex": "#949494",
-   "regular": 449,
-   "until": "2026-12-06",
    "w": 225,
    "d": 105,
    "h": 83,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-10618501",
@@ -497,15 +492,13 @@
    "store": "ikea",
    "name": "GULLVALLA Trosjed, Silkeryd tamno siva-bež",
    "url": "https://www.ikea.com/hr/hr/p/gullvalla-trosjed-silkeryd-tamno-siva-bez-10618501/",
-   "price": 194.65,
+   "price": 229,
    "color": "bež / siva",
    "hex": "#f4f3d7",
-   "regular": 229,
-   "until": "2026-12-06",
    "w": 182,
    "d": 83,
    "h": 78,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-50530648",
@@ -513,15 +506,13 @@
    "store": "ikea",
    "name": "ÄLVDALEN Trosjed na razvlačenje, Knisa sivo-bež",
    "url": "https://www.ikea.com/hr/hr/p/aelvdalen-trosjed-na-razvlacenje-knisa-sivo-bez-50530648/",
-   "price": 254.15,
+   "price": 299,
    "color": "siva",
    "hex": "#949494",
-   "regular": 299,
-   "until": "2026-12-06",
    "w": 194,
    "d": 82,
    "h": 81,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-00613165",
@@ -536,7 +527,7 @@
    "w": 82,
    "d": 96,
    "h": 101,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-80624344",
@@ -549,7 +540,23 @@
    "w": 65,
    "d": 74,
    "h": 75,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "hr-ik-39240787",
+   "slot": "armchair",
+   "store": "ikea",
+   "name": "POÄNG Fotelja, brezov furnir/Knisa svijetlo bež",
+   "url": "https://www.ikea.com/hr/hr/p/poaeng-fotelja-brezov-furnir-knisa-svijetlo-bez-s39240787/",
+   "price": 64.99,
+   "color": "bež",
+   "hex": "#f4f3d7",
+   "regular": 79,
+   "until": "2027-03-03",
+   "w": 68,
+   "d": 82,
+   "h": 100,
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-00535894",
@@ -563,22 +570,7 @@
    "w": 66.2,
    "d": 72.3,
    "h": 99.6,
-   "checked": "2026-12-06"
-  },
-  {
-   "id": "hr-ik-19625007",
-   "slot": "armchair",
-   "store": "ikea",
-   "name": "POÄNG Fotelja, hrast/Kelinge tamno žuta",
-   "url": "https://www.ikea.com/hr/hr/p/poaeng-fotelja-hrast-kelinge-tamno-zuta-s19625007/",
-   "price": 109.99,
-   "color": "hrast/Kelinge tamno žuta",
-   "regular": 129,
-   "until": "2027-03-03",
-   "w": 68,
-   "d": 82,
-   "h": 100,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-80213309",
@@ -593,7 +585,7 @@
    "d": 75,
    "h": 45,
    "round": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-90449905",
@@ -607,7 +599,7 @@
    "w": 90,
    "d": 55,
    "h": 45,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-10500002",
@@ -621,7 +613,7 @@
    "w": 80,
    "d": 80,
    "h": 49,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-80449901",
@@ -635,7 +627,7 @@
    "w": 118,
    "d": 78,
    "h": 45,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-30500355",
@@ -650,22 +642,22 @@
    "d": 70,
    "h": 42,
    "round": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
-   "id": "hr-ik-89330691",
+   "id": "hr-ik-79507893",
    "slot": "tvunit",
    "store": "ikea",
-   "name": "BESTÅ TV klupa i vrata, bijela/Lappviken bijela, 180x42x38 cm",
-   "url": "https://www.ikea.com/hr/hr/p/besta-tv-klupa-i-vrata-bijela-lappviken-bijela-s89330691/",
-   "price": 109,
-   "color": "bijela/Lappviken bijela",
-   "regular": 132,
+   "name": "BESTÅ TV klupa i vrata, tamno siva/Lappviken tamno siva, 180x42x38 cm",
+   "url": "https://www.ikea.com/hr/hr/p/besta-tv-klupa-i-vrata-tamno-siva-lappviken-tamno-siva-s79507893/",
+   "price": 116,
+   "color": "tamno siva/Lappviken tamno siva",
+   "regular": 136,
    "until": "2027-03-03",
    "w": 180,
    "d": 42,
    "h": 38,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-00625521",
@@ -678,7 +670,7 @@
    "w": 90,
    "d": 36,
    "h": 45,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-90339290",
@@ -692,7 +684,7 @@
    "w": 150,
    "d": 36,
    "h": 54,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-40586508",
@@ -708,21 +700,35 @@
    "w": 178.8,
    "d": 42,
    "h": 56.2,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
-   "id": "hr-ik-00507056",
+   "id": "hr-ik-30498890",
    "slot": "tvunit",
    "store": "ikea",
-   "name": "BOASTAD TV klupa, crna/hrastov furnir, 181x42x45 cm",
-   "url": "https://www.ikea.com/hr/hr/p/boastad-tv-klupa-crna-hrastov-furnir-00507056/",
-   "price": 329,
-   "color": "bež / smeđa / crna",
+   "name": "LACK TV klupa, bijela, 120x35x36 cm",
+   "url": "https://www.ikea.com/hr/hr/p/lack-tv-klupa-bijela-30498890/",
+   "price": 44.99,
+   "color": "bijela",
+   "hex": "#ffffff",
+   "w": 120,
+   "d": 35,
+   "h": 36,
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "hr-ik-10623220",
+   "slot": "rug",
+   "store": "ikea",
+   "name": "LOKALTÅG Tepih, niski flor, bež/siva, 160x230 cm",
+   "url": "https://www.ikea.com/hr/hr/p/lokaltag-tepih-niski-flor-bez-siva-10623220/",
+   "price": 59.99,
+   "color": "bež / siva",
    "hex": "#f4f3d7",
-   "w": 181.4,
-   "d": 42.1,
-   "h": 45.1,
-   "checked": "2026-12-06"
+   "w": 230,
+   "d": 160,
+   "h": 1,
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-20630376",
@@ -730,15 +736,13 @@
    "store": "ikea",
    "name": "KANARIEPALM Tepih, niski flor, krem, 160x230 cm",
    "url": "https://www.ikea.com/hr/hr/p/kanariepalm-tepih-niski-flor-krem-20630376/",
-   "price": 126.65,
+   "price": 149,
    "color": "bijela",
    "hex": "#ffffff",
-   "regular": 149,
-   "until": "2026-12-06",
    "w": 230,
    "d": 160,
    "h": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-20636967",
@@ -746,15 +750,13 @@
    "store": "ikea",
    "name": "VÄXELFEL Tepih, niski flor, krem, 160x230 cm",
    "url": "https://www.ikea.com/hr/hr/p/vaexelfel-tepih-niski-flor-krem-20636967/",
-   "price": 50.99,
+   "price": 59.99,
    "color": "bijela",
    "hex": "#ffffff",
-   "regular": 59.99,
-   "until": "2026-12-06",
    "w": 230,
    "d": 160,
    "h": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-20595698",
@@ -762,30 +764,13 @@
    "store": "ikea",
    "name": "JÄRNVÄG Tepih, niski flor, ukrasni uzorak roza/bež, 160x230 cm",
    "url": "https://www.ikea.com/hr/hr/p/jaernvaeg-tepih-niski-flor-ukrasni-uzorak-roza-bez-20595698/",
-   "price": 84.99,
+   "price": 99.99,
    "color": "bež / roza",
    "hex": "#f4f3d7",
-   "regular": 99.99,
-   "until": "2026-12-06",
    "w": 230,
    "d": 160,
    "h": 1,
-   "checked": "2026-12-06"
-  },
-  {
-   "id": "hr-ik-90625705",
-   "slot": "rug",
-   "store": "ikea",
-   "name": "MARKBLÅMME Tepih, niski flor, višebojno/karo uzor, 160x230 cm",
-   "url": "https://www.ikea.com/hr/hr/p/markblamme-tepih-niski-flor-visebojno-karo-uzor-90625705/",
-   "price": 109.65,
-   "color": "višebojno",
-   "regular": 129,
-   "until": "2026-12-06",
-   "w": 230,
-   "d": 160,
-   "h": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-90563571",
@@ -798,7 +783,7 @@
    "hex": "#949494",
    "w": 40,
    "h": 140,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-00321317",
@@ -812,7 +797,7 @@
    "regular": 49.99,
    "until": "2026-12-31",
    "h": 155,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-59385958",
@@ -824,7 +809,7 @@
    "color": "žuta / bijela",
    "hex": "#ffdb00",
    "h": 153,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-50607157",
@@ -841,7 +826,7 @@
    "d": 207,
    "h": 101,
    "needsBase": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-40571248",
@@ -855,8 +840,9 @@
    "w": 164,
    "d": 206,
    "h": 85,
-   "checked": "2026-12-06",
-   "includesBase": true
+   "needsBase": false,
+   "includesBase": true,
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-10492672",
@@ -870,8 +856,9 @@
    "w": 166,
    "d": 207,
    "h": 86,
-   "checked": "2026-12-06",
-   "includesBase": true
+   "needsBase": false,
+   "includesBase": true,
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-30615549",
@@ -886,7 +873,7 @@
    "d": 209,
    "h": 101,
    "needsBase": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-29627204",
@@ -901,7 +888,7 @@
    "d": 210,
    "h": 100,
    "needsBase": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-69929233",
@@ -916,7 +903,7 @@
    "d": 209,
    "h": 92,
    "needsBase": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-90160211",
@@ -930,7 +917,7 @@
    "w": 90,
    "d": 200,
    "h": 4,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-39481357",
@@ -944,7 +931,7 @@
    "w": 160,
    "d": 200,
    "h": 4,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-40450618",
@@ -960,7 +947,7 @@
    "w": 160,
    "d": 200,
    "h": 20,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-40450680",
@@ -976,7 +963,7 @@
    "w": 160,
    "d": 200,
    "h": 24,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-20481710",
@@ -990,7 +977,7 @@
    "w": 160,
    "d": 200,
    "h": 24,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-30450751",
@@ -1004,7 +991,7 @@
    "w": 160,
    "d": 200,
    "h": 28,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-50481469",
@@ -1018,7 +1005,7 @@
    "w": 160,
    "d": 200,
    "h": 16,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-00441758",
@@ -1032,7 +1019,7 @@
    "w": 117,
    "d": 55,
    "h": 176,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-80437234",
@@ -1046,7 +1033,7 @@
    "w": 79,
    "d": 55,
    "h": 176,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-40407922",
@@ -1060,7 +1047,7 @@
    "w": 117,
    "d": 50,
    "h": 190,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-90437238",
@@ -1074,7 +1061,7 @@
    "w": 117,
    "d": 55,
    "h": 176,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-79503017",
@@ -1088,7 +1075,7 @@
    "w": 100,
    "d": 60,
    "h": 201.2,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-29502647",
@@ -1102,7 +1089,7 @@
    "w": 150,
    "d": 66,
    "h": 236.4,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-00576318",
@@ -1116,7 +1103,7 @@
    "w": 37,
    "d": 28,
    "h": 45,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-40627684",
@@ -1130,7 +1117,7 @@
    "w": 42,
    "d": 41,
    "h": 56,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-20561740",
@@ -1146,7 +1133,7 @@
    "w": 53,
    "d": 43,
    "h": 69,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-10234942",
@@ -1160,7 +1147,7 @@
    "w": 39,
    "d": 41,
    "h": 53,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-20570221",
@@ -1174,21 +1161,20 @@
    "w": 45,
    "d": 36,
    "h": 59,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
-   "id": "hr-ik-80574711",
+   "id": "hr-ik-20637132",
    "slot": "lamps",
    "store": "ikea",
-   "name": "NÄVLINGE LED stolna lampa, žuta/bijela",
-   "url": "https://www.ikea.com/hr/hr/p/naevlinge-led-stolna-lampa-zuta-bijela-80574711/",
+   "name": "NÄVLINGE LED stolna lampa, zelena",
+   "url": "https://www.ikea.com/hr/hr/p/naevlinge-led-stolna-lampa-zelena-20637132/",
    "price": 14.99,
-   "color": "žuta / bijela",
-   "hex": "#ffdb00",
+   "color": "zelena",
    "w": 66,
    "d": 66,
    "h": 52,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-30321373",
@@ -1200,7 +1186,7 @@
    "color": "žuta / bijela",
    "hex": "#ffdb00",
    "h": 55,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-80501258",
@@ -1212,7 +1198,7 @@
    "color": "bež / bijela",
    "hex": "#f4f3d7",
    "h": 50,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-60523765",
@@ -1226,7 +1212,7 @@
    "w": 59.5,
    "d": 57.2,
    "h": 85.5,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-70525467",
@@ -1240,7 +1226,7 @@
    "w": 59.5,
    "d": 62.8,
    "h": 85.5,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-50530262",
@@ -1254,7 +1240,7 @@
    "w": 79,
    "d": 29,
    "h": 148,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-00397307",
@@ -1268,7 +1254,7 @@
    "w": 52,
    "d": 18,
    "h": 39,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-10530221",
@@ -1282,7 +1268,7 @@
    "w": 49,
    "d": 28,
    "h": 135,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-60530266",
@@ -1298,7 +1284,7 @@
    "w": 96,
    "d": 17,
    "h": 90,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-70238541",
@@ -1311,7 +1297,7 @@
    "hex": "#ffffff",
    "w": 43,
    "h": 1.2,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-60291708",
@@ -1325,7 +1311,7 @@
    "w": 19,
    "d": 7,
    "h": 78,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-10415594",
@@ -1338,7 +1324,7 @@
    "hex": "#ffffff",
    "w": 63,
    "h": 169,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-69898415",
@@ -1349,7 +1335,7 @@
    "price": 59.99,
    "color": "smeđa / crna",
    "hex": "#814820",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-89575363",
@@ -1359,7 +1345,7 @@
    "url": "https://www.ikea.com/hr/hr/p/laeckoe-stol-i-2-stolice-vanjski-siva-kuddarna-svijetlosivo-bez-s89575363/",
    "price": 101.99,
    "color": "siva/Kuddarna svijetlosivo-bež",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-59634665",
@@ -1369,7 +1355,7 @@
    "url": "https://www.ikea.com/hr/hr/p/laeckoe-vassholmen-stol-i-2-stolice-vanjski-siva-crna-bijela-s59634665/",
    "price": 189.99,
    "color": "siva crna/bijela",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-40602565",
@@ -1383,7 +1369,7 @@
    "d": 2,
    "h": 300,
    "pack": 2,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-60594885",
@@ -1398,22 +1384,22 @@
    "d": 2,
    "h": 300,
    "pack": 2,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
-   "id": "hr-ik-20597174",
+   "id": "hr-ik-80597190",
    "slot": "curtains",
    "store": "ikea",
-   "name": "GINSTMOTT Zavjese, 1 par, tamno siva/s prstenovima, 145x300 cm",
-   "url": "https://www.ikea.com/hr/hr/p/ginstmott-zavjese-1-par-tamno-siva-s-prstenovima-50605417/",
+   "name": "GINSTMOTT Zavjese, 1 par, tamno plava/s gornjom trakom, 145x300 cm",
+   "url": "https://www.ikea.com/hr/hr/p/ginstmott-zavjese-1-par-tamno-plava-s-gornjom-trakom-80597190/",
    "price": 29.99,
-   "color": "siva",
-   "hex": "#949494",
+   "color": "plava",
+   "hex": "#0058a3",
    "w": 145,
    "d": 2,
    "h": 300,
    "pack": 2,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-60491038",
@@ -1428,7 +1414,7 @@
    "d": 2,
    "h": 300,
    "pack": 2,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-89634089",
@@ -1439,7 +1425,7 @@
    "price": 17.99,
    "color": "sa zidnim/stropnim nosačima/sa završecima crna",
    "w": 385,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-09634074",
@@ -1450,7 +1436,7 @@
    "price": 14.98,
    "color": "sa zidnim/stropnim nosačima/sa završecima bijela",
    "w": 385,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-79634061",
@@ -1461,7 +1447,7 @@
    "price": 7.49,
    "color": "sa zidnim/stropnim nosačima/sa završecima bijela",
    "w": 120,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-20450520",
@@ -1472,7 +1458,7 @@
    "price": 29.99,
    "color": "bijela",
    "hex": "#ffffff",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-79626914",
@@ -1484,7 +1470,7 @@
    "color": "žuta",
    "hex": "#ffdb00",
    "w": 52,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-70311697",
@@ -1497,7 +1483,7 @@
    "hex": "#f4f3d7",
    "w": 50,
    "h": 54,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-ik-90582758",
@@ -1508,7 +1494,7 @@
    "price": 29.99,
    "color": "siva / zelena",
    "hex": "#949494",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "hr-chip-43e7s",

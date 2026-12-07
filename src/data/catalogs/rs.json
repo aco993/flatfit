@@ -1,7 +1,7 @@
 {
  "country": "rs",
  "currency": "RSD",
- "checked": "2026-12-06",
+ "checked": "2026-12-07",
  "stores": [
   {
    "id": "fi",
@@ -52,13 +52,14 @@
    "store": "fi",
    "name": "Ležaj VEGAS, siva (na razvlačenje)",
    "url": "https://formaideale.rs/artikal/lezaj-vegas",
-   "price": 34988,
+   "price": 26832,
    "color": "siva",
    "hex": "#9a9b9c",
    "w": 190,
    "d": 83,
    "h": 91,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07",
+   "regular": 34988
   },
   {
    "id": "fi-quatro",
@@ -66,13 +67,14 @@
    "store": "fi",
    "name": "Ležaj QUATRO, bež (na razvlačenje)",
    "url": "https://formaideale.rs/artikal/lezaj-quatro",
-   "price": 49988,
+   "price": 37358,
    "color": "bež",
    "hex": "#d6c8b0",
    "w": 200,
    "d": 88,
    "h": 77,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07",
+   "regular": 49988
   },
   {
    "id": "fi-enco",
@@ -86,7 +88,7 @@
    "w": 220,
    "d": 88,
    "h": 77,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 52488
   },
   {
@@ -101,7 +103,7 @@
    "w": 198,
    "d": 95,
    "h": 78,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-luella",
@@ -116,7 +118,7 @@
    "d": 152,
    "h": 80,
    "corner": true,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 52488
   },
   {
@@ -176,7 +178,7 @@
    "w": 200,
    "d": 95,
    "h": 90,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-alvdalen",
@@ -190,7 +192,7 @@
    "w": 194,
    "d": 82,
    "h": 81,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-friheten",
@@ -204,7 +206,7 @@
    "w": 225,
    "d": 105,
    "h": 83,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-teddy",
@@ -218,7 +220,7 @@
    "w": 57.5,
    "d": 57,
    "h": 69,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 12488
   },
   {
@@ -233,7 +235,7 @@
    "w": 59,
    "d": 64,
    "h": 83,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "les-fot",
@@ -263,7 +265,7 @@
    "w": 110,
    "d": 60,
    "h": 44,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-clent",
@@ -271,13 +273,14 @@
    "store": "fi",
    "name": "Klub sto CLENT, artisan hrast",
    "url": "https://formaideale.rs/artikal/klub-sto-clent",
-   "price": 7487,
+   "price": 4726,
    "color": "artisan hrast",
    "hex": "#c9a679",
    "w": 90,
    "d": 49.5,
    "h": 45.5,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07",
+   "regular": 7487
   },
   {
    "id": "fi-seaford",
@@ -285,14 +288,15 @@
    "store": "fi",
    "name": "Klub sto SEAFORD 80×80, crna / hrast",
    "url": "https://formaideale.rs/artikal/klub-sto-seaford-77415",
-   "price": 8738,
+   "price": 6305,
    "color": "hrast, crna",
    "hex": "#b58a5c",
    "hex2": "#1d1e20",
    "w": 80,
    "d": 80,
    "h": 45,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07",
+   "regular": 8738
   },
   {
    "id": "fi-belfort-k",
@@ -307,7 +311,7 @@
    "w": 101,
    "d": 54.5,
    "h": 46,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 9988
   },
   {
@@ -322,7 +326,7 @@
    "w": 90,
    "d": 55,
    "h": 45,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-vittsjo",
@@ -337,7 +341,7 @@
    "d": 75,
    "h": 45,
    "round": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "les-xora-k",
@@ -368,7 +372,7 @@
    "w": 162,
    "d": 41.5,
    "h": 43.5,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 14987
   },
   {
@@ -384,7 +388,7 @@
    "w": 154,
    "d": 41.5,
    "h": 50.5,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 13737
   },
   {
@@ -393,14 +397,15 @@
    "store": "fi",
    "name": "TV polica LAVAL 131, artisan hrast / crna",
    "url": "https://formaideale.rs/artikal/tv-polica-laval-tv-131-2k2v",
-   "price": 12488,
+   "price": 8411,
    "color": "artisan hrast, crna",
    "hex": "#c9a679",
    "hex2": "#1d1e20",
    "w": 131.5,
    "d": 40,
    "h": 52,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07",
+   "regular": 12488
   },
   {
    "id": "fi-valencia",
@@ -408,14 +413,15 @@
    "store": "fi",
    "name": "TV polica VALENCIA 150, bijela / artisan hrast",
    "url": "https://formaideale.rs/artikal/tv-polica-valencia-tv-150-3k1f",
-   "price": 19988,
+   "price": 13674,
    "color": "bela, artisan hrast",
    "hex": "#f2f1ec",
    "hex2": "#c9a679",
    "w": 147,
    "d": 41,
    "h": 47.5,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07",
+   "regular": 19988
   },
   {
    "id": "ik-kallax",
@@ -429,7 +435,7 @@
    "w": 147,
    "d": 39,
    "h": 78,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 11999,
    "until": "2027-03-03"
   },
@@ -475,7 +481,7 @@
    "w": 159.6,
    "d": 34.8,
    "h": 49.7,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-sam43",
@@ -489,7 +495,7 @@
    "w": 96.5,
    "d": 8,
    "h": 56,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "model": "UE43U8072",
    "regular": 43738
   },
@@ -505,7 +511,7 @@
    "w": 96.5,
    "d": 8,
    "h": 56,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "model": "43E6ST"
   },
   {
@@ -520,7 +526,7 @@
    "w": 122.5,
    "d": 8,
    "h": 71,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "model": "55E6ST"
   },
   {
@@ -535,7 +541,7 @@
    "w": 140,
    "d": 200,
    "storeOnly": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "jysk-lingon-p",
@@ -549,7 +555,7 @@
    "w": 140,
    "d": 200,
    "storeOnly": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "jysk-storrapp",
@@ -563,7 +569,7 @@
    "w": 140,
    "d": 200,
    "storeOnly": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "jysk-balsatre",
@@ -577,7 +583,7 @@
    "w": 160,
    "d": 230,
    "storeOnly": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "moe-selma",
@@ -612,13 +618,14 @@
    "store": "fi",
    "name": "Trpezarijski sto CZ-N2315B 120×75, bijeli",
    "url": "https://formaideale.rs/artikal/trpezarijski-sto-cz-n2315b",
-   "price": 8737,
+   "price": 6305,
    "color": "bela",
    "hex": "#f2f1ec",
    "w": 120,
    "d": 75,
    "h": 75,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07",
+   "regular": 8737
   },
   {
    "id": "fi-domus",
@@ -633,7 +640,7 @@
    "w": 135,
    "d": 80.5,
    "h": 74.5,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 9987
   },
   {
@@ -642,14 +649,15 @@
    "store": "fi",
    "name": "Trpezarijski sto ADRIAN 80×80, bijela / natur",
    "url": "https://formaideale.rs/artikal/trpezarijski-sto-adrian-80x80",
-   "price": 9988,
+   "price": 6305,
    "color": "bela, natur",
    "hex": "#f2f1ec",
    "hex2": "#d9c49c",
    "w": 80,
    "d": 80,
    "h": 76,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07",
+   "regular": 9988
   },
   {
    "id": "fi-coburg",
@@ -664,7 +672,7 @@
    "w": 80,
    "d": 80,
    "h": 76.5,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 16238
   },
   {
@@ -680,7 +688,7 @@
    "d": 120,
    "h": 75,
    "round": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "moe-crni",
@@ -741,7 +749,7 @@
    "h": 75,
    "includesChairs": "bela",
    "round": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-hagernas",
@@ -756,7 +764,7 @@
    "d": 74,
    "h": 75,
    "includesChairs": "borovina",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-htc118",
@@ -770,7 +778,7 @@
    "w": 46,
    "d": 54,
    "h": 83,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 3738
   },
   {
@@ -779,14 +787,13 @@
    "store": "fi",
    "name": "Stolica KJC-29, siva / crna",
    "url": "https://formaideale.rs/artikal/trpezarijska-stolica-kjc-29",
-   "price": 3147,
+   "price": 4988,
    "color": "siva",
    "hex": "#9a9b9c",
    "w": 45,
    "d": 57.5,
    "h": 88,
-   "checked": "2026-12-06",
-   "regular": 4988
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-helena",
@@ -800,7 +807,7 @@
    "w": 46.5,
    "d": 55.5,
    "h": 85.5,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-asama",
@@ -814,7 +821,7 @@
    "w": 56,
    "d": 44,
    "h": 95,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 9363
   },
   {
@@ -875,7 +882,7 @@
    "h": 200,
    "needsWorktop": true,
    "note": "cijena je bez radne ploče",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-belfort-kuh",
@@ -892,7 +899,7 @@
    "h": 200,
    "needsWorktop": true,
    "note": "cijena je bez radne ploče",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-rajna",
@@ -900,7 +907,7 @@
    "store": "fi",
    "name": "Kuhinja RAJNA 200, bijela / crna mat",
    "url": "https://formaideale.rs/artikal/kuhinja-rajna-200",
-   "price": 46238,
+   "price": 29463,
    "color": "crna, bela",
    "hex": "#1d1e20",
    "hex2": "#f2f1ec",
@@ -909,7 +916,8 @@
    "h": 200,
    "needsWorktop": true,
    "note": "cijena je bez radne ploče",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07",
+   "regular": 46238
   },
   {
    "id": "fi-diana",
@@ -926,7 +934,7 @@
    "h": 200,
    "needsWorktop": true,
    "note": "cijena je bez radne ploče i ugradnih elemenata",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-diva",
@@ -942,7 +950,7 @@
    "h": 200,
    "needsWorktop": true,
    "note": "cijena je bez radne ploče i sudopere",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "les-xora-kuh",
@@ -974,7 +982,7 @@
    "d": 60,
    "h": 200,
    "note": "provjeriti u radnji da li je radna ploča uključena",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-knoxhult",
@@ -1003,7 +1011,7 @@
    "w": 202,
    "d": 60,
    "h": 2.8,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-wt-pesak",
@@ -1017,7 +1025,7 @@
    "w": 200,
    "d": 60,
    "h": 3.8,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-wt-hrast",
@@ -1031,7 +1039,7 @@
    "w": 100,
    "d": 60,
    "h": 3.8,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-nera",
@@ -1044,7 +1052,7 @@
    "hex": "#b9bcbe",
    "w": 79,
    "d": 50,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-atos",
@@ -1057,7 +1065,7 @@
    "hex": "#1d1e20",
    "w": 50,
    "d": 50,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-xvenera",
@@ -1070,7 +1078,7 @@
    "hex": "#1d1e20",
    "w": 51,
    "d": 51,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-eco",
@@ -1081,7 +1089,7 @@
    "price": 6238,
    "color": "inox",
    "hex": "#b9bcbe",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-mamba",
@@ -1092,7 +1100,7 @@
    "price": 8737,
    "color": "crna",
    "hex": "#1d1e20",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-lux",
@@ -1103,7 +1111,7 @@
    "price": 9988,
    "color": "inox",
    "hex": "#b9bcbe",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-hic",
@@ -1116,7 +1124,7 @@
    "hex": "#1d1e20",
    "w": 59,
    "d": 52,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "model": "HIC 64404 T"
   },
   {
@@ -1125,13 +1133,14 @@
    "store": "fi",
    "name": "BEKO indukciona ploča HII 64400 TO",
    "url": "https://formaideale.rs/artikal/beko-ugradna-ploca-hii-64400-to",
-   "price": 37488,
+   "price": 30516,
    "color": "crna",
    "hex": "#1d1e20",
    "w": 59,
    "d": 52,
-   "checked": "2026-12-06",
-   "model": "HII 64400 TO"
+   "checked": "2026-12-07",
+   "model": "HII 64400 TO",
+   "regular": 37488
   },
   {
    "id": "fi-wq2160",
@@ -1144,7 +1153,7 @@
    "hex": "#1d1e20",
    "w": 59,
    "d": 51,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "model": "WS Q2160 NE"
   },
   {
@@ -1159,7 +1168,7 @@
    "w": 59.5,
    "d": 56.5,
    "h": 59.5,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "model": "7NM30E0B"
   },
   {
@@ -1174,7 +1183,7 @@
    "w": 59.5,
    "d": 31,
    "h": 25.5,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "model": "PIO6L07W"
   },
   {
@@ -1189,7 +1198,7 @@
    "w": 52,
    "d": 28.5,
    "h": 30,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "model": "MH52BI3200X"
   },
   {
@@ -1204,7 +1213,7 @@
    "w": 60,
    "d": 28,
    "h": 18,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "model": "CTB 6250 B"
   },
   {
@@ -1220,7 +1229,7 @@
    "d": 20.5,
    "h": 48,
    "chimney": true,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "model": "CGL6V17BL"
   },
   {
@@ -1229,15 +1238,14 @@
    "store": "fi",
    "name": "BEKO kombinovani frižider B1RCSO264W, bijeli",
    "url": "https://formaideale.rs/artikal/beko-kombinovani-frizider-b1rcso264w",
-   "price": 32621,
+   "price": 39988,
    "color": "bela",
    "hex": "#f2f1ec",
    "w": 54,
    "d": 55,
    "h": 177,
-   "checked": "2026-12-06",
-   "model": "B1RCSO264W",
-   "regular": 39988
+   "checked": "2026-12-07",
+   "model": "B1RCSO264W"
   },
   {
    "id": "fi-beko-fr-s",
@@ -1251,7 +1259,7 @@
    "w": 54,
    "d": 57.5,
    "h": 180,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "model": "B1RCNO254S",
    "regular": 52488
   },
@@ -1268,7 +1276,7 @@
    "d": 55,
    "h": 145,
    "note": "dimenzije približne, provjeriti na stranici",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "model": "CNDQ2S514EW"
   },
   {
@@ -1284,9 +1292,8 @@
    "d": 56,
    "h": 180,
    "note": "dimenzije približne, provjeriti na stranici",
-   "checked": "2026-12-04",
-   "model": "RK4182PS4",
-   "unavailable": true
+   "checked": "2026-12-07",
+   "model": "RK4182PS4"
   },
   {
    "id": "fi-beko-wash",
@@ -1300,7 +1307,7 @@
    "w": 58,
    "d": 60,
    "h": 84.5,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "model": "B3WFU410415WW"
   },
   {
@@ -1315,7 +1322,7 @@
    "w": 59.5,
    "d": 47,
    "h": 85,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "model": "MF200W80WB"
   },
   {
@@ -1332,7 +1339,7 @@
    "h": 92,
    "needsBase": true,
    "note": "cijena je bez podnice i dušeka",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 18738
   },
   {
@@ -1349,7 +1356,7 @@
    "h": 102,
    "needsBase": true,
    "note": "cijena je bez podnice i dušeka",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 24988
   },
   {
@@ -1367,7 +1374,7 @@
    "h": 115.5,
    "needsBase": true,
    "note": "cijena je bez dodatne opreme",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-astor",
@@ -1400,7 +1407,7 @@
    "h": 115,
    "needsBase": true,
    "note": "cijena je bez podnice i dušeka",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 41238
   },
   {
@@ -1416,7 +1423,7 @@
    "d": 209,
    "h": 92,
    "note": "podnica LURÖY uključena",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "includesBase": true
   },
   {
@@ -1432,7 +1439,7 @@
    "d": 206,
    "h": 85,
    "note": "podnica uključena",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "includesBase": true
   },
   {
@@ -1448,7 +1455,7 @@
    "d": 207,
    "h": 101,
    "note": "podnica LURÖY uključena",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "includesBase": true
   },
   {
@@ -1464,7 +1471,7 @@
    "d": 210,
    "h": 100,
    "note": "podnica LINDBÅDEN uključena",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 28499,
    "until": "2026-12-31",
    "includesBase": true
@@ -1525,7 +1532,7 @@
    "price": 11238,
    "color": "",
    "hex": "#d9d6d0",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-cloud",
@@ -1539,7 +1546,7 @@
    "w": 160,
    "d": 200,
    "h": 20,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 31238
   },
   {
@@ -1554,7 +1561,7 @@
    "w": 160,
    "d": 200,
    "h": 21,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "fi-green",
@@ -1568,7 +1575,7 @@
    "w": 160,
    "d": 200,
    "h": 26,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 47488
   },
   {
@@ -1583,7 +1590,7 @@
    "w": 160,
    "d": 200,
    "h": 20,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 24999,
    "until": "2027-03-03"
   },
@@ -1599,7 +1606,7 @@
    "w": 160,
    "d": 200,
    "h": 12,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "moe-star",
@@ -1655,7 +1662,7 @@
    "w": 145,
    "d": 53,
    "h": 200,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 24988
   },
   {
@@ -1670,7 +1677,7 @@
    "w": 120,
    "d": 54,
    "h": 196,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 31238
   },
   {
@@ -1679,14 +1686,15 @@
    "store": "fi",
    "name": "Ormar MONT 6V2F, bijela / artisan hrast",
    "url": "https://formaideale.rs/artikal/ormar-mont-6v2f",
-   "price": 41238,
+   "price": 31568,
    "color": "bela, artisan hrast",
    "hex": "#f2f1ec",
    "hex2": "#c9a679",
    "w": 158,
    "d": 55,
    "h": 207,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07",
+   "regular": 41238
   },
   {
    "id": "fi-varadero-o",
@@ -1701,7 +1709,7 @@
    "w": 157.5,
    "d": 53,
    "h": 203.5,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 37488
   },
   {
@@ -1716,7 +1724,7 @@
    "w": 117,
    "d": 55,
    "h": 176,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 16999,
    "until": "2026-12-31"
   },
@@ -1732,7 +1740,7 @@
    "w": 117,
    "d": 50,
    "h": 190,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "moe-olli",
@@ -1808,7 +1816,7 @@
    "w": 40,
    "d": 40.5,
    "h": 42.5,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 6238
   },
   {
@@ -1823,7 +1831,7 @@
    "w": 48,
    "d": 40,
    "h": 52,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 7488
   },
   {
@@ -1839,7 +1847,7 @@
    "w": 48,
    "d": 40,
    "h": 55,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 8738
   },
   {
@@ -1848,7 +1856,7 @@
    "store": "fi",
    "name": "Noćni ormarići VARADERO, artisan hrast / bijela (paket od 2)",
    "url": "https://formaideale.rs/artikal/nocni-ormaric-varadero-2no1f",
-   "price": 8738,
+   "price": 6305,
    "color": "artisan hrast, bela",
    "hex": "#c9a679",
    "hex2": "#f2f1ec",
@@ -1856,7 +1864,8 @@
    "d": 33,
    "h": 42,
    "pack": 2,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07",
+   "regular": 8738
   },
   {
    "id": "ik-kronoren",
@@ -1870,7 +1879,7 @@
    "w": 39,
    "d": 32,
    "h": 55,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-grafjallet",
@@ -1884,7 +1893,7 @@
    "w": 45,
    "d": 36,
    "h": 59,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "moe-pepe",
@@ -1923,13 +1932,14 @@
    "store": "fi",
    "name": "Cipelar TIRION, bijeli",
    "url": "https://formaideale.rs/artikal/cipelar-tirion",
-   "price": 12488,
+   "price": 9463,
    "color": "bela",
    "hex": "#f2f1ec",
    "w": 50,
    "d": 32,
    "h": 182,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07",
+   "regular": 12488
   },
   {
    "id": "fi-neo",
@@ -1943,7 +1953,7 @@
    "w": 60,
    "d": 33,
    "h": 191.5,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 16238
   },
   {
@@ -1958,7 +1968,7 @@
    "w": 63,
    "d": 35,
    "h": 116,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 16238
   },
   {
@@ -1999,7 +2009,7 @@
    "price": 2621,
    "color": "sonoma",
    "hex": "#d0b48a",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 3738
   },
   {
@@ -2011,7 +2021,7 @@
    "price": 5779,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 7488
   },
   {
@@ -2025,7 +2035,7 @@
    "hex": "#d6c8b0",
    "storeOnly": true,
    "pack": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "jysk-stad-s",
@@ -2038,7 +2048,7 @@
    "hex": "#9a9b9c",
    "storeOnly": true,
    "pack": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "jysk-amungen",
@@ -2052,7 +2062,7 @@
    "storeOnly": true,
    "pack": 1,
    "note": "treba skratiti",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "jysk-madrid",
@@ -2064,7 +2074,7 @@
    "color": "bela",
    "hex": "#f2f1ec",
    "storeOnly": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "jysk-ball",
@@ -2076,7 +2086,7 @@
    "color": "crna",
    "hex": "#1d1e20",
    "storeOnly": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "jysk-eivin",
@@ -2088,7 +2098,7 @@
    "color": "bela",
    "hex": "#f2f1ec",
    "storeOnly": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "jysk-markus",
@@ -2101,7 +2111,7 @@
    "hex": "#9a9b9c",
    "regular": 3999,
    "storeOnly": true,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "until": "2026-12-30"
   },
   {
@@ -2114,7 +2124,7 @@
    "color": "inox",
    "hex": "#b9bcbe",
    "storeOnly": true,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 4499,
    "until": "2026-12-30"
   },
@@ -2128,7 +2138,7 @@
    "color": "bež",
    "hex": "#d6c8b0",
    "storeOnly": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "jysk-hugo",
@@ -2140,7 +2150,7 @@
    "color": "crna",
    "hex": "#1d1e20",
    "storeOnly": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "jysk-aborg-p",
@@ -2151,7 +2161,7 @@
    "price": 9500,
    "color": "pesak",
    "hex": "#cdbb9b",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "jysk-aborg-z",
@@ -2163,7 +2173,7 @@
    "color": "zelena",
    "hex": "#6f8f6f",
    "storeOnly": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "jysk-aborg-c",
@@ -2174,7 +2184,7 @@
    "price": 9500,
    "color": "patlidžan",
    "hex": "#5b3a4a",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ww-vox-kg2730e",
@@ -2189,7 +2199,7 @@
    "d": 55,
    "h": 143,
    "model": "KG2730E",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ww-indesit-ima762b",
@@ -2204,7 +2214,7 @@
    "d": 47.4,
    "h": 85,
    "model": "IMA 762B MY TIME EE",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ww-beko-bbie11100b",
@@ -2219,7 +2229,7 @@
    "d": 56.7,
    "h": 59.5,
    "model": "BBIE11100B",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ww-candy-ch64ccb",
@@ -2234,7 +2244,7 @@
    "d": 52,
    "h": 4.5,
    "model": "CH64CCB/4U2",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ww-vox-pio6l03w",
@@ -2242,14 +2252,14 @@
    "store": "ww",
    "name": "VOX ugradni aspirator PIO6L03W, beli",
    "url": "https://www.winwin.rs/bela-tehnika/aspiratori/ugradni-aspiratori/vox-ugradni-aspirator-pio6l03w-1200081",
-   "price": 9999,
+   "price": 8244,
    "color": "bela",
    "hex": "#f2f1ec",
    "w": 59.5,
    "d": 30.8,
    "h": 17.5,
    "model": "PIO6L03W",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ww-tcl-43v6c",
@@ -2264,7 +2274,7 @@
    "d": 7.2,
    "h": 55.8,
    "model": "43V6C",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-79581128",
@@ -2279,7 +2289,7 @@
    "d": 61,
    "h": 220,
    "needsWorktop": false,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-19581433",
@@ -2294,7 +2304,7 @@
    "d": 61,
    "h": 220,
    "needsWorktop": false,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-39581427",
@@ -2309,7 +2319,7 @@
    "d": 61,
    "h": 220,
    "needsWorktop": false,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-99614948",
@@ -2324,7 +2334,7 @@
    "d": 61,
    "h": 220,
    "needsWorktop": false,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-59157391",
@@ -2337,7 +2347,7 @@
    "hex": "#949494",
    "w": 46,
    "d": 45.5,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-99425721",
@@ -2350,7 +2360,7 @@
    "hex": "#949494",
    "w": 54,
    "d": 44,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-19157487",
@@ -2363,7 +2373,7 @@
    "hex": "#949494",
    "w": 75,
    "d": 52.5,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-90608937",
@@ -2374,7 +2384,7 @@
    "price": 14999,
    "color": "boja nerđajućeg čelika",
    "h": 37,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-10085027",
@@ -2386,7 +2396,7 @@
    "color": "siva",
    "hex": "#949494",
    "h": 16,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-50602027",
@@ -2398,7 +2408,7 @@
    "color": "crna",
    "hex": "#000000",
    "h": 48,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-20467592",
@@ -2412,7 +2422,7 @@
    "w": 29,
    "d": 52,
    "h": 5.8,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-90557725",
@@ -2426,7 +2436,7 @@
    "w": 59,
    "d": 52,
    "h": 5.3,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-10467093",
@@ -2440,7 +2450,7 @@
    "w": 59,
    "d": 52,
    "h": 4.9,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-80600244",
@@ -2454,7 +2464,7 @@
    "w": 59.4,
    "d": 56.7,
    "h": 59.5,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-10600054",
@@ -2468,7 +2478,7 @@
    "w": 59.4,
    "d": 56.7,
    "h": 59.5,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-50401383",
@@ -2482,7 +2492,7 @@
    "w": 60,
    "d": 51,
    "h": 13,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-10389142",
@@ -2495,7 +2505,7 @@
    "hex": "#949494",
    "w": 60,
    "h": 21.5,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-20388967",
@@ -2509,7 +2519,7 @@
    "w": 60,
    "d": 51,
    "h": 13,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-50619457",
@@ -2523,7 +2533,7 @@
    "w": 47,
    "d": 51.5,
    "h": 150,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-70560842",
@@ -2537,7 +2547,7 @@
    "w": 59.5,
    "d": 66.3,
    "h": 203.5,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-00571293",
@@ -2551,7 +2561,7 @@
    "w": 54.7,
    "d": 56.8,
    "h": 177.3,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-29420393",
@@ -2565,7 +2575,7 @@
    "w": 110,
    "d": 67,
    "h": 75,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-20589777",
@@ -2579,7 +2589,7 @@
    "w": 120,
    "d": 74,
    "h": 75,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-39578509",
@@ -2593,7 +2603,7 @@
    "w": 125,
    "d": 74,
    "h": 75,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-70492645",
@@ -2610,7 +2620,7 @@
    "d": 105,
    "h": 75,
    "round": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-40593882",
@@ -2624,7 +2634,7 @@
    "w": 140,
    "d": 85,
    "h": 75,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-30605423",
@@ -2639,7 +2649,7 @@
    "d": 47,
    "h": 77,
    "qty": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-10610425",
@@ -2654,7 +2664,7 @@
    "d": 44,
    "h": 80,
    "qty": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-60566745",
@@ -2669,7 +2679,7 @@
    "d": 51,
    "h": 75,
    "qty": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-40605253",
@@ -2684,7 +2694,7 @@
    "d": 45,
    "h": 76,
    "qty": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-90530627",
@@ -2699,7 +2709,7 @@
    "d": 54,
    "h": 80,
    "qty": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-50629951",
@@ -2713,7 +2723,7 @@
    "w": 222,
    "d": 96,
    "h": 78,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-49440597",
@@ -2729,7 +2739,7 @@
    "w": 228,
    "d": 95,
    "h": 83,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-30583384",
@@ -2742,7 +2752,7 @@
    "w": 232,
    "d": 89,
    "h": 80,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-09491254",
@@ -2756,7 +2766,7 @@
    "w": 244,
    "d": 96,
    "h": 91,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-00535894",
@@ -2770,7 +2780,7 @@
    "w": 66.2,
    "d": 72.3,
    "h": 99.6,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-20594750",
@@ -2784,7 +2794,7 @@
    "w": 76,
    "d": 72,
    "h": 68,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-10624328",
@@ -2797,7 +2807,7 @@
    "w": 65,
    "d": 74,
    "h": 75,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-20586552",
@@ -2811,7 +2821,7 @@
    "d": 97,
    "h": 38,
    "round": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-30635849",
@@ -2825,7 +2835,7 @@
    "w": 110,
    "d": 68,
    "h": 35,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-40597818",
@@ -2839,7 +2849,7 @@
    "w": 176.4,
    "d": 48.2,
    "h": 66.1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-90339290",
@@ -2853,7 +2863,7 @@
    "w": 150,
    "d": 36,
    "h": 54,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-40337694",
@@ -2867,7 +2877,7 @@
    "w": 120,
    "d": 41,
    "h": 53,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-00625521",
@@ -2880,7 +2890,7 @@
    "w": 90,
    "d": 36,
    "h": 45,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-60488880",
@@ -2894,7 +2904,7 @@
    "w": 176.8,
    "d": 37.1,
    "h": 55.8,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-20426808",
@@ -2908,7 +2918,7 @@
    "w": 300,
    "d": 200,
    "h": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-20595698",
@@ -2922,7 +2932,7 @@
    "w": 230,
    "d": 160,
    "h": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-40636966",
@@ -2936,7 +2946,7 @@
    "w": 300,
    "d": 200,
    "h": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-10623220",
@@ -2950,7 +2960,7 @@
    "w": 230,
    "d": 160,
    "h": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-30580922",
@@ -2964,7 +2974,7 @@
    "w": 195,
    "d": 133,
    "h": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-10430368",
@@ -2976,7 +2986,7 @@
    "color": "crna / bela",
    "hex": "#000000",
    "h": 150,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-00321317",
@@ -2988,7 +2998,7 @@
    "color": "žuta / bela",
    "hex": "#ffdb00",
    "h": 155,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-69929233",
@@ -3003,7 +3013,7 @@
    "d": 209,
    "h": 92,
    "needsBase": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-30629985",
@@ -3018,7 +3028,7 @@
    "d": 209,
    "h": 116,
    "needsBase": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-00458895",
@@ -3033,7 +3043,7 @@
    "d": 207,
    "h": 112,
    "needsBase": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-90608126",
@@ -3048,7 +3058,7 @@
    "d": 208,
    "h": 113,
    "needsBase": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-10492672",
@@ -3062,7 +3072,7 @@
    "w": 166,
    "d": 207,
    "h": 86,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "includesBase": true
   },
   {
@@ -3078,7 +3088,7 @@
    "d": 209,
    "h": 135,
    "needsBase": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-90160211",
@@ -3092,7 +3102,7 @@
    "w": 90,
    "d": 200,
    "h": 4,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-09481354",
@@ -3106,7 +3116,7 @@
    "w": 140,
    "d": 200,
    "h": 4,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-20469949",
@@ -3122,7 +3132,7 @@
    "w": 160,
    "d": 200,
    "h": 24,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-30450751",
@@ -3136,7 +3146,7 @@
    "w": 160,
    "d": 200,
    "h": 28,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-90478479",
@@ -3150,7 +3160,7 @@
    "w": 160,
    "d": 200,
    "h": 26,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-70611629",
@@ -3164,7 +3174,7 @@
    "w": 82,
    "d": 60,
    "h": 194,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-40400478",
@@ -3178,7 +3188,7 @@
    "w": 78,
    "d": 50,
    "h": 190,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-39624912",
@@ -3192,7 +3202,7 @@
    "w": 120,
    "d": 56.8,
    "h": 241.1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-80437234",
@@ -3206,7 +3216,7 @@
    "w": 79,
    "d": 55,
    "h": 176,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-90437238",
@@ -3220,7 +3230,7 @@
    "w": 117,
    "d": 55,
    "h": 176,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-40627684",
@@ -3234,7 +3244,7 @@
    "w": 42,
    "d": 41,
    "h": 56,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-00576318",
@@ -3248,7 +3258,7 @@
    "w": 37,
    "d": 28,
    "h": 45,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-40561763",
@@ -3264,7 +3274,7 @@
    "w": 38,
    "d": 40,
    "h": 75,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-10234942",
@@ -3278,7 +3288,7 @@
    "w": 39,
    "d": 41,
    "h": 53,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-80593597",
@@ -3292,7 +3302,7 @@
    "w": 54,
    "d": 38,
    "h": 58,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-60573538",
@@ -3305,7 +3315,7 @@
    "hex": "#f4f3d7",
    "w": 18,
    "h": 30,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-30321373",
@@ -3317,7 +3327,7 @@
    "color": "žuta / bela",
    "hex": "#ffdb00",
    "h": 55,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-60523765",
@@ -3331,7 +3341,7 @@
    "w": 59.5,
    "d": 57.2,
    "h": 85.5,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-70525467",
@@ -3345,7 +3355,7 @@
    "w": 59.5,
    "d": 62.8,
    "h": 85.5,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-00397307",
@@ -3359,7 +3369,7 @@
    "w": 52,
    "d": 18,
    "h": 39,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-10530259",
@@ -3373,7 +3383,7 @@
    "w": 49,
    "d": 28,
    "h": 135,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-60531893",
@@ -3387,7 +3397,7 @@
    "w": 50,
    "d": 8,
    "h": 13,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-10500059",
@@ -3401,7 +3411,7 @@
    "w": 57,
    "d": 5,
    "h": 5,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-40519887",
@@ -3415,7 +3425,7 @@
    "w": 28,
    "d": 2,
    "h": 3,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-39269016",
@@ -3426,7 +3436,7 @@
    "price": 11799,
    "color": "bež / siva",
    "hex": "#f4f3d7",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-79529098",
@@ -3439,7 +3449,7 @@
    "hex": "#814820",
    "w": 60,
    "d": 62,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-00602567",
@@ -3453,7 +3463,7 @@
    "d": 2,
    "h": 300,
    "pack": 2,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-20491040",
@@ -3468,7 +3478,7 @@
    "d": 2,
    "h": 300,
    "pack": 2,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-30489536",
@@ -3480,7 +3490,7 @@
    "color": "bela",
    "hex": "#ffffff",
    "w": 210,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-70117172",
@@ -3491,7 +3501,7 @@
    "price": 299,
    "color": "bela",
    "hex": "#ffffff",
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-10549409",
@@ -3503,7 +3513,7 @@
    "color": "žuta / bela",
    "hex": "#ffdb00",
    "h": 170,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-29613301",
@@ -3515,7 +3525,7 @@
    "color": "bela",
    "hex": "#ffffff",
    "w": 45,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "jysk-rs-trosed-egense-tamno-siva-tkanina",
@@ -3526,7 +3536,7 @@
    "price": 32500,
    "color": "tamno siva tkanina",
    "hex": "#4d4e50",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 46999,
    "until": "2026-12-30",
    "w": 200,
@@ -3542,7 +3552,7 @@
    "price": 46999,
    "color": "pesak tkanina",
    "hex": "#d3c3a6",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 200,
    "d": 80,
    "h": 80
@@ -3556,7 +3566,7 @@
    "price": 35000,
    "color": "siva tkanina",
    "hex": "#9a9a97",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 44999,
    "until": "2026-12-30",
    "w": 216,
@@ -3572,7 +3582,7 @@
    "price": 40000,
    "color": "crna koža",
    "hex": "#1f1f20",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 49999,
    "until": "2026-12-30",
    "w": 216,
@@ -3588,7 +3598,7 @@
    "price": 32500,
    "color": "siva",
    "hex": "#9a9a97",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 64999,
    "until": "2026-12-30",
    "w": 210,
@@ -3604,7 +3614,7 @@
    "price": 64999,
    "color": "svetlo siva tkanina",
    "hex": "#c6c6c3",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 210,
    "d": 84,
    "h": 85
@@ -3618,7 +3628,7 @@
    "price": 37500,
    "color": "ovalni bež tkanina",
    "hex": "#d3c3a6",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 46999,
    "until": "2026-12-30",
    "w": 191,
@@ -3634,7 +3644,7 @@
    "price": 50000,
    "color": "bež tkanina",
    "hex": "#d3c3a6",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 64999,
    "until": "2026-12-30",
    "w": 223,
@@ -3650,7 +3660,7 @@
    "price": 21999,
    "color": "prljavo bela tedi/natur hrast",
    "hex": "#f2f1ec",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 72,
    "d": 80,
    "h": 98
@@ -3664,7 +3674,7 @@
    "price": 8000,
    "color": "bež tkanina/hrast",
    "hex": "#d3c3a6",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 15999,
    "until": "2026-12-29",
    "w": 66,
@@ -3680,7 +3690,7 @@
    "price": 15999,
    "color": "siva tkanina/hrast",
    "hex": "#9a9a97",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 66,
    "d": 68,
    "h": 84
@@ -3694,7 +3704,7 @@
    "price": 1500,
    "color": "boja travertina",
    "hex": "#d8ccb6",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 2599,
    "w": 60,
    "d": 60,
@@ -3709,7 +3719,7 @@
    "price": 2750,
    "color": "bela/bambus",
    "hex": "#f2f1ec",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 55,
    "d": 55,
    "h": 45
@@ -3723,7 +3733,7 @@
    "price": 2999,
    "color": "boja hrasta/crna",
    "hex": "#1f1f20",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 55,
    "d": 55,
    "h": 45,
@@ -3738,7 +3748,7 @@
    "price": 4699,
    "color": "hrast/crna",
    "hex": "#1f1f20",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 70,
    "d": 70,
    "h": 43,
@@ -3753,7 +3763,7 @@
    "price": 3500,
    "color": "divlji natur hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 7999,
    "w": 55,
    "d": 55,
@@ -3769,7 +3779,7 @@
    "price": 11999,
    "color": "svetlo braon",
    "hex": "#6b4a33",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 61,
    "d": 101,
    "h": 40
@@ -3783,7 +3793,7 @@
    "price": 2000,
    "color": "crna",
    "hex": "#1f1f20",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 90,
    "d": 24,
    "h": 49
@@ -3797,7 +3807,7 @@
    "price": 11000,
    "color": "bež",
    "hex": "#d3c3a6",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 13999,
    "until": "2026-12-30",
    "w": 100,
@@ -3813,7 +3823,7 @@
    "price": 12500,
    "color": "boja hrasta/crna",
    "hex": "#1f1f20",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 15999,
    "until": "2026-12-30",
    "w": 130,
@@ -3829,7 +3839,7 @@
    "price": 12500,
    "color": "natur hrast",
    "hex": "#bf9767",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 15999,
    "until": "2026-12-30",
    "w": 108,
@@ -3845,7 +3855,7 @@
    "price": 13500,
    "color": "svetao hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 16999,
    "until": "2026-12-30",
    "w": 175,
@@ -3861,7 +3871,7 @@
    "price": 15000,
    "color": "natur hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 19999,
    "until": "2026-12-30",
    "w": 180,
@@ -3877,7 +3887,7 @@
    "price": 10000,
    "color": "natur hrast/crna",
    "hex": "#1f1f20",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 18999,
    "until": "2026-12-30",
    "w": 105,
@@ -3894,7 +3904,7 @@
    "price": 10500,
    "color": "natur hrast/crna",
    "hex": "#1f1f20",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 20999,
    "until": "2026-12-30",
    "w": 80,
@@ -3910,7 +3920,7 @@
    "price": 17999,
    "color": "bela/natur",
    "hex": "#f2f1ec",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 105,
    "d": 105,
    "h": 75,
@@ -3925,7 +3935,7 @@
    "price": 11750,
    "color": "topao hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 25999,
    "w": 90,
    "d": 180,
@@ -3940,7 +3950,7 @@
    "price": 14000,
    "color": "topao hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 29999,
    "w": 100,
    "d": 220,
@@ -3955,7 +3965,7 @@
    "price": 2000,
    "color": "bež tkanina",
    "hex": "#d3c3a6",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 40,
    "d": 48,
    "h": 81,
@@ -3970,7 +3980,7 @@
    "price": 2350,
    "color": "crna koža/crna",
    "hex": "#1f1f20",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 44,
    "d": 49,
    "h": 99,
@@ -3985,7 +3995,7 @@
    "price": 3000,
    "color": "asfalt s. tk/natur hrast boja",
    "hex": "#4d4e50",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 5999,
    "until": "2026-12-30",
    "w": 44,
@@ -4002,7 +4012,7 @@
    "price": 3000,
    "color": "bela/natur hrast boja",
    "hex": "#f2f1ec",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 5999,
    "until": "2026-12-30",
    "w": 44,
@@ -4019,7 +4029,7 @@
    "price": 3000,
    "color": "crna koža/natur hrast",
    "hex": "#1f1f20",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 5999,
    "until": "2026-12-30",
    "w": 44,
@@ -4036,7 +4046,7 @@
    "price": 3000,
    "color": "tamno braon/natur hrast",
    "hex": "#bf9767",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 5999,
    "until": "2026-12-30",
    "w": 45,
@@ -4053,7 +4063,7 @@
    "price": 30000,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 39999,
    "until": "2026-12-30",
    "w": 164,
@@ -4070,7 +4080,7 @@
    "price": 30000,
    "color": "natur hrast",
    "hex": "#bf9767",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 39999,
    "until": "2026-12-30",
    "w": 164,
@@ -4087,7 +4097,7 @@
    "price": 44999,
    "color": "siva tkanina",
    "hex": "#9a9a97",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 174,
    "d": 216,
    "h": 101,
@@ -4102,7 +4112,7 @@
    "price": 35000,
    "color": "sa odlaganjem tamno siva tkanina",
    "hex": "#4d4e50",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 69999,
    "until": "2026-12-30",
    "w": 181,
@@ -4120,7 +4130,7 @@
    "price": 42500,
    "color": "bela/divlji natur hrast boja",
    "hex": "#f2f1ec",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 52999,
    "until": "2026-12-30",
    "w": 170,
@@ -4137,7 +4147,7 @@
    "price": 34999,
    "color": "divlji tamni hrast boja",
    "hex": "#6d4f36",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 170,
    "d": 207,
    "h": 101,
@@ -4152,7 +4162,7 @@
    "price": 35000,
    "color": "divlji natur hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 165,
    "d": 205,
    "h": 91,
@@ -4167,7 +4177,7 @@
    "price": 35000,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 165,
    "d": 205,
    "h": 91,
@@ -4182,7 +4192,7 @@
    "price": 14000,
    "color": "FLEX",
    "hex": "#cfcac2",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 89,
    "d": 196,
    "h": 5
@@ -4196,7 +4206,7 @@
    "price": 2250,
    "color": "",
    "hex": "#cfcac2",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 79.7,
    "d": 190,
    "h": 1.5
@@ -4210,7 +4220,7 @@
    "price": 16500,
    "color": "srednje",
    "hex": "#cfcac2",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 160,
    "d": 200,
    "h": 16
@@ -4224,7 +4234,7 @@
    "price": 54999,
    "color": "tvrd",
    "hex": "#cfcac2",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 160,
    "d": 200,
    "h": 19
@@ -4238,7 +4248,7 @@
    "price": 35000,
    "color": "tvrd/srednje",
    "hex": "#cfcac2",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 69999,
    "until": "2026-12-30",
    "w": 160,
@@ -4254,7 +4264,7 @@
    "price": 52000,
    "color": "bela tvrd",
    "hex": "#f2f1ec",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 129999,
    "until": "2026-12-30",
    "w": 160,
@@ -4270,7 +4280,7 @@
    "price": 9000,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 78,
    "d": 50,
    "h": 176
@@ -4284,7 +4294,7 @@
    "price": 18500,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 97,
    "d": 50,
    "h": 176
@@ -4298,7 +4308,7 @@
    "price": 20000,
    "color": "svetao hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 97,
    "d": 50,
    "h": 176
@@ -4312,7 +4322,7 @@
    "price": 21500,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 145,
    "d": 50,
    "h": 176
@@ -4326,7 +4336,7 @@
    "price": 23500,
    "color": "svetao hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 145,
    "d": 50,
    "h": 176
@@ -4340,7 +4350,7 @@
    "price": 20000,
    "color": "bela/beton siva",
    "hex": "#9a9a97",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 80,
    "d": 51,
    "h": 193
@@ -4354,7 +4364,7 @@
    "price": 20000,
    "color": "travertin/bež",
    "hex": "#d3c3a6",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 80,
    "d": 50,
    "h": 193
@@ -4368,7 +4378,7 @@
    "price": 20000,
    "color": "bela/natur hrast boja",
    "hex": "#f2f1ec",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 80,
    "d": 51,
    "h": 193
@@ -4382,7 +4392,7 @@
    "price": 2250,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 38,
    "d": 30,
    "h": 47
@@ -4396,7 +4406,7 @@
    "price": 2750,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 41,
    "d": 32,
    "h": 48
@@ -4410,7 +4420,7 @@
    "price": 3000,
    "color": "svetao hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 41,
    "d": 32,
    "h": 48
@@ -4424,7 +4434,7 @@
    "price": 4000,
    "color": "boja bambusa/bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 5499,
    "until": "2026-12-30",
    "w": 45,
@@ -4440,7 +4450,7 @@
    "price": 5000,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 41,
    "d": 48,
    "h": 56
@@ -4454,7 +4464,7 @@
    "price": 5500,
    "color": "svetao hrast boja",
    "hex": "#bf9767",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 41,
    "d": 48,
    "h": 56
@@ -4468,7 +4478,7 @@
    "price": 2500,
    "color": "tamno siva",
    "hex": "#4d4e50",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 70,
    "d": 34,
    "h": 90
@@ -4482,7 +4492,7 @@
    "price": 4000,
    "color": "bež",
    "hex": "#d3c3a6",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 50,
    "d": 28,
    "h": 88
@@ -4496,7 +4506,7 @@
    "price": 6000,
    "color": "hrast",
    "hex": "#bf9767",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 65,
    "d": 25,
    "h": 85
@@ -4510,7 +4520,7 @@
    "price": 6000,
    "color": "bela",
    "hex": "#f2f1ec",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 65,
    "d": 25,
    "h": 85
@@ -4527,7 +4537,7 @@
    "w": 59.5,
    "d": 54.6,
    "h": 59,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-80568239",
@@ -4542,7 +4552,7 @@
    "d": 110,
    "h": 75,
    "round": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-90635177",
@@ -4557,7 +4567,7 @@
    "d": 49,
    "h": 90,
    "qty": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-80541589",
@@ -4571,7 +4581,7 @@
    "w": 236,
    "d": 109,
    "h": 75,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-40555309",
@@ -4585,7 +4595,7 @@
    "w": 64,
    "d": 69,
    "h": 71,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-70622091",
@@ -4600,7 +4610,7 @@
    "d": 88,
    "h": 35,
    "round": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-70239710",
@@ -4613,7 +4623,7 @@
    "w": 180,
    "d": 59,
    "h": 40,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-89330691",
@@ -4628,7 +4638,7 @@
    "w": 180,
    "d": 42,
    "h": 38,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-30543835",
@@ -4640,7 +4650,7 @@
    "color": "siva / zelena / žuta",
    "hex": "#949494",
    "h": 143,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-30615549",
@@ -4655,7 +4665,7 @@
    "d": 209,
    "h": 101,
    "needsBase": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-10451290",
@@ -4669,7 +4679,7 @@
    "w": 160,
    "d": 200,
    "h": 18,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-00609903",
@@ -4685,7 +4695,7 @@
    "w": 128,
    "d": 64,
    "h": 201,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-40643306",
@@ -4698,7 +4708,7 @@
    "hex": "#0058a3",
    "w": 12,
    "h": 22,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-50587692",
@@ -4714,7 +4724,7 @@
    "w": 88,
    "d": 30,
    "h": 122,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-50587710",
@@ -4729,7 +4739,7 @@
    "w": 105,
    "d": 22,
    "h": 107,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-99575254",
@@ -4741,7 +4751,7 @@
    "color": "svetlosmeđe bajcovano/Kuddarna svetla sivobež",
    "w": 75,
    "d": 63,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-00594893",
@@ -4756,7 +4766,7 @@
    "d": 2,
    "h": 300,
    "pack": 2,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-50605417",
@@ -4771,7 +4781,7 @@
    "d": 2,
    "h": 300,
    "pack": 2,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-80397394",
@@ -4784,7 +4794,7 @@
    "hex": "#000000",
    "w": 19,
    "h": 14.5,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-50610782",
@@ -4798,7 +4808,7 @@
    "w": 16,
    "d": 79,
    "h": 19,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "jysk-rs-fotelja-knudby-bez-tkanina-natur-hrast-boja",
@@ -4809,7 +4819,7 @@
    "price": 9999,
    "color": "bež tkanina/natur hrast boja",
    "hex": "#d3c3a6",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 65,
    "d": 78,
    "h": 109
@@ -4823,7 +4833,7 @@
    "price": 13500,
    "color": "mermer crna boja",
    "hex": "#1f1f20",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 19999,
    "until": "2026-12-30",
    "w": 90,
@@ -4839,7 +4849,7 @@
    "price": 36000,
    "color": "tvrd",
    "hex": "#cfcac2",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 89999,
    "until": "2026-12-30",
    "w": 160,
@@ -4858,7 +4868,7 @@
    "w": 59.4,
    "d": 56.7,
    "h": 59.5,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-19324995",
@@ -4873,7 +4883,7 @@
    "d": 103,
    "h": 75,
    "round": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-00590480",
@@ -4888,7 +4898,7 @@
    "d": 49,
    "h": 90,
    "qty": 1,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-30541582",
@@ -4902,7 +4912,7 @@
    "w": 236,
    "d": 109,
    "h": 75,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-69240823",
@@ -4918,7 +4928,7 @@
    "w": 68,
    "d": 82,
    "h": 100,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-40104294",
@@ -4932,7 +4942,7 @@
    "w": 90,
    "d": 55,
    "h": 45,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-70497582",
@@ -4947,7 +4957,7 @@
    "d": 88,
    "h": 35,
    "round": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-30500355",
@@ -4962,7 +4972,7 @@
    "d": 70,
    "h": 42,
    "round": true,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-79507893",
@@ -4977,7 +4987,7 @@
    "w": 180,
    "d": 42,
    "h": 38,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-30566737",
@@ -4989,7 +4999,7 @@
    "color": "crna / bela",
    "hex": "#000000",
    "h": 112,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-69627985",
@@ -5004,7 +5014,7 @@
    "d": 209,
    "h": 101,
    "needsBase": false,
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "includesBase": true
   },
   {
@@ -5019,7 +5029,7 @@
    "w": 160,
    "d": 200,
    "h": 10,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-79502796",
@@ -5033,7 +5043,7 @@
    "w": 150,
    "d": 66,
    "h": 201.2,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-20046988",
@@ -5045,7 +5055,7 @@
    "color": "bela",
    "hex": "#ffffff",
    "h": 29,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-40587697",
@@ -5060,7 +5070,7 @@
    "w": 88,
    "d": 30,
    "h": 122,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-70530256",
@@ -5074,7 +5084,7 @@
    "w": 49,
    "d": 28,
    "h": 93,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-29575342",
@@ -5086,7 +5096,7 @@
    "color": "crno/svetlosmeđe bajcovano sklopivo/sklopivo Kuddarna svetlosivobež",
    "w": 55,
    "d": 54,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-50562125",
@@ -5101,7 +5111,7 @@
    "d": 2,
    "h": 300,
    "pack": 2,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-40597173",
@@ -5116,7 +5126,7 @@
    "d": 2,
    "h": 300,
    "pack": 2,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-00508536",
@@ -5129,7 +5139,7 @@
    "hex": "#f4f3d7",
    "w": 27,
    "h": 28,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "ik-10522481",
@@ -5141,7 +5151,7 @@
    "color": "bela",
    "hex": "#ffffff",
    "h": 24,
-   "checked": "2026-12-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "jysk-rs-fotelja-uldum-siva-tkanina-crna",
@@ -5152,7 +5162,7 @@
    "price": 13500,
    "color": "siva tkanina/crna",
    "hex": "#9a9a97",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "regular": 16999,
    "until": "2026-12-30",
    "w": 72,
@@ -5168,10 +5178,114 @@
    "price": 89999,
    "color": "srednje",
    "hex": "#cfcac2",
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "w": 160,
    "d": 200,
    "h": 22
+  },
+  {
+   "id": "ik-70389139",
+   "slot": "hood",
+   "store": "ik",
+   "name": "UNDERVERK Ugradni aspirator, nerđajući čelik, 60 cm",
+   "url": "https://www.ikea.com/rs/sr/p/underverk-ugradni-aspirator-nerdajuci-celik-70389139/",
+   "price": 46999,
+   "color": "siva",
+   "hex": "#949494",
+   "w": 59.9,
+   "d": 35.8,
+   "h": 24.5,
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "ik-00543672",
+   "slot": "tvunit",
+   "store": "ik",
+   "name": "VIHALS TV stalaža, tamnosiva, 146x37x50 cm",
+   "url": "https://www.ikea.com/rs/sr/p/vihals-tv-stalaza-tamnosiva-00543672/",
+   "price": 11999,
+   "color": "tamnosiva",
+   "w": 146,
+   "d": 37,
+   "h": 50,
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "ik-99581844",
+   "slot": "bed",
+   "store": "ik",
+   "name": "VIHALS Okvir kreveta, bela/Luröy, 160x200 cm",
+   "url": "https://www.ikea.com/rs/sr/p/vihals-okvir-kreveta-bela-luroey-s99581844/",
+   "price": 16999,
+   "color": "bela",
+   "hex": "#ffffff",
+   "regular": 19999,
+   "until": "2026-12-31",
+   "w": 166,
+   "d": 206,
+   "h": 66,
+   "needsBase": false,
+   "includesBase": true,
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "ik-29627204",
+   "slot": "bed",
+   "store": "ik",
+   "name": "RAMNEFJÄLL Tapecirani okvir kreveta, Idekulla bež, 160x200 cm",
+   "url": "https://www.ikea.com/rs/sr/p/ramnefjaell-tapecirani-okvir-kreveta-idekulla-bez-s29627204/",
+   "price": 17999,
+   "color": "bež",
+   "hex": "#f4f3d7",
+   "regular": 21499,
+   "until": "2026-12-31",
+   "w": 174,
+   "d": 210,
+   "h": 100,
+   "needsBase": true,
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "ik-60481647",
+   "slot": "mattress",
+   "store": "ik",
+   "name": "ÅKREHAMN Dušek od pene, tvrdo,/bela, 160x200 cm",
+   "url": "https://www.ikea.com/rs/sr/p/akrehamn-dusek-od-pene-tvrdo-bela-60481647/",
+   "price": 39999,
+   "color": "bela",
+   "hex": "#ffffff",
+   "w": 160,
+   "d": 200,
+   "h": 20,
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "ik-40598610",
+   "slot": "wardrobe",
+   "store": "ik",
+   "name": "FÅGELFJÄLLET Garderober s 2 vrata, prljavobela, 82x60x194 cm",
+   "url": "https://www.ikea.com/rs/sr/p/fagelfjaellet-garderober-s-2-vrata-prljavobela-40598610/",
+   "price": 26999,
+   "color": "plava",
+   "hex": "#0058a3",
+   "w": 82,
+   "d": 60,
+   "h": 194,
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "ik-60407577",
+   "slot": "wardrobe",
+   "store": "ik",
+   "name": "BRIMNES Garderober s 3 vrata, crna, 117x50x190 cm",
+   "url": "https://www.ikea.com/rs/sr/p/brimnes-garderober-s-3-vrata-crna-60407577/",
+   "price": 19999,
+   "color": "crna",
+   "hex": "#000000",
+   "w": 117,
+   "d": 50,
+   "h": 190,
+   "checked": "2026-12-07"
   }
  ]
 }
