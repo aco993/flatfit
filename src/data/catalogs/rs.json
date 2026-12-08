@@ -981,7 +981,7 @@
    "w": 180,
    "d": 60,
    "h": 200,
-   "note": "provjeriti u radnji da li je radna ploča uključena",
+   "note": "radna ploča uključena (u jednom komadu); element za sudoperu je za nasadnu sudoperu, koja nije uključena",
    "checked": "2026-12-08"
   },
   {
@@ -3261,6 +3261,20 @@
    "checked": "2026-12-08"
   },
   {
+   "id": "ik-00488963",
+   "slot": "night",
+   "store": "ik",
+   "name": "HAUGA Noćni stočić, bela, 40x36 cm",
+   "url": "https://www.ikea.com/rs/sr/p/hauga-nocni-stocic-bela-00488963/",
+   "price": 4499,
+   "color": "bela",
+   "hex": "#f2f1ec",
+   "w": 40,
+   "d": 36,
+   "h": 63,
+   "checked": "2026-12-08"
+  },
+  {
    "id": "ik-40561763",
    "slot": "night",
    "store": "ik",
@@ -3493,6 +3507,18 @@
    "checked": "2026-12-08"
   },
   {
+   "id": "ik-09634074",
+   "slot": "rods",
+   "store": "ik",
+   "name": "RÄCKA Kombinacija garnišne, sa zidnim/plafonskim nosačima/sa završecima, bela, 210-385 cm",
+   "url": "https://www.ikea.com/rs/sr/p/raecka-kombinacija-garnisne-sa-zidnim-plafonskim-nosacima-sa-zavrsecima-bela-s09634074/",
+   "price": 1749,
+   "color": "bela",
+   "hex": "#ffffff",
+   "w": 385,
+   "checked": "2026-12-08"
+  },
+  {
    "id": "ik-70117172",
    "slot": "rods",
    "store": "ik",
@@ -3501,7 +3527,8 @@
    "price": 299,
    "color": "bela",
    "hex": "#ffffff",
-   "checked": "2026-12-08"
+   "checked": "2026-12-08",
+   "w": 140
   },
   {
    "id": "ik-10549409",

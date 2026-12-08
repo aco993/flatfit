@@ -136,12 +136,12 @@ export function applyBrief(
   const active = new Set(activeSlots(proj).map(s => s.id));
   const hard = (s: Selection, slot: SlotId) => fitIssues(proj, s, ix).some(i => i.hard && i.slot === slot && !/needs/.test(i.code));
   const fitting = (slot: SlotId, s: Selection) =>
-    (ix.bySlot.get(slot) || []).filter(p => p.price > 0).filter(p => !hard(fixDeps({ ...s, [slot]: p.id }, ix), slot));
+    (ix.bySlot.get(slot) || []).filter(p => p.price > 0).filter(p => !hard(fixDeps({ ...s, [slot]: p.id }, ix, proj), slot));
   const cheapestFitting = (slot: SlotId, s: Selection, test: (name: string) => boolean = () => true) =>
     (ix.bySlot.get(slot) || [])
       .filter(p => p.price > 0 && test(p.name))
       .sort((x, y) => x.price - y.price)
-      .find(p => !hard(fixDeps({ ...s, [slot]: p.id }, ix), slot));
+      .find(p => !hard(fixDeps({ ...s, [slot]: p.id }, ix, proj), slot));
 
   // what stays: the pieces kept, and in an "only" wish every piece it does not name
   const pinned: Partial<Record<SlotId, string>> = {};
@@ -182,7 +182,7 @@ export function applyBrief(
     // nothing cheaper (or better) that fits: the piece stays as it was
     sel = { ...sel, [slot]: pick ? pick.id : now.id };
   }
-  sel = fixDeps(sel, ix);
+  sel = fixDeps(sel, ix, proj);
   let sum = total(lines(proj, sel, ix, today));
   let budgetUsed = false;
   if (b.budget && sum > b.budget) {
@@ -193,7 +193,7 @@ export function applyBrief(
     budgetUsed = true;
     // then each wish again, cheapest first, as long as the total stays within the budget
     const tryWith = (next: Selection) => {
-      const s2 = fixDeps(next, ix),
+      const s2 = fixDeps(next, ix, proj),
         t2 = total(lines(proj, s2, ix, today));
       if (t2 <= b.budget!) {
         sel = s2;

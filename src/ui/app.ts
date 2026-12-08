@@ -261,10 +261,10 @@ export class App {
     this.floor = (saved?.floor as WoodTone) || '';
     const fromLink = fromHash ? decodeSelection(fromHash, this.ix) : null;
     if (fromLink && Object.keys(fromLink).length) {
-      this.sel = fixDeps(fromLink, this.ix);
+      this.sel = fixDeps(fromLink, this.ix, this.project);
       this.preset = 'custom';
     } else if (!fromHash && saved && ownProducts(saved.sel, this.ix)) {
-      this.sel = fixDeps(saved.sel as Selection, this.ix);
+      this.sel = fixDeps(saved.sel as Selection, this.ix, this.project);
       this.preset = saved.preset;
       this.budget = saved.budget || 0;
       if (this.preset === 'budget' && !this.budget) this.preset = 'custom';
@@ -335,7 +335,7 @@ export class App {
       for (const sd of activeSlots(this.project))
         if (!(sd.id in sel) && !sd.optional && gen[sd.id] && !(sd.id in RS_PRESETS[key])) sel[sd.id] = gen[sd.id];
     } else sel = generate(key as Style, this.project, this.ix, today());
-    this.sel = fixDeps(sel, this.ix);
+    this.sel = fixDeps(sel, this.ix, this.project);
     this.preset = key;
     if (update) this.afterChange();
   }
@@ -354,7 +354,7 @@ export class App {
   applySelection(sel: Selection) {
     if (!this.ix) return;
     this.remember();
-    this.sel = fixDeps(sel, this.ix);
+    this.sel = fixDeps(sel, this.ix, this.project);
     this.preset = 'custom';
     this.afterChange();
   }
@@ -364,7 +364,7 @@ export class App {
     const s = { ...this.sel };
     if (id) s[slot] = id;
     else delete s[slot];
-    this.sel = fixDeps(s, this.ix);
+    this.sel = fixDeps(s, this.ix, this.project);
     this.preset = 'custom';
     this.afterChange();
     this.select(slot, false);

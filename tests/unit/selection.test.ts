@@ -19,6 +19,8 @@ import {
   fixDeps,
   ownProducts,
   generate,
+  panelsFor,
+  rodLength,
   indexCatalog,
   lines,
   total,
@@ -34,11 +36,29 @@ const ixBA = indexCatalog(ba as Catalog),
 const TODAY = '2026-10-30';
 
 describe('units needed', () => {
-  it('counts curtains per window and buys pairs as one pack', () => {
-    const pair = ixDE.bySlot.get('curtains')!.find(p => p.pack === 2)!;
-    // demo: two windows in living room and bedroom → 4 panels → 2 pairs
-    expect(unitsNeeded('curtains', pair, DEMO, { curtains: pair.id }, ixDE)).toBe(2);
+  it('counts curtains by window width and buys pairs as one pack', () => {
+    // a pair of 145 cm panels for an ordinary window, two pairs for the 2.4 m living-room window of the demo
+    expect(panelsFor(0.8, 145)).toBe(2);
+    expect(panelsFor(1.6, 145)).toBe(2);
+    expect(panelsFor(2.4, 145)).toBe(4);
+    expect(panelsFor(2.4, undefined)).toBe(2);
+    const pair = { ...ixDE.bySlot.get('curtains')!.find(p => p.pack === 2)!, w: 145 };
+    // demo: 4 panels in the living room, 2 in the bedroom → 6 panels → 3 pairs
+    expect(unitsNeeded('curtains', pair, DEMO, { curtains: pair.id }, ixDE)).toBe(3);
     expect(unitsNeeded('rods', ixDE.bySlot.get('rods')![0], DEMO, {}, ixDE)).toBe(2);
+  });
+  it('picks a curtain rod long enough for the widest window', () => {
+    const rods = ixRS.bySlot.get('rods')!;
+    expect(rodLength(rods.find(r => /IRJA/.test(r.name)))).toBe(1.4);
+    expect(rodLength({ ...rods[0], w: undefined, name: 'Set garnišni, bela, 120-210 cm' })).toBe(2.1);
+    for (const style of ['cheap', 'light', 'warm'] as const) {
+      const sel = generate(style, DEMO, ixRS, TODAY);
+      // the demo living-room window is 2.4 m wide, so the rod has to reach 2.6 m
+      expect(rodLength(ixRS.byId.get(sel.rods!)), style).toBeGreaterThanOrEqual(2.6);
+    }
+    // without a flat there is nothing to measure against: the cheapest rod
+    const cheapestRod = rods.slice().sort((a, b) => a.price - b.price)[0];
+    expect(fixDeps({ curtains: ixRS.bySlot.get('curtains')![0].id }, ixRS).rods).toBe(cheapestRod.id);
   });
   it('needs no chairs when the table set includes them, otherwise four', () => {
     const set = ixRS.cat.products.find(p => p.slot === 'table' && p.includesChairs);

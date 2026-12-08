@@ -58,7 +58,7 @@ export function withinBudget(
     const opts: Opt[] = [];
     const raw: { p: Product; cost: number }[] = [];
     for (const p of cands) {
-      const trial = fixDeps({ ...base, [sd.id]: p.id }, ix);
+      const trial = fixDeps({ ...base, [sd.id]: p.id }, ix, proj);
       // does not fit this flat (a piece the person keeps stays anyway; its warning shows in the list)
       if (pinnedId === undefined && [...hardOf(trial)].some(k => !baseHard.has(k))) continue;
       const cost = costIn(trial, sd.id);
@@ -109,7 +109,7 @@ export function withinBudget(
       if (o.id) sel[groups[gi].slot] = o.id;
       b -= Math.ceil(o.cost / step - 1e-9);
     }
-    sel = fixDeps(sel, ix);
+    sel = fixDeps(sel, ix, proj);
     // pieces chosen one by one can clash (a wide fridge next to a long kitchen): fall back to the cheap pick there
     for (let i = 0; i < 4; i++) {
       const bad = [...hardOf(sel)].filter(k => !baseHard.has(k)).map(k => k.split(':')[0] as SlotId);
@@ -118,7 +118,7 @@ export function withinBudget(
         if (base[s]) sel[s] = base[s];
         else delete sel[s];
       }
-      sel = fixDeps(sel, ix);
+      sel = fixDeps(sel, ix, proj);
     }
     const sum = total(lines(proj, sel, ix, today));
     if (sum <= budget) return { sel, total: sum, minimum, reached: true };

@@ -109,7 +109,7 @@ export function unitsNeeded(slot: SlotId, p: Product | undefined, proj: Project,
     case 'wardrobe':
       return beds;
     case 'curtains':
-      return per(2 * curtainWindows(proj).length);
+      return per(curtainWindows(proj).reduce((n, o) => n + panelsFor(o.width, p.w), 0));
     case 'rods':
       return curtainWindows(proj).length;
     case 'pendant':
@@ -166,8 +166,45 @@ export function ownProducts(sel: Selection, ix: Index): boolean {
   return ids.length > 0 && ids.filter(id => ix.byId.has(id)).length * 2 >= ids.length;
 }
 
-/** Worktop, slatted base, chairs and curtain rods follow the main piece they belong to. */
-export function fixDeps(sel: Selection, ix: Index): Selection {
+/** A rod runs this far past the window on both sides together, so open curtains clear the glass. */
+export const ROD_OVERHANG = 0.2;
+/** A closed curtain hangs in folds: its fabric is about this many times as wide as the rod. */
+export const CURTAIN_FULLNESS = 1.5;
+
+/**
+ * Curtain panels for one window: a pair for an ordinary window, two pairs once one pair would hang flat across a
+ * wide one (a 2.4 m living-room window needs four 145 cm panels). A product without a width counts as a pair.
+ */
+export function panelsFor(width: number, panelCm?: number): number {
+  if (!panelCm) return 2;
+  return Math.max(2, 2 * Math.ceil(((width + ROD_OVERHANG) * CURTAIN_FULLNESS) / ((2 * panelCm) / 100)));
+}
+
+/** How far a curtain rod reaches, in metres: its width, or the longest length in its name ("120-210 cm"). */
+export function rodLength(p: Product | undefined): number {
+  if (!p) return 0;
+  if (p.w) return p.w / 100;
+  const m = /(\d+)(?:\s*[-–]\s*(\d+))?\s*cm/.exec(p.name);
+  return m ? Number(m[2] || m[1]) / 100 : 0;
+}
+
+/**
+ * The rod for a flat: the cheapest that spans its widest curtained window with some overhang, or the longest
+ * there is when none does. Without a flat, simply the cheapest.
+ */
+function pickRod(ix: Index, proj?: Project): Product | undefined {
+  const rods = (ix.bySlot.get('rods') || []).filter(r => r.price > 0);
+  if (!proj) return cheapest(rods);
+  const need = Math.max(0, ...curtainWindows(proj).map(o => o.width)) + ROD_OVERHANG;
+  const fit = rods.filter(r => rodLength(r) >= need - 1e-6);
+  return fit.length ? cheapest(fit) : rods.slice().sort((a, b) => rodLength(b) - rodLength(a))[0];
+}
+
+/**
+ * Worktop, slatted base, chairs and curtain rods follow the main piece they belong to. Given the flat, the rod is
+ * picked long enough for its widest window.
+ */
+export function fixDeps(sel: Selection, ix: Index, proj?: Project): Selection {
   const s = { ...sel };
   const k = get(ix, s, 'kitchen');
   if (k && !k.needsWorktop) delete s.worktop;
@@ -178,7 +215,7 @@ export function fixDeps(sel: Selection, ix: Index): Selection {
   const t = get(ix, s, 'table');
   if (t?.includesChairs) delete s.chairs;
   else if (t && !s.chairs) s.chairs = cheapest(ix.bySlot.get('chairs'))?.id;
-  if (s.curtains && !s.rods) s.rods = cheapest(ix.bySlot.get('rods'))?.id;
+  if (s.curtains && !s.rods) s.rods = pickRod(ix, proj)?.id;
   if (!s.curtains) delete s.rods;
   return s;
 }
@@ -343,7 +380,7 @@ export function generate(style: Style, proj: Project, ix: Index, today: string):
     let best: Product | null = null,
       bs = Infinity;
     for (const p of (ix.bySlot.get(sd.id) || []).filter(p => p.price > 0)) {
-      const trial = fixDeps({ ...base, [sd.id]: p.id }, ix);
+      const trial = fixDeps({ ...base, [sd.id]: p.id }, ix, proj);
       const ls = lines(proj, trial, ix, today);
       let sc = total(ls.filter(l => l.slot === sd.id || slotDef(l.slot).dependent));
       // the colour of a mattress or a slatted base is under the sheets: the look does not choose it
@@ -368,7 +405,7 @@ export function generate(style: Style, proj: Project, ix: Index, today: string):
   const slots = activeSlots(proj).filter(sd => !sd.dependent && !(sd.optional && style === 'cheap'));
   for (const sd of slots) {
     const best = choose(sd, sel);
-    if (best) sel = fixDeps({ ...sel, [sd.id]: best.id }, ix);
+    if (best) sel = fixDeps({ ...sel, [sd.id]: best.id }, ix, proj);
   }
   // pieces are picked one after another, so a warning can come from a later piece (the fridge makes the kitchen
   // run too long): pick each piece a warning is about once more, now that the others are known
@@ -377,8 +414,8 @@ export function generate(style: Style, proj: Project, ix: Index, today: string):
   for (const sd of slots.filter(sd => warned.has(sd.id))) {
     const base = { ...sel };
     delete base[sd.id];
-    const best = choose(sd, fixDeps(base, ix));
-    if (best && best.id !== sel[sd.id]) sel = fixDeps({ ...sel, [sd.id]: best.id }, ix);
+    const best = choose(sd, fixDeps(base, ix, proj));
+    if (best && best.id !== sel[sd.id]) sel = fixDeps({ ...sel, [sd.id]: best.id }, ix, proj);
   }
   return sel;
 }

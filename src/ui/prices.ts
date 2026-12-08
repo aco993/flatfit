@@ -47,7 +47,7 @@ export class PriceRefresh {
         if (alt) sel[slot] = alt.id;
         else delete sel[slot];
       }
-      app.sel = fixDeps(sel, ix);
+      app.sel = fixDeps(sel, ix, app.project);
       const msg =
         !report.live && report.failed
           ? t('refresh.fail')
