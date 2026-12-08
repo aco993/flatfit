@@ -2659,12 +2659,14 @@
    "url": "https://www.ikea.com/rs/sr/p/groetan-stolica-tibbleby-tamnobez-10610425/",
    "price": 3499,
    "color": "bež / smeđa / crna",
-   "hex": "#f4f3d7",
+   "hex": "#b9ae9c",
    "w": 47,
    "d": 44,
    "h": 80,
    "qty": 1,
-   "checked": "2026-12-08"
+   "checked": "2026-12-08",
+   "hex2": "#1d1e20",
+   "hex3": "#9a6a42"
   },
   {
    "id": "ik-60566745",
@@ -2674,7 +2676,7 @@
    "url": "https://www.ikea.com/rs/sr/p/krylbo-stolica-tonerud-tamnobez-60566745/",
    "price": 7999,
    "color": "bež",
-   "hex": "#f4f3d7",
+   "hex": "#b3a38a",
    "w": 55,
    "d": 51,
    "h": 75,
@@ -4595,7 +4597,8 @@
    "d": 49,
    "h": 90,
    "qty": 1,
-   "checked": "2026-12-08"
+   "checked": "2026-12-08",
+   "hex2": "#c9a46f"
   },
   {
    "id": "ik-80541589",

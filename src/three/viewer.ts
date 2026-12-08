@@ -4,7 +4,7 @@ import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import type { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import type { SlotId, View } from '../types';
 import { interiorFov } from './camera';
-import { EYE } from '../domain/walk';
+import { EYE, slide } from '../domain/walk';
 
 export interface Label {
   text: string;
@@ -57,6 +57,8 @@ interface PmremInternals {
   _boxMesh: THREE.Mesh;
 }
 
+/** walking pace with a key held, metres a second */
+const WALK_SPEED = 1.3;
 const RING = new THREE.RingGeometry(0.15, 0.2, 48),
   DISC = new THREE.CircleGeometry(0.15, 48);
 const WALK_RING = new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: 0.95, depthWrite: false, toneMapped: false }),
@@ -74,6 +76,10 @@ export class Viewer {
   onFloor: (x: number, z: number) => void = () => {};
   /** the camera has finished walking to a point */
   onArrive: (x: number, z: number) => void = () => {};
+  /** whether one may walk on from one floor point to the next (walls, doorways, furniture) */
+  canMove: (x0: number, z0: number, x: number, z: number) => boolean = () => true;
+  /** a held walking key: forward (1) or back (-1), and right (1) or left (-1) */
+  private move = { f: 0, s: 0, t: 0, moved: false };
   drag: DragHandler | null = null;
   /** true while a piece is being dragged (tests and the app read it) */
   dragging = false;
@@ -344,6 +350,7 @@ export class Viewer {
     this.walkAnim = null;
     this.walkQueue = [];
     this.interior = v.interior;
+    this.move.f = this.move.s = 0;
     this.controls.enabled = !v.interior;
     const to = new THREE.Vector3(...v.pos),
       tt = new THREE.Vector3(...v.target);
@@ -519,7 +526,8 @@ export class Viewer {
         return;
       }
       if (this.interior && down.moved) {
-        this.turn(-dx * 0.005, -dy * 0.004);
+        // the picture follows the hand, as in a 360° photo or the overview: drag right turns the view left
+        this.turn(dx * 0.005, dy * 0.004);
         down.x = e.clientX;
         down.y = e.clientY;
       }
@@ -720,11 +728,50 @@ export class Viewer {
   }
   /** true while the camera walks (tests wait for the end of a walk with several legs) */
   get walking() {
-    return !!this.walkAnim || this.walkQueue.length > 0;
+    return !!this.walkAnim || this.walkQueue.length > 0 || !!(this.move.f || this.move.s);
   }
   /** Where the camera stands on the floor, and which way it faces (yaw, radians). */
   get standing() {
     return { x: this.camera.position.x, z: this.camera.position.z, yaw: this.look.yaw };
+  }
+  /**
+   * Walk on while a key is held, at a walking pace, sliding along walls and furniture; (0, 0) stops, and the
+   * rings and the room tab follow where one has got to.
+   */
+  setMove(f: number, s: number) {
+    const m = this.move;
+    if (!this.interior) f = s = 0;
+    if ((f || s) && !(m.f || m.s)) {
+      m.t = performance.now();
+      m.moved = false;
+      this.walkQueue = [];
+    }
+    const stop = !(f || s) && (m.f || m.s);
+    m.f = f;
+    m.s = s;
+    if (stop && m.moved) this.onArrive(this.camera.position.x, this.camera.position.z);
+  }
+  private stepMove() {
+    const m = this.move,
+      now = performance.now(),
+      // a slow frame (a busy phone) still walks at the same pace, in short steps that do not skip a piece
+      dt = Math.min(0.25, (now - m.t) / 1000);
+    m.t = now;
+    if (this.walkAnim || !dt) return;
+    const fx = Math.sin(this.look.yaw),
+      fz = Math.cos(this.look.yaw),
+      n = Math.hypot(m.f, m.s),
+      parts = Math.ceil((WALK_SPEED * dt) / 0.05),
+      k = (WALK_SPEED * dt) / n / parts;
+    const p = this.camera.position;
+    for (let i = 0; i < parts; i++) {
+      const to = slide((x, z) => this.canMove(p.x, p.z, x, z), p.x, p.z, (fx * m.f - fz * m.s) * k, (fz * m.f + fx * m.s) * k);
+      if (!to) break;
+      p.x = to[0];
+      p.z = to[1];
+      m.moved = true;
+    }
+    this.applyLook();
   }
   /** Walk the camera to a floor point at eye height; `face` turns it the way it walks, as a person would. */
   walkTo(x: number, z: number, face = false, rest: [number, number][] = [], look?: [number, number]) {
@@ -837,6 +884,7 @@ export class Viewer {
   }
 
   private tick() {
+    if (this.interior && (this.move.f || this.move.s)) this.stepMove();
     if (this.walkAnim) {
       const a = this.walkAnim,
         k = a.dur ? Math.min(1, (performance.now() - a.t0) / a.dur) : 1,

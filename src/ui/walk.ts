@@ -1,7 +1,7 @@
 import type { SlotId } from '../types';
 import { mainId } from '../domain/geometry';
 import { footprints } from '../domain/moves';
-import { canStep, roomAt, standable, walkSpots } from '../domain/walk';
+import { mayWalk, nearestStandable, roomAt, slide, standable, walkSpots } from '../domain/walk';
 import type { App } from './app';
 
 /**
@@ -41,27 +41,60 @@ function nearRoom(app: App, x: number, z: number) {
   return best;
 }
 
+/** Whether one may walk on from one floor point to the next (the rules are mayWalk's). */
+export function walkCheck(app: App) {
+  const p = app.project,
+    blocked = walkBlocked(app);
+  return (x0: number, z0: number, x: number, z: number) => mayWalk(p, blocked, x0, z0, x, z);
+}
+
+/**
+ * Before walking on from where a view put the camera: if one could not stand there (by a wall, above a low
+ * piece of furniture), first to the nearest spot one can, the way one wants to go. True when it set off there.
+ */
+export function stepOut(app: App, dx: number, dz: number) {
+  const v = app.viewer;
+  if (!v?.interior) return false;
+  const { x, z } = v.standing,
+    p = app.project,
+    blocked = walkBlocked(app);
+  if (!roomAt(p, x, z) || standable(p, x, z, blocked)) return false;
+  const to = nearestStandable(p, blocked, x, z, dx, dz);
+  if (!to) return false;
+  v.walkTo(...to);
+  return true;
+}
+
 /** Walk to a floor point, if one can get there in a straight line and stand there. */
 export function walkTo(app: App, x: number, z: number) {
   const v = app.viewer;
   if (!v?.interior) return false;
   const s = v.standing;
-  // from the front door (outside the flat) the first step in needs no doorway check: the view stands in it
-  const outside = !roomAt(app.project, s.x, s.z);
-  if ((!outside && !canStep(app.project, [s.x, s.z], [x, z])) || !standable(app.project, x, z, walkBlocked(app))) return false;
+  if (!walkCheck(app)(s.x, s.z, x, z)) return false;
   v.walkTo(x, z);
   return true;
 }
 
-/** A step forward (1), back (-1) or to the side, from where the camera stands and the way it faces. */
+/**
+ * A step forward (1), back (-1) or to the side, from where the camera stands and the way it faces. Close to a
+ * wall or a piece of furniture the step gets shorter, or slides along it, rather than not going at all.
+ */
 export function step(app: App, forward: number, side: number) {
   const v = app.viewer;
   if (!v?.interior) return false;
   const { x, z, yaw } = v.standing,
     fx = Math.sin(yaw),
-    fz = Math.cos(yaw);
+    fz = Math.cos(yaw),
+    ok = walkCheck(app);
   // right of the way the camera faces is (-fz, fx)
-  for (const d of [0.5, 0.25]) if (walkTo(app, x + (fx * forward - fz * side) * d, z + (fz * forward + fx * side) * d)) return true;
+  if (stepOut(app, fx * forward - fz * side, fz * forward + fx * side)) return true;
+  for (const d of [0.5, 0.35, 0.2]) {
+    const to = slide((u, w) => ok(x, z, u, w), x, z, (fx * forward - fz * side) * d, (fz * forward + fx * side) * d);
+    if (to) {
+      v.walkTo(...to);
+      return true;
+    }
+  }
   return false;
 }
 

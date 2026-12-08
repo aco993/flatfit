@@ -4,8 +4,8 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 /**
  * Free CC0 models from Poly Haven. Decoration (plants, lamp, vase, terrace set) is placed at a natural size;
  * furniture is fitted to the chosen product's width, depth and height and recoloured to its colour.
- * Poly Haven has modern models only for some pieces (dining chair, armchair, round coffee table, low cabinet,
- * side table); sofas, beds and wardrobes stay procedural rather than shown as a period piece the store does not sell.
+ * Poly Haven has modern models only for some pieces (armchair, round coffee table, low cabinet,
+ * side table); sofas, beds, wardrobes and dining chairs stay procedural rather than shown as a period piece the store does not sell.
  * Everything loads lazily; the procedural pieces are used until then, or if a file fails.
  */
 export const MODEL_NAMES = [
@@ -14,7 +14,6 @@ export const MODEL_NAMES = [
   'modern_ceiling_lamp_01',
   'outdoor_table_chair_set_01',
   'ceramic_vase_01',
-  'dining_chair_02',
   'modern_arm_chair_01',
   'coffee_table_round_01',
   'modern_wooden_cabinet',
@@ -28,7 +27,6 @@ export type ModelName = (typeof MODEL_NAMES)[number];
  * `ry` turns the model so its front faces +z like the procedural pieces.
  */
 const FIT: Partial<Record<ModelName, { tint: Record<string, 'light' | 'notDark' | 'all'>; ry: number }>> = {
-  dining_chair_02: { tint: { dining_chair_02: 'notDark' }, ry: 0 },
   modern_arm_chair_01: { tint: { modern_arm_chair_01_pillow: 'all' }, ry: 0 },
   coffee_table_round_01: { tint: { coffee_table_round_01: 'light' }, ry: 0 },
   modern_wooden_cabinet: { tint: { modern_wooden_cabinet: 'notDark' }, ry: 0 },

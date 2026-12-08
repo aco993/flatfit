@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { DEMO } from '../../src/data/demo';
 import { fromTemplate } from '../../src/data/templates';
-import { canStep, lookInto, passages, roomAt, standable, walkSpots } from '../../src/domain/walk';
+import { canStep, lookInto, mayWalk, nearestStandable, passages, roomAt, slide, standable, walkSpots } from '../../src/domain/walk';
 
 const free = () => false;
 const pair = (a: string, b: string) => [a, b].sort().join('|');
@@ -75,5 +75,32 @@ describe('walking through the flat', () => {
       }
       expect([...seen].sort(), t).toEqual(rooms.sort());
     }
+  });
+
+  it('slides along a wall instead of stopping dead, and never walks through one', () => {
+    const free = () => false;
+    // the bedroom (x 4–7) has its wall to the living room at x = 4, with the doorway at z 2.35–3.10
+    const ok = (x0: number, z0: number) => (x: number, z: number) => mayWalk(DEMO, free, x0, z0, x, z);
+    expect(mayWalk(DEMO, free, 4.4, 1.0, 3.6, 1.0)).toBe(false);
+    expect(mayWalk(DEMO, free, 4.4, 2.7, 3.6, 2.7)).toBe(true);
+    // walking at the wall at a slant goes on along it
+    const along = slide(ok(4.3, 1.5), 4.3, 1.5, -0.1, -0.1);
+    expect(along).not.toBeNull();
+    expect(along![0]).toBeCloseTo(4.3);
+    expect(along![1]).toBeCloseTo(1.4);
+    // straight at it stops
+    expect(slide(ok(4.3, 1.5), 4.3, 1.5, -0.1, 0)).toBeNull();
+    // in the open nothing changes
+    expect(slide(ok(5.5, 1.6), 5.5, 1.6, 0.1, -0.05)).toEqual([5.6, 1.55]);
+  });
+
+  it('steps out from where one may not stand (a camera by the wall) to the nearest free spot, the way one goes', () => {
+    const free = () => false;
+    expect(standable(DEMO, 4.05, 1.5, free)).toBe(false);
+    const to = nearestStandable(DEMO, free, 4.05, 1.5, 1, 0)!;
+    expect(standable(DEMO, ...to, free)).toBe(true);
+    expect(roomAt(DEMO, ...to)).toBe('bedroom');
+    expect(to[0]).toBeGreaterThan(4.05);
+    expect(Math.hypot(to[0] - 4.05, to[1] - 1.5)).toBeLessThan(0.3);
   });
 });

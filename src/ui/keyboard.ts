@@ -2,7 +2,29 @@ import { LANGS, getLang, t, type Key } from '../i18n';
 import type { App } from './app';
 import { $, esc } from './dom';
 import { openEditor } from './editor';
-import { step } from './walk';
+import { stepOut, walkCheck } from './walk';
+
+const WALK: Record<string, [number, number]> = { w: [1, 0], s: [-1, 0], a: [0, -1], d: [0, 1] };
+/** walking keys held down now */
+const held = new Set<string>();
+
+function walkHeld(app: App) {
+  let f = 0,
+    s = 0;
+  for (const k of held) {
+    f += WALK[k][0];
+    s += WALK[k][1];
+  }
+  app.viewer?.setMove(f, s);
+  return [f, s] as const;
+}
+
+/** Letting go of a walking key (or leaving the page) stops the walk. */
+export function onKeyUp(app: App, e: KeyboardEvent | null) {
+  if (e ? !held.delete(e.key.toLowerCase()) : !held.size) return;
+  if (!e) held.clear();
+  walkHeld(app);
+}
 
 /** Keyboard shortcuts for the whole page; they stay quiet while the user types or a dialog is open. */
 export function onKey(app: App, e: KeyboardEvent) {
@@ -41,12 +63,17 @@ export function onKey(app: App, e: KeyboardEvent) {
     return;
   }
   if ((k === 't' || k === 'T') && app.nudge(0, 0, true)) return;
-  // inside a room W A S D walk: forward, left, back, right
-  const walk: Record<string, [number, number]> = { w: [1, 0], s: [-1, 0], a: [0, -1], d: [0, 1] };
-  const wk = walk[k.toLowerCase()];
-  if (wk && app.viewer?.interior && !inTabs) {
+  // inside a room W A S D walk while held: forward, left, back, right
+  const wk = k.toLowerCase();
+  if (WALK[wk] && app.viewer?.interior && !inTabs) {
     e.preventDefault();
-    step(app, ...wk);
+    if (!held.size) app.viewer.canMove = walkCheck(app);
+    held.add(wk);
+    const [f, s] = walkHeld(app);
+    if (!e.repeat && (f || s)) {
+      const { yaw } = app.viewer.standing;
+      stepOut(app, Math.sin(yaw) * f - Math.cos(yaw) * s, Math.cos(yaw) * f + Math.sin(yaw) * s);
+    }
     return;
   }
   const look: Record<string, [number, number]> = {

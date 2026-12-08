@@ -1,5 +1,5 @@
-import { isWood } from '../materials';
-import { type FurnishCtx, chair } from './context';
+import { diningChair } from './chairs';
+import type { FurnishCtx } from './context';
 
 /** Dining table and chairs. */
 export function dining(C: FurnishCtx) {
@@ -31,10 +31,8 @@ export function dining(C: FurnishCtx) {
     const ch = f.product('chairs');
     if (!t.includesChairs && !ch) return;
     b.tag = ch ? 'chairs' : 'table';
-    const seatHex = ch?.hex || '#d9d6d0',
-      legHex = ch?.hex2 || ch?.hex || '#1d1e20';
-    const seatM = M.get(seatHex, isWood(seatHex) ? 'wood' : 'lacquer'),
-      legM = M.get(legHex, isWood(legHex) ? 'wood' : 'metal');
+    // the chairs of a table set are drawn from the set's name and colour
+    const looks = ch || { name: t.name, hex: t.hex };
     const r = (t.round ? D.w / 2 : D.d / 2) + 0.26;
     const seats: [number, number, number][] =
       !t.round && D.w >= 1.1
@@ -51,9 +49,6 @@ export function dining(C: FurnishCtx) {
             [D.w / 2 + 0.26, 0, -Math.PI / 2],
           ];
     const CD = f.dims('chairs');
-    for (const [x, z, ry] of seats) {
-      if (!models.fit(b.group(g, x, z, ry), 'dining_chair_02', CD.w, CD.h, CD.d, 0, 0, 0, seatHex, b.tag))
-        chair(b, g, x, z, ry, seatM, legM);
-    }
+    for (const [x, z, ry] of seats) diningChair(b, M, b.group(g, x, z, ry), looks, CD.w, CD.h, CD.d);
   });
 }

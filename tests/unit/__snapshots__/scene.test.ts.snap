@@ -4,7 +4,7 @@ exports[`3D scene (geometry snapshot) > the demo flat, full height 1`] = `
 {
   "armchair": "8 meshes · x 176..286 · y 0..80 · z -4..106",
   "bed": "17 meshes · x 485..694 · y 0..100 · z 46..218",
-  "chairs": "24 meshes · x 109..211 · y 0..84 · z 388..562",
+  "chairs": "24 meshes · x 108..212 · y 0..83 · z 384..566",
   "coffee": "6 meshes · x 141..196 · y 0..45 · z 65..166",
   "curtains": "4 meshes · x 9..573 · y 2..247 · z 12..16",
   "faucet": "2 meshes · x 160..164 · y 90..121 · z 650..670",
@@ -40,7 +40,7 @@ exports[`3D scene (geometry snapshot) > the demo flat, low walls of the overview
 {
   "armchair": "8 meshes · x 176..286 · y 0..80 · z -4..106",
   "bed": "17 meshes · x 485..694 · y 0..100 · z 46..218",
-  "chairs": "24 meshes · x 109..211 · y 0..84 · z 388..562",
+  "chairs": "24 meshes · x 108..212 · y 0..83 · z 384..566",
   "coffee": "6 meshes · x 141..196 · y 0..45 · z 65..166",
   "curtains": "4 meshes · x 9..573 · y 2..102 · z 12..16",
   "faucet": "2 meshes · x 160..164 · y 90..121 · z 650..670",
@@ -72,7 +72,7 @@ exports[`3D scene (geometry snapshot) > the two-room template 1`] = `
 {
   "armchair": "8 meshes · x 196..302 · y 0..80 · z 39..146",
   "bed": "17 meshes · x 94..266 · y 0..100 · z 545..754",
-  "chairs": "24 meshes · x 559..661 · y 0..84 · z 343..517",
+  "chairs": "24 meshes · x 558..662 · y 0..83 · z 339..521",
   "coffee": "6 meshes · x 284..339 · y 0..45 · z 150..250",
   "curtains": "4 meshes · x 12..483 · y 2..247 · z 12..683",
   "faucet": "2 meshes · x 710..730 · y 90..121 · z 116..120",

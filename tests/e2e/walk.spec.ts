@@ -58,10 +58,13 @@ test.describe('Tea · walks through the flat', () => {
     // the bedroom is x 4–7, z 0–3.2 in the demo flat
     expect(inBed.x).toBeGreaterThan(4.2);
 
-    // walking on and on along the room stops at the wall
-    for (const key of ['d', 'd', 'w', 'w', 'w', 'w', 'a', 's', 's']) {
-      await page.keyboard.press(key);
-      await page.waitForTimeout(80);
+    // walking on and on (keys held down) along the room slides along the walls and stops at them
+    let walked = 0,
+      last = inBed;
+    for (const key of ['d', 'w', 'w', 'a', 's']) {
+      await page.keyboard.down(key);
+      await page.waitForTimeout(900);
+      await page.keyboard.up(key);
       await settle(page);
       const p = await standing(page);
       // the wall x = 4 stops her, except in the doorway (z 2.35–3.10), which nothing stands in front of
@@ -70,7 +73,10 @@ test.describe('Tea · walks through the flat', () => {
       expect(p.x, key).toBeLessThan(6.8);
       expect(p.z, key).toBeGreaterThan(0.2);
       expect(p.z, key).toBeLessThan(3.0);
+      walked += Math.hypot(p.x - last.x, p.z - last.z);
+      last = p;
     }
+    expect(walked).toBeGreaterThan(1);
 
     // and back to the living room through the same door
     await (await face(page, 'Living room')).click();

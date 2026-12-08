@@ -435,7 +435,7 @@
    "url": "https://www.ikea.com/de/de/p/lisabo-stuhl-esche-00457235/",
    "price": 39.99,
    "color": "beige",
-   "hex": "#f4f3d7",
+   "hex": "#d8c39f",
    "regular": 69.99,
    "w": 46,
    "d": 51,
@@ -471,7 +471,8 @@
    "d": 49,
    "h": 90,
    "qty": 1,
-   "checked": "2026-12-08"
+   "checked": "2026-12-08",
+   "hex2": "#c9a46f"
   },
   {
    "id": "de-ik-30541582",

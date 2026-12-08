@@ -39,7 +39,7 @@ import { makeLink, readLink } from './share';
 import { History } from './history';
 import { renderList } from './list';
 import { renderCard } from './card';
-import { onKey, showHelp } from './keyboard';
+import { onKey, onKeyUp, showHelp } from './keyboard';
 import { exportCsv, manageProjects } from './projects';
 import { PriceRefresh } from './prices';
 import { openListing } from './listing';
@@ -135,6 +135,8 @@ export class App {
     if ('requestIdleCallback' in window) requestIdleCallback(go, { timeout: 600 });
     else setTimeout(go, 50);
     window.addEventListener('keydown', e => onKey(this, e));
+    window.addEventListener('keyup', e => onKeyUp(this, e));
+    window.addEventListener('blur', () => onKeyUp(this, null));
   }
 
   /**

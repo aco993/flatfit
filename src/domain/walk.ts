@@ -213,3 +213,65 @@ export function lookInto(p: Project, room: string, x: number, z: number): [numbe
   }
   return best;
 }
+
+/**
+ * A move by (dx, dz) from (x, z) that slides along a wall or a piece of furniture when the straight way is
+ * blocked, as one walks along a wall rather than stopping dead at it. `ok` says whether one may go to a point.
+ * Returns the point reached, or null when even sliding gets less than a third of the way.
+ */
+export function slide(ok: (x: number, z: number) => boolean, x: number, z: number, dx: number, dz: number): [number, number] | null {
+  if (ok(x + dx, z + dz)) return [x + dx, z + dz];
+  const len = Math.hypot(dx, dz);
+  const parts: [number, number][] =
+    Math.abs(dx) >= Math.abs(dz)
+      ? [
+          [dx, 0],
+          [0, dz],
+        ]
+      : [
+          [0, dz],
+          [dx, 0],
+        ];
+  for (const [u, v] of parts) if (Math.hypot(u, v) >= len / 3 && ok(x + u, z + v)) return [x + u, z + v];
+  return null;
+}
+
+/**
+ * Whether one may walk on from one floor point to the next: through a doorway, not into a wall or a piece of
+ * furniture. From outside the flat (a view from the front door) the first step in needs no doorway check.
+ */
+export function mayWalk(p: Project, blocked: (x: number, z: number) => boolean, x0: number, z0: number, x: number, z: number) {
+  return (!roomAt(p, x0, z0) || canStep(p, [x0, z0], [x, z])) && standable(p, x, z, blocked);
+}
+
+/**
+ * The nearest point within `reach` of (x, z) one may stand on, the way (dx, dz) first among equally near ones.
+ * A view's camera may stand where one could not walk to (close to a wall, above a low TV bench, for a better
+ * picture); the first step from there goes to this point, so one is never stuck where one starts.
+ */
+export function nearestStandable(
+  p: Project,
+  blocked: (x: number, z: number) => boolean,
+  x: number,
+  z: number,
+  dx = 0,
+  dz = 0,
+  reach = 0.9,
+): [number, number] | null {
+  for (let r = 0.05; r <= reach + 1e-9; r += 0.05) {
+    let best: [number, number] | null = null,
+      score = Number.NEGATIVE_INFINITY;
+    for (let i = 0; i < 32; i++) {
+      const a = (i * Math.PI) / 16,
+        u = x + Math.sin(a) * r,
+        v = z + Math.cos(a) * r,
+        sc = Math.sin(a) * dx + Math.cos(a) * dz;
+      if (sc > score && mayWalk(p, blocked, x, z, u, v)) {
+        best = [u, v];
+        score = sc;
+      }
+    }
+    if (best) return best;
+  }
+  return null;
+}

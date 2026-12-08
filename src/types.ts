@@ -148,6 +148,8 @@ export interface Product {
   hex?: string;
   /** second colour of two-tone products (legs, fronts) */
   hex2?: string;
+  /** third colour (a chair whose backrest differs from its seat and frame) */
+  hex3?: string;
   /** pieces in one purchase (curtains sold in pairs, nightstands in a set of two) */
   pack?: number;
   qty?: number;
