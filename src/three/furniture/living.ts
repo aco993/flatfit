@@ -1,6 +1,6 @@
 import { type FurnishCtx, accentFor, hexOf } from './context';
 
-/** Living room: sofa, armchair, coffee table, TV bench and TV, rug, floor lamp. */
+/** Living room: sofa, armchair, coffee table, TV bench and TV, sideboard, rug, floor lamp. */
 export function living(C: FurnishCtx) {
   const { root, b, M, f, H, full, models, BLACK, mat, at, each } = C;
   each('sofa', pl => {
@@ -136,6 +136,40 @@ export function living(C: FurnishCtx) {
     }
     b.tag = null;
     models.place(g, 'potted_plant_02', D.w / 2 + 0.3, 0, 0, { h: 1.0 });
+  });
+  each('sideboard', pl => {
+    const p = f.product('sideboard');
+    if (!p) return;
+    const D = f.dims('sideboard');
+    const g = at(pl, D.d);
+    const body = mat(p, '#f2f1ec'),
+      inner = M.get('#3a3b3d', 'lacquer');
+    // open shelving (KALLAX on its side): a frame with square cubes, dark inside
+    if (/KALLAX|polic|Regal|shelf/i.test(p.name)) {
+      const t = 0.035,
+        cols = Math.max(1, Math.round(D.w / 0.37)),
+        rows = Math.max(1, Math.round(D.h / 0.37));
+      b.B(g, D.w - 2 * t, D.h - 2 * t, 0.01, 0, t, -D.d / 2 + 0.005, inner);
+      b.B(g, D.w, t, D.d, 0, 0, 0, body);
+      b.B(g, D.w, t, D.d, 0, D.h - t, 0, body);
+      for (let i = 0; i <= cols; i++) b.B(g, t, D.h, D.d, -D.w / 2 + t / 2 + (i * (D.w - t)) / cols, 0, 0, body);
+      for (let j = 1; j < rows; j++) b.B(g, D.w, t * 0.5, D.d, 0, t + (j * (D.h - 2 * t)) / rows, 0, body);
+      return;
+    }
+    // a cabinet on short legs with doors along its front, as wide as kitchen doors
+    const leg = D.h >= 0.7 ? 0.1 : 0.04,
+      n = Math.max(1, Math.round(D.w / 0.45)),
+      fw = D.w / n;
+    const front = mat(p, '#f2f1ec', undefined, true),
+      legM = p.hex2 ? mat(p, '#c49a6c', undefined, true) : BLACK;
+    b.B(g, D.w, D.h - leg, D.d - 0.02, 0, leg, -0.01, body);
+    for (let i = 0; i < n; i++) {
+      const x = -D.w / 2 + fw * (i + 0.5);
+      b.B(g, fw - 0.006, D.h - leg - 0.03, 0.018, x, leg + 0.015, D.d / 2 - 0.01, front);
+      b.B(g, 0.012, 0.1, 0.02, x + (i % 2 ? -1 : 1) * (fw / 2 - 0.05), leg + (D.h - leg) * 0.55, D.d / 2 + 0.008, BLACK);
+    }
+    for (const sx of [-1, 1])
+      for (const sz of [-1, 1]) b.C(g, 0.016, 0.012, leg, sx * (D.w / 2 - 0.05), 0, sz * (D.d / 2 - 0.06), legM, 10);
   });
   each('floorlamp', pl => {
     const p = f.product('floorlamp');

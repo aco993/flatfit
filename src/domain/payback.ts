@@ -25,6 +25,7 @@ export const LIFESPAN_YEARS: Record<SlotId, number> = {
   armchair: 7,
   coffee: 10,
   tvunit: 10,
+  sideboard: 12,
   rug: 4,
   floorlamp: 8,
   bed: 12,

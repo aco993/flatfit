@@ -3,7 +3,20 @@ import type { SlotId } from '../types';
 import type { Line } from './selection';
 
 /** Flat-pack pieces someone has to put together, and appliances someone has to connect. */
-const ASSEMBLE: SlotId[] = ['wardrobe', 'bed', 'base', 'table', 'chairs', 'tvunit', 'night', 'hall', 'coffee', 'sofa', 'armchair'];
+const ASSEMBLE: SlotId[] = [
+  'wardrobe',
+  'bed',
+  'base',
+  'table',
+  'chairs',
+  'tvunit',
+  'sideboard',
+  'night',
+  'hall',
+  'coffee',
+  'sofa',
+  'armchair',
+];
 // a stove connection is priced per stove: the oven stands for it, the hob is not counted twice
 const CONNECT: Partial<Record<SlotId, 'washer' | 'oven'>> = { washer: 'washer', oven: 'oven' };
 

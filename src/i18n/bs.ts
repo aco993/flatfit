@@ -138,6 +138,7 @@ const bs: Record<Key, string> = {
   'slot.armchair': 'Fotelja',
   'slot.coffee': 'Klub stolić',
   'slot.tvunit': 'TV komoda',
+  'slot.sideboard': 'Komoda',
   'slot.tv': 'Televizor',
   'slot.rug': 'Tepih',
   'slot.floorlamp': 'Podna lampa',

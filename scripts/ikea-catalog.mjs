@@ -41,6 +41,7 @@ const QUERIES = {
     armchair: { q: 'Sessel', type: /^Sessel$/i, keep: 4 },
     coffee: { q: 'Couchtisch', type: /Couchtisch/i, keep: 5 },
     tvunit: { q: 'TV-Bank', type: /TV-Bank|TV-Möbel/i, keep: 5, wMax: 200 },
+    sideboard: { q: 'Sideboard', type: /^Sideboard$/i, keep: 4, wMax: 160 },
     rug: { q: 'Teppich Kurzflor 160x230', type: /Teppich/i, keep: 4 },
     floorlamp: { q: 'Standleuchte', type: /Standleuchte/i, keep: 3 },
     bed: { q: 'Bettgestell 160x200', type: /Bettgestell|Bett/i, keep: 6, needs160: true },
@@ -78,6 +79,7 @@ const QUERIES = {
     },
     armchair: { q: 'fotelja', type: /^Fotelja$/i, keep: 4 },
     coffee: { q: 'stočić za kafu', type: /^Stočić za kafu$/i, keep: 6 },
+    sideboard: { q: 'komoda', type: /^Komoda$/i, keep: 4, wMax: 160 },
     tvunit: { q: 'TV komoda', type: /^(TV stalaža|TV stalaža s vratima|TV klupa s podokvirom)$/i, keep: 6, wMax: 200 },
     rug: { q: 'tepih kratak flor', type: /^Tepih, niski flor$/i, keep: 5 },
     floorlamp: { q: 'podna lampa', type: /^Podna lampa$/i, keep: 3 },
@@ -114,6 +116,7 @@ const QUERIES = {
     armchair: { q: 'naslonjač', type: /^(Naslonjač|Fotelja)$/i, keep: 4 },
     coffee: { q: 'stolić', type: /^Stolić$/i, keep: 5 },
     tvunit: { q: 'TV klupa', type: /^TV ?klupa/i, keep: 5, wMax: 200 },
+    sideboard: { q: 'komoda', type: /^Komoda$/i, keep: 4, wMax: 160 },
     rug: { q: 'tepih niski flor 160x230', type: /^Tepih/i, keep: 4 },
     floorlamp: { q: 'podna lampa', type: /^Podna lampa/i, keep: 3 },
     bed: { q: 'okvir kreveta 160x200', type: /^(Ojastučeni )?okvir kreveta$/i, keep: 6, needs160: true },
@@ -278,7 +281,7 @@ async function slotProducts(slot, cfg) {
       w = m2 ? +m2[2] : undefined;
       d2 = h = undefined;
     }
-    if (['kitchen', 'table', 'coffee', 'sofa', 'bed', 'wardrobe', 'tvunit', 'night', 'hall'].includes(slot) && !w) continue; // the planner needs a size
+    if (['kitchen', 'table', 'coffee', 'sofa', 'bed', 'wardrobe', 'tvunit', 'sideboard', 'night', 'hall'].includes(slot) && !w) continue; // the planner needs a size
     if (cfg.wMax && w && w > cfg.wMax) continue;
     if (cfg.hMin && !(h >= cfg.hMin)) continue;
     const color = (p.colors || []).map(c => c.name).join(' / ') || (p.validDesignText || '').trim();
@@ -364,7 +367,7 @@ for (const [slot, cfg] of Object.entries(Q)) {
 // IKEA's product data sometimes comes without a measure for a day (on 30 November a few pieces had no height,
 // and the tests stopped the whole daily price update). A piece we already know keeps the size it had; a new one
 // without a full size is left out until it has one: the planner and the 3D view need all three.
-const STANDS = ['sofa', 'bed', 'wardrobe', 'tvunit', 'kitchen', 'table', 'coffee', 'night', 'hall', 'washer', 'fridge'];
+const STANDS = ['sofa', 'bed', 'wardrobe', 'tvunit', 'sideboard', 'kitchen', 'table', 'coffee', 'night', 'hall', 'washer', 'fridge'];
 let before = new Map();
 try {
   before = new Map(JSON.parse(await readFile(prevPath, 'utf8')).products.map(p => [p.id, p]));

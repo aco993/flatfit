@@ -120,7 +120,7 @@ const clamp = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
 const fitIn = (span: Span, w: number, want: number) =>
   len(span) <= w ? (span[0] + span[1]) / 2 : clamp(want, span[0] + w / 2, span[1] - w / 2);
 
-function living(_p: Project, r: Room, si: SideInfo[], D: DimsFn, out: Placement[]) {
+function living(p: Project, r: Room, si: SideInfo[], D: DimsFn, out: Placement[]) {
   const walls = si.filter(s => s.wall && s.low.length);
   if (!walls.length) return;
   const byLen = (list: SideInfo[]) => list.slice().sort((a, b) => len(longest(b.low)!) - len(longest(a.low)!));
@@ -149,9 +149,10 @@ function living(_p: Project, r: Room, si: SideInfo[], D: DimsFn, out: Placement[
   const [nx, nz] = inward(sofaSide.side),
     depth = roomDepth(r, sofaSide.side);
   const [fx, fz] = facePoint(r, sofaSide.side, center);
+  let tvT = 0;
   if (tvSide && tvSpan) {
     const tv = D('tvunit');
-    const tvT = tvSide.side === opposite(sofaSide.side) ? fitIn(tvSpan, tv.w, tvSide.tvAt ?? center) : fitIn(tvSpan, tv.w, tvWant);
+    tvT = tvSide.side === opposite(sofaSide.side) ? fitIn(tvSpan, tv.w, tvSide.tvAt ?? center) : fitIn(tvSpan, tv.w, tvWant);
     out.push(wallItem('tvunit', r, tvSide.side, tvT, tvSpan, roomDepth(r, tvSide.side)));
     const t = out[out.length - 1];
     out.push({ ...t, slot: 'tv' });
@@ -205,6 +206,76 @@ function living(_p: Project, r: Room, si: SideInfo[], D: DimsFn, out: Placement[
   const [lx, lz] = facePoint(r, sofaSide.side, clamp(lt, sSpan[0] + 0.2, sSpan[1] - 0.2));
   out.push({ slot: 'floorlamp', room: r.id, x: lx + nx * 0.25, z: lz + nz * 0.25, rot: 0, maxW: 1, maxD: 1 });
   out.push({ slot: 'pendant', room: r.id, x: cx, z: cz, rot: 0, maxW: 9, maxD: 9 });
+  // the floor lamp only takes wall beside the sofa when it stands beside it, not where it was pushed behind it
+  const lc = clamp(lt, sSpan[0] + 0.2, sSpan[1] - 0.2),
+    lampT = Math.abs(lc - center) > sofa.w / 2 ? lc : null;
+  const sb = sideboard(p, r, si, D, {
+    sofa: [sofaSide.side, center, sofa.w],
+    tv: tvSide && tvSpan ? [tvSide.side, tvT, D('tvunit').w] : null,
+    lamp: lampT === null ? null : [sofaSide.side, lampT, 0.4],
+    keepOff: [aabb(ax, az, Math.max(arm.w, arm.d), Math.max(arm.w, arm.d)), aabb(cx, cz, along ? cof.w : cof.d, along ? cof.d : cof.w)],
+  });
+  if (sb) out.push(sb);
+}
+
+type Box = [number, number, number, number];
+const aabb = (x: number, z: number, w: number, d: number): Box => [x - w / 2, z - d / 2, x + w / 2, z + d / 2];
+const hits = (a: Box, b: Box, pad: number) => a[0] < b[2] + pad && b[0] < a[2] + pad && a[1] < b[3] + pad && b[1] < a[3] + pad;
+
+/**
+ * A sideboard (komoda): on a free stretch of wall beside the sofa, else beside the TV bench, else on another wall;
+ * never in front of a window, a radiator or a door, nor where a door in the next wall swings, nor in the way to the
+ * armchair or the coffee table. The first stretch it fits on wins; if it fits on none, the longest one (and the
+ * fit check says by how much it is too wide).
+ */
+function sideboard(
+  p: Project,
+  r: Room,
+  si: SideInfo[],
+  D: DimsFn,
+  near: { sofa: [Side, number, number]; tv: [Side, number, number] | null; lamp: [Side, number, number] | null; keepOff: Box[] },
+): Placement | null {
+  const sb = D('sideboard');
+  const order: Side[] = [near.sofa[0], ...(near.tv ? [near.tv[0]] : [])];
+  for (const s of si) if (!order.includes(s.side)) order.push(s.side);
+  let best: { side: Side; span: Span; t: number } | null = null;
+  for (const side of order) {
+    const s = si.find(x => x.side === side)!;
+    if (!s.wall) continue;
+    let spans = s.tall.slice();
+    for (const [sd, t, w] of [near.sofa, near.tv, near.lamp].filter((x): x is [Side, number, number] => !!x))
+      if (sd === side) spans = subtract(spans, [t - w / 2 - 0.05, t + w / 2 + 0.05]);
+    // a door in the wall round the corner swings over the start of this one
+    const e = s.edge;
+    for (const o of p.openings) {
+      if (o.kind === 'window') continue;
+      const os = openingSpan(o, p.rooms);
+      if (!os || os.axis === e.axis) continue;
+      const corner = Math.abs(os.c - e.a1) < 1e-3 ? e.a1 : Math.abs(os.c - e.a2) < 1e-3 ? e.a2 : null;
+      if (corner === null) continue;
+      const gap = e.c >= os.a && e.c <= os.b ? 0 : Math.min(Math.abs(os.a - e.c), Math.abs(os.b - e.c));
+      if (gap > CORNER_DOOR) continue;
+      const reach = os.b - os.a + 0.05;
+      spans = subtract(spans, corner === e.a1 ? [e.a1, e.a1 + reach] : [e.a2 - reach, e.a2]);
+    }
+    const [nx, nz] = inward(side);
+    const rect = (t: number): Box => {
+      const [x, z] = facePoint(r, side, t),
+        [x2, z2] = [x + nx * sb.d, z + nz * sb.d];
+      return e.axis === 'x'
+        ? [t - sb.w / 2, Math.min(z, z2), t + sb.w / 2, Math.max(z, z2)]
+        : [Math.min(x, x2), t - sb.w / 2, Math.max(x, x2), t + sb.w / 2];
+    };
+    for (const span of spans.slice().sort((a, b) => len(b) - len(a))) {
+      // the middle of the stretch, or else its ends, clear of the armchair and the coffee table with room to pass
+      const tries = len(span) <= sb.w ? [(span[0] + span[1]) / 2] : [(span[0] + span[1]) / 2, span[0] + sb.w / 2, span[1] - sb.w / 2];
+      const t = tries.find(t => !near.keepOff.some(k => hits(rect(t), k, 0.3)));
+      if (t === undefined) continue;
+      if (len(span) >= sb.w + 0.02) return wallItem('sideboard', r, side, t, span, roomDepth(r, side));
+      if (!best || len(span) > len(best.span)) best = { side, span, t };
+    }
+  }
+  return best ? wallItem('sideboard', r, best.side, best.t, best.span, roomDepth(r, best.side)) : null;
 }
 
 /** Walking space wanted in front of a wardrobe so its doors open and you can stand there. */

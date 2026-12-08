@@ -19,12 +19,13 @@ export const MOVABLE: Partial<Record<SlotId, SlotId[]>> = {
   washer: [],
   terrace: [],
   tvunit: ['tv'],
+  sideboard: [],
   table: ['chairs'],
   bed: ['mattress', 'base', 'night', 'lamps'],
   hall: ['hooks'],
 };
 /** Pieces whose anchor is the middle of their back, standing against a wall (the others are anchored at their centre). */
-const AGAINST_WALL = new Set<SlotId>(['sofa', 'tvunit', 'bed', 'wardrobe', 'hall', 'washer']);
+const AGAINST_WALL = new Set<SlotId>(['sofa', 'tvunit', 'sideboard', 'bed', 'wardrobe', 'hall', 'washer']);
 const HALF = WALL_T / 2,
   GRID = 0.05;
 

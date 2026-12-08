@@ -27,6 +27,7 @@ export const SLOTS: SlotDef[] = [
   { id: 'armchair', group: 'living', rooms: ['living'], optional: true },
   { id: 'coffee', group: 'living', rooms: ['living'] },
   { id: 'tvunit', group: 'living', rooms: ['living'] },
+  { id: 'sideboard', group: 'living', rooms: ['living'], optional: true },
   { id: 'tv', group: 'living', rooms: ['living'], optional: true },
   { id: 'rug', group: 'living', rooms: ['living'] },
   { id: 'floorlamp', group: 'living', rooms: ['living'], optional: true },

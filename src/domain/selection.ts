@@ -32,6 +32,7 @@ const DEFAULT_CM: Partial<Record<SlotId, [number, number, number]>> = {
   armchair: [75, 80, 80],
   coffee: [100, 55, 45],
   tvunit: [150, 40, 50],
+  sideboard: [120, 40, 85],
   tv: [97, 6, 56],
   rug: [230, 160, 1],
   floorlamp: [35, 35, 150],
@@ -119,6 +120,7 @@ export function unitsNeeded(slot: SlotId, p: Product | undefined, proj: Project,
     case 'sofa':
     case 'coffee':
     case 'tvunit':
+    case 'sideboard':
     case 'tv':
     case 'rug':
     case 'armchair':
@@ -268,6 +270,11 @@ export function fitIssues(proj: Project, sel: Selection, ix: Index, layout?: Lay
     over('kitchen', D('kitchen').w + (has('fridge') ? D('fridge').w + 0.01 : 0), pl('kitchen')!.maxW, 'kitchenRun');
   if (has('sofa') && pl('sofa')) over('sofa', D('sofa').w, pl('sofa')!.maxW, 'wall');
   if (has('tvunit') && pl('tvunit')) over('tvunit', D('tvunit').w, pl('tvunit')!.maxW, 'wall');
+  if (has('sideboard')) {
+    const s = pl('sideboard');
+    if (!s) out.push({ slot: 'sideboard', hard: true, code: 'noWall', v: {} });
+    else over('sideboard', D('sideboard').w, s.maxW, 'wall');
+  }
   if (has('wardrobe')) {
     const w = pl('wardrobe');
     if (!w) out.push({ slot: 'wardrobe', hard: true, code: 'noWall', v: {} });
@@ -405,7 +412,9 @@ export function generate(style: Style, proj: Project, ix: Index, today: string):
   const slots = activeSlots(proj).filter(sd => !sd.dependent && !(sd.optional && style === 'cheap'));
   for (const sd of slots) {
     const best = choose(sd, sel);
-    if (best) sel = fixDeps({ ...sel, [sd.id]: best.id }, ix, proj);
+    // an optional piece that would not fit anywhere is left out rather than squeezed in
+    if (best && !(sd.optional && issueKeys({ ...sel, [sd.id]: best.id }).hard.size > issueKeys(sel).hard.size))
+      sel = fixDeps({ ...sel, [sd.id]: best.id }, ix, proj);
   }
   // pieces are picked one after another, so a warning can come from a later piece (the fridge makes the kitchen
   // run too long): pick each piece a warning is about once more, now that the others are known

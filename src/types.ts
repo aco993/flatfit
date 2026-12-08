@@ -114,6 +114,7 @@ export type SlotId =
   | 'armchair'
   | 'coffee'
   | 'tvunit'
+  | 'sideboard'
   | 'tv'
   | 'rug'
   | 'floorlamp'

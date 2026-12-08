@@ -9,7 +9,7 @@ import { family, fitIssues, fixDeps, generate, lines, total, type Index, type Se
  * product, so it cannot invent one that is not for sale; everything it says is checked against these lists.
  * It is a conversation: after the first setup, "cheaper, but keep the sofa" or "another TV" changes only that.
  */
-export const OPTIONAL: SlotId[] = ['armchair', 'tv', 'floorlamp', 'lamps', 'hooks'];
+export const OPTIONAL: SlotId[] = ['armchair', 'tv', 'floorlamp', 'lamps', 'hooks', 'sideboard'];
 const STYLES: Style[] = ['cheap', 'light', 'warm', 'dark', 'color'];
 /** pieces a person picks themselves; the dependent ones (worktop, chairs, slatted base, rods) follow them */
 const PIECES: SlotId[] = SLOTS.filter(s => !s.dependent).map(s => s.id);
@@ -82,7 +82,7 @@ Return the full settings again. Copy everything the new message does not change.
 Fill these fields only:
 - style: "cheap" (cheapest that fits, no optional pieces), "light" (light wood and white, Scandinavian), "warm" (warm wood, beige, Japandi), "dark" (dark wood, black, grey, urban), "color" (one colourful accent).
 - budget: the most the furniture may cost in ${ctx.currency}, as a number, or null if the wish names no limit. Convert other currencies roughly to ${ctx.currency} (1 EUR ≈ 117 RSD ≈ 1.96 KM).
-- include / exclude: optional pieces the person wants or does not want: armchair, tv, floorlamp, lamps (bedside lamps), hooks (coat stand).
+- include / exclude: optional pieces the person wants or does not want: armchair, tv, floorlamp, lamps (bedside lamps), hooks (coat stand), sideboard (a low cabinet, komoda).
 - sofaBed: true if guests should be able to sleep on the sofa, or the flat is a studio or meant for letting short-term.
 - keep: pieces to keep exactly as they are now (empty on a first wish).
 - only: when the wish is about some pieces only, those pieces; otherwise empty.

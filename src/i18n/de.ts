@@ -140,6 +140,7 @@ const de: Record<Key, string> = {
   'slot.armchair': 'Sessel',
   'slot.coffee': 'Couchtisch',
   'slot.tvunit': 'TV-Bank',
+  'slot.sideboard': 'Sideboard',
   'slot.tv': 'Fernseher',
   'slot.rug': 'Teppich',
   'slot.floorlamp': 'Stehleuchte',

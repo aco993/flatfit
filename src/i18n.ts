@@ -138,6 +138,7 @@ const en = {
   'slot.armchair': 'Armchair',
   'slot.coffee': 'Coffee table',
   'slot.tvunit': 'TV bench',
+  'slot.sideboard': 'Sideboard',
   'slot.tv': 'TV',
   'slot.rug': 'Rug',
   'slot.floorlamp': 'Floor lamp',

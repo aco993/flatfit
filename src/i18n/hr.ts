@@ -66,6 +66,7 @@ const hr: Record<Key, string> = {
   'slot.table': 'Blagovaonski stol',
   'slot.coffee': 'Stolić za kavu',
   'slot.tvunit': 'TV element',
+  'slot.sideboard': 'Komoda',
   'slot.washer': 'Perilica rublja',
   'slot.hall': 'Ormarić za cipele',
   'slot.hooks': 'Vješalica',
