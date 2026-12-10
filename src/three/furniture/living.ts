@@ -1,3 +1,4 @@
+import { CORNER_SEAT, chaiseWidth } from '../../domain/layout';
 import { type FurnishCtx, accentFor, hexOf } from './context';
 
 /** Living room: sofa, armchair, coffee table, TV bench and TV, sideboard, rug, floor lamp. */
@@ -9,7 +10,7 @@ export function living(C: FurnishCtx) {
     const D = f.dims('sofa');
     const g = at(pl, Math.min(D.d, 1.05));
     const w = D.w,
-      d = Math.min(D.d, p.corner ? 1.0 : 1.05),
+      d = Math.min(D.d, p.corner ? CORNER_SEAT : 1.05),
       h = D.h,
       legH = 0.12,
       seat = 0.44,
@@ -47,7 +48,7 @@ export function living(C: FurnishCtx) {
     ];
     if (corner) {
       // the chaise: one long seat cushion running forward from the last seat
-      const chw = Math.min(0.8, cw + 0.1),
+      const chw = chaiseWidth(w),
         x = inner / 2 - chw / 2;
       b.B(g, chw, seat - 0.04 - legH, cd + 0.03, x, legH, d / 2 + cd / 2 - 0.045, F);
       b.P(g, chw - 0.015, 0.14, cd + 0.03, x, seat - 0.04, d / 2 + cd / 2 - 0.045, F);

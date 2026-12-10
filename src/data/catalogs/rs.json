@@ -122,6 +122,24 @@
    "regular": 52488
   },
   {
+   "id": "fi-luella-siva",
+   "slot": "sofa",
+   "store": "fi",
+   "name": "Ugaona garnitura LUELLA, siva",
+   "url": "https://formaideale.rs/artikal/ugaona-garnitura-luella-1",
+   "price": 38937,
+   "color": "siva",
+   "hex": "#8a8c8e",
+   "w": 202,
+   "d": 152,
+   "h": 80,
+   "corner": true,
+   "storeOnly": true,
+   "note": "nije u online prodaji ni izložena u salonima; cijena je cijena zelene (isti popust 25%), provjeri u salonu",
+   "checked": "2026-12-10",
+   "regular": 52488
+  },
+  {
    "id": "les-krem",
    "slot": "sofa",
    "store": "les",
@@ -3102,6 +3120,20 @@
    "color": "bež",
    "hex": "#f4f3d7",
    "w": 90,
+   "d": 200,
+   "h": 4,
+   "checked": "2026-12-10"
+  },
+  {
+   "id": "ik-30160209",
+   "slot": "base",
+   "store": "ik",
+   "name": "LURÖY Osnova kreveta od letvica, 80x200 cm",
+   "url": "https://www.ikea.com/rs/sr/p/luroey-osnova-kreveta-od-letvica-30160209/",
+   "price": 2500,
+   "color": "bež",
+   "hex": "#f4f3d7",
+   "w": 80,
    "d": 200,
    "h": 4,
    "checked": "2026-12-10"

@@ -5,7 +5,13 @@ export interface Dims {
   w: number;
   d: number;
   h: number;
+  /** a corner sofa: a seat about CORNER_SEAT deep along the wall, and a chaise running forward at its right end */
+  corner?: boolean;
 }
+/** How deep the seat of a corner sofa is; the rest of its depth is the chaise. */
+export const CORNER_SEAT = 1.0;
+/** Width of the chaise of a corner sofa w metres wide (LUELLA 202 cm: 78 cm). */
+export const chaiseWidth = (w: number) => Math.min(0.8, Math.max(0.6, w * 0.38));
 /** Size in metres of the product chosen for a slot (or a sensible default). */
 export type DimsFn = (slot: SlotId) => Dims;
 
@@ -158,11 +164,15 @@ function living(p: Project, r: Room, si: SideInfo[], D: DimsFn, out: Placement[]
     out.push({ ...t, slot: 'tv' });
   }
   // coffee table and rug in front of the sofa, toward the TV
-  const cof = D('coffee'),
-    gap = Math.min(0.45, Math.max(0.3, (depth - sofa.d - cof.d - 0.5) / 3));
-  const cofOff = sofa.d + gap + cof.d / 2;
-  const cx = fx + nx * cofOff,
-    cz = fz + nz * cofOff;
+  const cof = D('coffee');
+  // a corner sofa: the table stands in front of the seat, beside the chaise, within knee reach (40 cm)
+  const chaise = sofa.corner ? chaiseWidth(sofa.w) : 0,
+    seatD = sofa.corner ? CORNER_SEAT : sofa.d,
+    gap = sofa.corner ? 0.4 : Math.min(0.45, Math.max(0.3, (depth - sofa.d - cof.d - 0.5) / 3));
+  const cofOff = seatD + gap + cof.d / 2,
+    rs = rotOf(sofaSide.side);
+  const cx = fx + nx * cofOff - Math.cos(rs) * (chaise / 2),
+    cz = fz + nz * cofOff + Math.sin(rs) * (chaise / 2);
   const cofRot = rotOf(sofaSide.side) + Math.PI / 2;
   out.push({ slot: 'coffee', room: r.id, x: cx, z: cz, rot: rotOf(sofaSide.side), maxW: sofa.w + 0.4, maxD: depth - sofa.d - 0.9 });
   const tvD = tvSide === opp ? D('tvunit').d : 0;

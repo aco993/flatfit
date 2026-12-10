@@ -78,6 +78,7 @@ const hr: Record<Key, string> = {
   'issue.kitchenRun': 'Kuhinji i hladnjaku treba {need} cm, a zid ima {have} cm.',
   'issue.livingDepth': 'Sofi, stoliću za kavu i TV elementu treba {need} cm dubine sobe, a ima {have} cm.',
   'issue.needsWorktop': 'Ova kuhinja se prodaje bez radne ploče; odaberi ploču.',
+  'issue.baseWidth': '{n} × {w} cm podnice daju {sum} cm, a madrac je širok {mattress} cm.',
   'issue.needsBase': 'Ovaj krevet se prodaje bez podnice; odaberi podnicu.',
   'issue.needsChairs': 'Stol se prodaje bez stolica; odaberi stolice.',
   'issue.hard': 'Ne stane: ',

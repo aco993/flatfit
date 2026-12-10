@@ -26,6 +26,7 @@ import {
   total,
   unitsNeeded,
   USE,
+  baseFit,
 } from '../../src/domain/selection';
 
 const ixRS = indexCatalog(rs as Catalog),
@@ -76,6 +77,29 @@ describe('units needed', () => {
     const bed = ixDE.bySlot.get('bed')!.find(p => p.needsBase)!;
     const narrow = ixDE.bySlot.get('base')!.find(p => (p.w || 0) <= 90)!;
     expect(unitsNeeded('base', narrow, DEMO, { bed: bed.id, base: narrow.id }, ixDE)).toBe(2);
+  });
+  it('lays bases side by side only when together they match the mattress', () => {
+    const b = (w: number) => ({ id: 'b', slot: 'base', store: 'x', name: 'b', url: 'https://x', price: 1, color: '', w }) as const;
+    expect(baseFit(b(80), 160)).toEqual({ n: 2, fits: true });
+    expect(baseFit(b(79.7), 160)).toEqual({ n: 2, fits: true });
+    expect(baseFit(b(90), 160)).toEqual({ n: 2, fits: false });
+    expect(baseFit(b(90), 180)).toEqual({ n: 2, fits: true });
+    expect(baseFit(b(140), 160).fits).toBe(false);
+    expect(baseFit(b(160), 160)).toEqual({ n: 1, fits: true });
+  });
+  it('never pairs a 160 bed with two 90 cm bases, and says why when the user did', () => {
+    const bed = ixRS.bySlot.get('bed')!.find(p => p.needsBase && p.w && p.w >= 160 && p.w < 180)!;
+    const m = ixRS.bySlot.get('mattress')!.find(p => p.w === 160)!;
+    const s = fixDeps({ bed: bed.id, mattress: m.id }, ixRS, DEMO);
+    const base = ixRS.byId.get(s.base!)!;
+    expect(baseFit(base, 160).fits, base.id).toBe(true);
+    expect(unitsNeeded('base', base, DEMO, s, ixRS) * (base.w || 160)).toBeGreaterThanOrEqual(155);
+    // a chosen 90 cm base is swapped for one that fits
+    const wide = ixRS.bySlot.get('base')!.find(p => p.w === 90)!;
+    expect(baseFit(ixRS.byId.get(fixDeps({ ...s, base: wide.id }, ixRS, DEMO).base!)!, 160).fits).toBe(true);
+    // and when only a misfit is left, the fit check names it
+    const issues = fitIssues(DEMO, { ...s, base: wide.id }, ixRS);
+    expect(issues.find(i => i.code === 'baseWidth')?.v).toMatchObject({ n: 2, w: 90, sum: 180, mattress: 160 });
   });
 });
 

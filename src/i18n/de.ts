@@ -189,6 +189,7 @@ const de: Record<Key, string> = {
   'issue.tableZone': 'Der Tisch ist {over} cm zu lang für den Platz.',
   'issue.terrace': 'Das Balkonset ist {over} cm zu groß.',
   'issue.needsWorktop': 'Diese Küche wird ohne Arbeitsplatte verkauft; bitte eine wählen.',
+  'issue.baseWidth': '{n} × {w} cm Lattenroste ergeben {sum} cm, die Matratze ist aber {mattress} cm breit.',
   'issue.needsBase': 'Dieses Bettgestell kommt ohne Lattenrost; bitte einen wählen.',
   'issue.needsChairs': 'Der Tisch kommt ohne Stühle; bitte welche wählen.',
   'issue.mattressSize': 'Matratzenbreite ({mattress} cm) passt nicht zum Bett ({bed} cm).',

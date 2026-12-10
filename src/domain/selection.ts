@@ -62,7 +62,9 @@ export function dimsOf(p: Product | undefined, slot: SlotId): Dims {
   const w = p?.w ?? def[0],
     d = p?.d ?? (p?.round ? w : def[1]),
     h = p?.h ?? def[2];
-  return { w: w / 100, d: d / 100, h: h / 100 };
+  const dims: Dims = { w: w / 100, d: d / 100, h: h / 100 };
+  if (p?.corner && dims.d > 1.05) dims.corner = true;
+  return dims;
 }
 
 /** Promotions expire: after `until` the regular price applies again. */
@@ -75,6 +77,17 @@ const get = (ix: Index, sel: Selection, s: SlotId) => {
   const id = sel[s];
   return id ? ix.byId.get(id) : undefined;
 };
+
+/**
+ * Slatted bases for one bed: how many lie side by side, and whether together they match the mattress (within 5 cm).
+ * Two 80 cm bases make a 160 bed; two 90 cm ones make 180 and do not fit its frame. A base without a width counts as one that fits.
+ */
+export function baseFit(p: Product, mattressCm: number): { n: number; fits: boolean } {
+  if (!p.w) return { n: 1, fits: true };
+  const n = Math.max(1, Math.round(mattressCm / p.w));
+  return { n, fits: Math.abs(n * p.w - mattressCm) <= 5 };
+}
+const mattressCm = (ix: Index, sel: Selection) => get(ix, sel, 'mattress')?.w || 160;
 
 /** How many packs of the chosen product this apartment needs. */
 export function unitsNeeded(slot: SlotId, p: Product | undefined, proj: Project, sel: Selection, ix: Index): number {
@@ -95,8 +108,7 @@ export function unitsNeeded(slot: SlotId, p: Product | undefined, proj: Project,
     case 'base': {
       const b = get(ix, sel, 'bed');
       if (!b?.needsBase) return 0;
-      const mw = get(ix, sel, 'mattress')?.w || 160;
-      return beds * ((p.w || mw) >= mw - 5 ? 1 : Math.ceil(mw / (p.w || mw)));
+      return beds * baseFit(p, mattressCm(ix, sel)).n;
     }
     case 'faucet': {
       const s = get(ix, sel, 'sink');
@@ -202,6 +214,14 @@ function pickRod(ix: Index, proj?: Project): Product | undefined {
   return fit.length ? cheapest(fit) : rods.slice().sort((a, b) => rodLength(b) - rodLength(a))[0];
 }
 
+/** The base for a bed: the cheapest set that matches the mattress width, else the cheapest base at all. */
+function pickBase(ix: Index, mw: number): Product | undefined {
+  const bases = (ix.bySlot.get('base') || []).filter(p => p.price > 0);
+  const cost = (p: Product) => p.price * baseFit(p, mw).n;
+  const fit = bases.filter(p => baseFit(p, mw).fits).sort((a, b) => cost(a) - cost(b));
+  return fit[0] || cheapest(bases);
+}
+
 /**
  * Worktop, slatted base, chairs and curtain rods follow the main piece they belong to. Given the flat, the rod is
  * picked long enough for its widest window.
@@ -213,7 +233,11 @@ export function fixDeps(sel: Selection, ix: Index, proj?: Project): Selection {
   else if (k && !s.worktop) s.worktop = cheapest(ix.bySlot.get('worktop'), w => family(w.hex) === family(k.hex2 || k.hex))?.id;
   const b = get(ix, s, 'bed');
   if (b && !b.needsBase) delete s.base;
-  else if (b && !s.base) s.base = cheapest(ix.bySlot.get('base'))?.id;
+  else if (b) {
+    const cur = get(ix, s, 'base'),
+      mw = mattressCm(ix, s);
+    if (!cur || !baseFit(cur, mw).fits) s.base = pickBase(ix, mw)?.id || s.base;
+  }
   const t = get(ix, s, 'table');
   if (t?.includesChairs) delete s.chairs;
   else if (t && !s.chairs) s.chairs = cheapest(ix.bySlot.get('chairs'))?.id;
@@ -313,6 +337,13 @@ export function fitIssues(proj: Project, sel: Selection, ix: Index, layout?: Lay
   if (k?.needsWorktop && !has('worktop')) out.push({ slot: 'worktop', hard: true, code: 'needsWorktop', v: {} });
   const b = get(ix, sel, 'bed');
   if (b?.needsBase && !has('base')) out.push({ slot: 'base', hard: true, code: 'needsBase', v: {} });
+  const bs = get(ix, sel, 'base');
+  if (b?.needsBase && bs?.w) {
+    const mw = mattressCm(ix, sel),
+      bf = baseFit(bs, mw);
+    if (!bf.fits)
+      out.push({ slot: 'base', hard: true, code: 'baseWidth', v: { n: bf.n, w: bs.w, sum: Math.round(bf.n * bs.w), mattress: mw } });
+  }
   const t = get(ix, sel, 'table');
   if (t && !t.includesChairs && !has('chairs')) out.push({ slot: 'chairs', hard: true, code: 'needsChairs', v: {} });
   for (const mi of moveIssues(proj, L, D, has))

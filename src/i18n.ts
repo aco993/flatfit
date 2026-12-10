@@ -187,6 +187,7 @@ const en = {
   'issue.tableZone': 'Table is {over} cm too long for the space around it.',
   'issue.terrace': 'The terrace set is {over} cm too big.',
   'issue.needsWorktop': 'This kitchen is sold without a worktop; pick one.',
+  'issue.baseWidth': '{n} × {w} cm slatted bases make {sum} cm, but the mattress is {mattress} cm wide.',
   'issue.needsBase': 'This bed frame is sold without a slatted base; pick one.',
   'issue.needsChairs': 'The table comes without chairs; pick some.',
   'issue.mattressSize': 'Mattress width ({mattress} cm) does not match the bed ({bed} cm).',

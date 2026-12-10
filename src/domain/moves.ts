@@ -1,6 +1,6 @@
 import type { Moves, Placement, Project, Room, Side, SlotId } from '../types';
 import { WALL_T, deriveWalls, edgeOf, inward, openingSpan } from './geometry';
-import { rotOf, sideInfo, type DimsFn, type Layout } from './layout';
+import { CORNER_SEAT, chaiseWidth, rotOf, sideInfo, type DimsFn, type Layout } from './layout';
 
 /**
  * Moving furniture by hand. A move stores where the anchor of one movable piece ends up; pieces that
@@ -101,6 +101,14 @@ export function footprints(p: Placement, D: DimsFn): Rect[] {
   const s = p.slot,
     d = D(s);
   if (s === 'night') return (p.extra || []).map(e => box(...front(e.x, e.z, e.rot, d.d), d.w, d.d, e.rot));
+  if (s === 'sofa' && d.corner) {
+    // an L: the seat along the wall, and the chaise forward at its right end (local +x, as the 3D view draws it)
+    const cw = chaiseWidth(d.w),
+      [sx, sz] = front(p.x, p.z, p.rot, CORNER_SEAT),
+      off = d.w / 2 - cw / 2,
+      [ex, ez] = front(p.x + Math.cos(p.rot) * off, p.z - Math.sin(p.rot) * off, p.rot, d.d);
+    return [box(sx, sz, d.w, CORNER_SEAT, p.rot), box(ex, ez, cw, d.d, p.rot)];
+  }
   if (AGAINST_WALL.has(s)) return [box(...front(p.x, p.z, p.rot, d.d), d.w, d.d, p.rot)];
   if (s === 'floorlamp') return [box(p.x, p.z, 0.3, 0.3, 0)];
   // the chairs around the table need floor too: about 45 cm deep, 10 cm of it pushed under the top

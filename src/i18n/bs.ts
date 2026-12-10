@@ -187,6 +187,7 @@ const bs: Record<Key, string> = {
   'issue.tableZone': 'Stol je {over} cm predugačak za prostor oko njega.',
   'issue.terrace': 'Set za terasu je {over} cm prevelik.',
   'issue.needsWorktop': 'Ova kuhinja se prodaje bez radne ploče; izaberi ploču.',
+  'issue.baseWidth': '{n} × {w} cm podnice daju {sum} cm, a madrac je širok {mattress} cm.',
   'issue.needsBase': 'Ovaj krevet se prodaje bez podnice; izaberi podnicu.',
   'issue.needsChairs': 'Stol se prodaje bez stolica; izaberi stolice.',
   'issue.mattressSize': 'Širina madraca ({mattress} cm) ne odgovara krevetu ({bed} cm).',
