@@ -1,7 +1,7 @@
 {
  "country": "at",
  "currency": "EUR",
- "checked": "2026-12-13",
+ "checked": "2026-12-14",
  "stores": [
   {
    "id": "ikea",
@@ -40,22 +40,7 @@
    "d": 61,
    "h": 220,
    "needsWorktop": false,
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "at-ik-19581112",
-   "slot": "kitchen",
-   "store": "ikea",
-   "name": "KNOXHULT Küche, weiß, 180x61x220 cm",
-   "url": "https://www.ikea.com/at/de/p/knoxhult-kueche-weiss-s19581112/",
-   "price": 213,
-   "color": "weiß",
-   "hex": "#ffffff",
-   "w": 180,
-   "d": 61,
-   "h": 220,
-   "needsWorktop": false,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-39581432",
@@ -70,22 +55,37 @@
    "d": 61,
    "h": 220,
    "needsWorktop": false,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "at-ik-79581114",
+   "slot": "kitchen",
+   "store": "ikea",
+   "name": "KNOXHULT Küche, dunkelgrau, 180x61x220 cm",
+   "url": "https://www.ikea.com/at/de/p/knoxhult-kueche-dunkelgrau-s79581114/",
+   "price": 225,
+   "color": "grau",
+   "hex": "#949494",
+   "w": 180,
+   "d": 61,
+   "h": 220,
+   "needsWorktop": false,
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-99614948",
    "slot": "kitchen",
    "store": "ikea",
-   "name": "KNOXHULT Küche, weiß Rahmen, 240x61x220 cm",
+   "name": "KNOXHULT Küche, weiß Rahmen, 240x61x228 cm",
    "url": "https://www.ikea.com/at/de/p/knoxhult-kueche-weiss-rahmen-s99614948/",
    "price": 440,
    "color": "weiß",
    "hex": "#ffffff",
    "w": 240,
    "d": 61,
-   "h": 220,
+   "h": 228,
    "needsWorktop": false,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-59157391",
@@ -98,7 +98,7 @@
    "hex": "#949494",
    "w": 46,
    "d": 45.5,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-09579218",
@@ -111,7 +111,7 @@
    "hex": "#ffffff",
    "w": 56,
    "d": 56,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-69158168",
@@ -124,7 +124,7 @@
    "hex": "#949494",
    "w": 69,
    "d": 47,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-70600904",
@@ -135,7 +135,7 @@
    "price": 89,
    "color": "stahlfarben",
    "h": 35.8,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-60623883",
@@ -146,7 +146,7 @@
    "price": 139,
    "color": "stahlfarben",
    "h": 39.8,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-70601932",
@@ -158,7 +158,7 @@
    "color": "schwarz",
    "hex": "#000000",
    "h": 31.2,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-10467093",
@@ -172,7 +172,7 @@
    "w": 59,
    "d": 52,
    "h": 4.9,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-20467592",
@@ -186,7 +186,7 @@
    "w": 29,
    "d": 52,
    "h": 5.8,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-90557725",
@@ -200,7 +200,7 @@
    "w": 59,
    "d": 52,
    "h": 5.3,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-10600247",
@@ -214,7 +214,7 @@
    "w": 59.4,
    "d": 54.7,
    "h": 58.9,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-60600056",
@@ -228,7 +228,7 @@
    "w": 59.4,
    "d": 56.7,
    "h": 59.5,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-10600054",
@@ -242,7 +242,7 @@
    "w": 59.4,
    "d": 56.7,
    "h": 59.5,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-20612711",
@@ -256,7 +256,7 @@
    "w": 59.8,
    "d": 45,
    "h": 27,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-20388967",
@@ -270,7 +270,7 @@
    "w": 60,
    "d": 51,
    "h": 13,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-50401383",
@@ -284,7 +284,7 @@
    "w": 60,
    "d": 51,
    "h": 13,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-50619457",
@@ -298,7 +298,7 @@
    "w": 47,
    "d": 51.5,
    "h": 150,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-30578801",
@@ -312,7 +312,7 @@
    "w": 55,
    "d": 57,
    "h": 83.2,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-90580759",
@@ -326,80 +326,91 @@
    "w": 83.3,
    "d": 65.3,
    "h": 189.8,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
-   "id": "at-ik-49579985",
+   "id": "at-ik-30529467",
    "slot": "table",
    "store": "ikea",
-   "name": "STOCKHOLM 2025 Tisch, Eichenfurnier/Eichenfurnier, 115 cm",
-   "url": "https://www.ikea.com/at/de/p/stockholm-2025-tisch-eichenfurnier-eichenfurnier-s49579985/",
-   "price": 499,
-   "color": "braun",
+   "name": "PINNTORP Tisch, hellbraun lasiert/weiß las. Kiefer, 125x75 cm",
+   "url": "https://www.ikea.com/at/de/p/pinntorp-tisch-hellbraun-lasiert-weiss-las-kiefer-30529467/",
+   "price": 149,
+   "color": "braun / weiß",
    "hex": "#814820",
-   "w": 115,
-   "d": 115,
+   "w": 125,
+   "d": 75,
    "h": 75,
-   "round": true,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
-   "id": "at-ik-40568726",
+   "id": "at-ik-39578509",
    "slot": "table",
    "store": "ikea",
-   "name": "DANDERYD Esstisch, weiß, 130x80 cm",
-   "url": "https://www.ikea.com/at/de/p/danderyd-esstisch-weiss-40568726/",
-   "price": 199,
+   "name": "VIHALS Tisch, weiß/weiß, 125x74 cm",
+   "url": "https://www.ikea.com/at/de/p/vihals-tisch-weiss-weiss-s39578509/",
+   "price": 69.99,
    "color": "weiß",
    "hex": "#ffffff",
-   "w": 130,
-   "d": 80,
+   "w": 125,
+   "d": 74,
    "h": 75,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
-   "id": "at-ik-20593802",
+   "id": "at-ik-90569097",
    "slot": "table",
    "store": "ikea",
-   "name": "SKOGSTA Esstisch, Akazie/schwarz, 120 cm",
-   "url": "https://www.ikea.com/at/de/p/skogsta-esstisch-akazie-schwarz-20593802/",
-   "price": 299,
-   "color": "beige / braun / schwarz",
-   "hex": "#f4f3d7",
-   "w": 120,
-   "d": 120,
-   "h": 74,
+   "name": "VIHALS Ausziehtisch, weiß, 84/120x74 cm",
+   "url": "https://www.ikea.com/at/de/p/vihals-ausziehtisch-weiss-90569097/",
+   "price": 99,
+   "color": "weiß",
+   "hex": "#ffffff",
+   "w": 84,
+   "d": 74,
+   "h": 75,
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "at-ik-49589970",
+   "slot": "table",
+   "store": "ikea",
+   "name": "VIHALS Tisch, weiß/weiß, 107 cm",
+   "url": "https://www.ikea.com/at/de/p/vihals-tisch-weiss-weiss-s49589970/",
+   "price": 79.99,
+   "color": "weiß",
+   "hex": "#ffffff",
+   "w": 107,
+   "d": 107,
+   "h": 75,
    "round": true,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
-   "id": "at-ik-70581359",
+   "id": "at-ik-60587535",
    "slot": "table",
    "store": "ikea",
-   "name": "TARSELE Ausziehtisch, Eichenfurnier/schwarz, 150/200x80 cm",
-   "url": "https://www.ikea.com/at/de/p/tarsele-ausziehtisch-eichenfurnier-schwarz-70581359/",
-   "price": 499,
-   "color": "braun / schwarz",
-   "hex": "#814820",
-   "regular": 599,
-   "w": 150,
-   "d": 80,
-   "h": 77,
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "at-ik-70587498",
-   "slot": "table",
-   "store": "ikea",
-   "name": "NÄSINGE Ausziehtisch, dunkelbraun lasiert/Buchenfurnier, 130/190x80 cm",
-   "url": "https://www.ikea.com/at/de/p/naesinge-ausziehtisch-dunkelbraun-lasiert-buchenfurnier-70587498/",
-   "price": 199,
-   "color": "braun",
-   "hex": "#814820",
-   "w": 130,
-   "d": 80,
+   "name": "NÄSINGE Tisch, weiß, 80x60 cm",
+   "url": "https://www.ikea.com/at/de/p/naesinge-tisch-weiss-60587535/",
+   "price": 79.99,
+   "color": "weiß",
+   "hex": "#ffffff",
+   "w": 80,
+   "d": 60,
    "h": 75,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "at-ik-10582644",
+   "slot": "chairs",
+   "store": "ikea",
+   "name": "TOSSBERG Stuhl, Metall schwarz/Gunnared dunkelgrau",
+   "url": "https://www.ikea.com/at/de/p/tossberg-stuhl-metall-schwarz-gunnared-dunkelgrau-10582644/",
+   "price": 99,
+   "color": "grau / schwarz",
+   "hex": "#949494",
+   "regular": 119,
+   "qty": 1,
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-30605423",
@@ -414,20 +425,7 @@
    "d": 47,
    "h": 77,
    "qty": 1,
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "at-ik-10582644",
-   "slot": "chairs",
-   "store": "ikea",
-   "name": "TOSSBERG Stuhl, Metall schwarz/Gunnared dunkelgrau",
-   "url": "https://www.ikea.com/at/de/p/tossberg-stuhl-metall-schwarz-gunnared-dunkelgrau-10582644/",
-   "price": 99,
-   "color": "grau / schwarz",
-   "hex": "#949494",
-   "regular": 119,
-   "qty": 1,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-90635177",
@@ -442,23 +440,22 @@
    "d": 49,
    "h": 90,
    "qty": 1,
-   "checked": "2026-12-13",
-   "hex2": "#c9a46f"
+   "checked": "2026-12-14"
   },
   {
-   "id": "at-ik-09608744",
+   "id": "at-ik-00457235",
    "slot": "chairs",
    "store": "ikea",
-   "name": "SKÅLSTA Stuhl, Eichenfurnier/röhrenförmiges Metall/schwarzgrau",
-   "url": "https://www.ikea.com/at/de/p/skalsta-stuhl-eichenfurnier-roehrenfoermiges-metall-schwarzgrau-s09608744/",
-   "price": 49.99,
-   "color": "braun / grau / schwarz",
-   "hex": "#814820",
-   "w": 52,
-   "d": 50,
-   "h": 82,
+   "name": "LISABO Stuhl, Esche",
+   "url": "https://www.ikea.com/at/de/p/lisabo-stuhl-esche-00457235/",
+   "price": 59.99,
+   "color": "beige",
+   "hex": "#f4f3d7",
+   "w": 46,
+   "d": 51,
+   "h": 80,
    "qty": 1,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-80592767",
@@ -473,7 +470,7 @@
    "d": 55,
    "h": 81,
    "qty": 1,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-99622566",
@@ -487,36 +484,36 @@
    "w": 205,
    "d": 88,
    "h": 89,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
-   "id": "at-ik-69509010",
+   "id": "at-ik-39443049",
    "slot": "sofa",
    "store": "ikea",
-   "name": "EKTORP 3er-Sofa, Kilanda hellbeige",
-   "url": "https://www.ikea.com/at/de/p/ektorp-3er-sofa-kilanda-hellbeige-s69509010/",
-   "price": 549,
+   "name": "KIVIK 3er-Sofa, Kelinge grautürkis",
+   "url": "https://www.ikea.com/at/de/p/kivik-3er-sofa-kelinge-grautuerkis-s39443049/",
+   "price": 399,
+   "color": "türkis",
+   "hex": "#77ddd0",
+   "regular": 549,
+   "w": 228,
+   "d": 95,
+   "h": 83,
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "at-ik-79633759",
+   "slot": "sofa",
+   "store": "ikea",
+   "name": "EKTORP 3er-Sofa, Blekinge weiß",
+   "url": "https://www.ikea.com/at/de/p/ektorp-3er-sofa-blekinge-weiss-s79633759/",
+   "price": 499,
    "color": "beige",
    "hex": "#f4f3d7",
    "w": 218,
    "d": 88,
    "h": 88,
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "at-ik-49440597",
-   "slot": "sofa",
-   "store": "ikea",
-   "name": "KIVIK 3er-Sofa, Tibbleby beige/grau",
-   "url": "https://www.ikea.com/at/de/p/kivik-3er-sofa-tibbleby-beige-grau-s49440597/",
-   "price": 399,
-   "color": "beige / grau",
-   "hex": "#f4f3d7",
-   "regular": 499,
-   "w": 228,
-   "d": 95,
-   "h": 83,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-40618514",
@@ -530,20 +527,20 @@
    "w": 187,
    "d": 79,
    "h": 77,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
-   "id": "at-ik-30583384",
+   "id": "at-ik-00583385",
    "slot": "sofa",
    "store": "ikea",
-   "name": "GRUNNARP 3er-Bettsofa, Gunnared beige",
-   "url": "https://www.ikea.com/at/de/p/grunnarp-3er-bettsofa-gunnared-beige-30583384/",
+   "name": "GRUNNARP 3er-Bettsofa, Gunnared mittelgrau",
+   "url": "https://www.ikea.com/at/de/p/grunnarp-3er-bettsofa-gunnared-mittelgrau-00583385/",
    "price": 599,
-   "color": "Gunnared beige",
+   "color": "Gunnared mittelgrau",
    "w": 232,
    "d": 89,
    "h": 80,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-10618501",
@@ -557,7 +554,21 @@
    "w": 182,
    "d": 83,
    "h": 78,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "at-ik-80533481",
+   "slot": "armchair",
+   "store": "ikea",
+   "name": "EKENÄSET Sessel, Kelinge grautürkis",
+   "url": "https://www.ikea.com/at/de/p/ekenaeset-sessel-kelinge-grautuerkis-80533481/",
+   "price": 199,
+   "color": "türkis",
+   "hex": "#77ddd0",
+   "w": 64,
+   "d": 78,
+   "h": 76,
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-89625004",
@@ -571,20 +582,7 @@
    "w": 68,
    "d": 82,
    "h": 100,
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "at-ik-10624328",
-   "slot": "armchair",
-   "store": "ikea",
-   "name": "EKENÄSET Sessel, Eichenachbildung/Kilanda hellbeige",
-   "url": "https://www.ikea.com/at/de/p/ekenaeset-sessel-eichenachbildung-kilanda-hellbeige-10624328/",
-   "price": 199,
-   "color": "Eichenachbildung/Kilanda hellbeige",
-   "w": 65,
-   "d": 74,
-   "h": 75,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-39240787",
@@ -599,7 +597,7 @@
    "w": 68,
    "d": 82,
    "h": 100,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-40544716",
@@ -613,7 +611,7 @@
    "w": 71,
    "d": 66,
    "h": 73,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-90540706",
@@ -627,7 +625,7 @@
    "w": 90,
    "d": 55,
    "h": 40,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-90449905",
@@ -641,7 +639,7 @@
    "w": 90,
    "d": 55,
    "h": 45,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-10608998",
@@ -655,7 +653,7 @@
    "w": 90,
    "d": 90,
    "h": 41,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-30604348",
@@ -670,7 +668,7 @@
    "d": 75,
    "h": 45,
    "round": true,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-00104291",
@@ -684,7 +682,7 @@
    "w": 118,
    "d": 78,
    "h": 45,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-89330691",
@@ -698,7 +696,7 @@
    "w": 180,
    "d": 42,
    "h": 38,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-00474070",
@@ -712,21 +710,7 @@
    "w": 180,
    "d": 40,
    "h": 38,
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "at-ik-40597818",
-   "slot": "tvunit",
-   "store": "ikea",
-   "name": "RÅDMANSÖ TV-Bank, braun Nussbaumnachbildung, 176x48x66 cm",
-   "url": "https://www.ikea.com/at/de/p/radmansoe-tv-bank-braun-nussbaumnachbildung-40597818/",
-   "price": 199,
-   "color": "braun",
-   "hex": "#814820",
-   "w": 176.4,
-   "d": 48.2,
-   "h": 66.1,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-00625521",
@@ -739,7 +723,7 @@
    "w": 90,
    "d": 36,
    "h": 45,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-79612139",
@@ -754,21 +738,36 @@
    "w": 180,
    "d": 42,
    "h": 39,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
-   "id": "at-ik-60568725",
-   "slot": "sideboard",
+   "id": "at-ik-70562087",
+   "slot": "tvunit",
    "store": "ikea",
-   "name": "SKRUVBY Sideboard, weiß, 120x38x90 cm",
-   "url": "https://www.ikea.com/at/de/p/skruvby-sideboard-weiss-60568725/",
-   "price": 139,
+   "name": "KALLAX TV-Bank, weiß, 147x60 cm",
+   "url": "https://www.ikea.com/at/de/p/kallax-tv-bank-weiss-70562087/",
+   "price": 69.99,
    "color": "weiß",
    "hex": "#ffffff",
-   "w": 120,
-   "d": 38,
-   "h": 90,
-   "checked": "2026-12-13"
+   "w": 146.6,
+   "d": 39.2,
+   "h": 59.6,
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "at-ik-80628667",
+   "slot": "sideboard",
+   "store": "ikea",
+   "name": "HEMNES Sideboard, graugrün/hellbraun lasiert, 157x88 cm",
+   "url": "https://www.ikea.com/at/de/p/hemnes-sideboard-graugruen-hellbraun-lasiert-80628667/",
+   "price": 299,
+   "color": "beige / grün",
+   "hex": "#f4f3d7",
+   "regular": 329,
+   "w": 157,
+   "d": 47,
+   "h": 88,
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-30491718",
@@ -782,80 +781,49 @@
    "w": 140,
    "d": 37,
    "h": 75,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
-   "id": "at-ik-20483262",
+   "id": "at-ik-60568725",
    "slot": "sideboard",
    "store": "ikea",
-   "name": "VIHALS Schiebetürenschrank, weiß, 95x47x90 cm",
-   "url": "https://www.ikea.com/at/de/p/vihals-schiebetuerenschrank-weiss-20483262/",
-   "price": 129,
+   "name": "SKRUVBY Sideboard, weiß, 120x38x90 cm",
+   "url": "https://www.ikea.com/at/de/p/skruvby-sideboard-weiss-60568725/",
+   "price": 139,
    "color": "weiß",
    "hex": "#ffffff",
-   "w": 95,
-   "d": 47,
-   "h": 90,
-   "checked": "2026-12-13"
+   "w": 120.1,
+   "d": 37.5,
+   "h": 89.9,
+   "checked": "2026-12-14"
   },
   {
-   "id": "at-ik-79388003",
+   "id": "at-ik-40553616",
    "slot": "sideboard",
    "store": "ikea",
-   "name": "EKET Schrankkombination/Beine, weiß/Holz, 70x35x80 cm",
-   "url": "https://www.ikea.com/at/de/p/eket-schrankkombination-beine-weiss-holz-s79388003/",
-   "price": 105,
-   "color": "weiß/Holz",
-   "hex": "#ffffff",
-   "hex2": "#c49a6c",
-   "w": 70,
-   "d": 35,
-   "h": 80,
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "at-ik-90488874",
-   "slot": "sideboard",
-   "store": "ikea",
-   "name": "TONSTAD Sideboard, elfenbeinweiß, 120x47x91 cm",
-   "url": "https://www.ikea.com/at/de/p/tonstad-sideboard-elfenbeinweiss-90488874/",
-   "price": 279,
-   "color": "elfenbeinweiß",
-   "hex": "#efe9dc",
-   "w": 120,
-   "d": 47,
-   "h": 91,
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "at-ik-80275887",
-   "slot": "sideboard",
-   "store": "ikea",
-   "name": "KALLAX Regal, weiß, 77x147 cm",
-   "url": "https://www.ikea.com/at/de/p/kallax-regal-weiss-80275887/",
+   "name": "BAGGEBO Sideboard, weiß, 78x92 cm",
+   "url": "https://www.ikea.com/at/de/p/baggebo-sideboard-weiss-40553616/",
    "price": 49.99,
    "color": "weiß",
    "hex": "#ffffff",
-   "w": 147,
-   "d": 39,
-   "h": 77,
-   "note": "Regal 77×147 cm, liegend als niedriges Sideboard",
-   "checked": "2026-12-13",
-   "regular": 59.99
+   "w": 78,
+   "d": 30,
+   "h": 92,
+   "checked": "2026-12-14"
   },
   {
-   "id": "at-ik-20624243",
+   "id": "at-ik-20595698",
    "slot": "rug",
    "store": "ikea",
-   "name": "JÄRNVÄG Teppich Kurzflor, Ornamente beige/dunkelbeige, 160x230 cm",
-   "url": "https://www.ikea.com/at/de/p/jaernvaeg-teppich-kurzflor-ornamente-beige-dunkelbeige-20624243/",
-   "price": 99,
-   "color": "beige",
+   "name": "JÄRNVÄG Teppich Kurzflor, Ornamente rosa/beige, 160x230 cm",
+   "url": "https://www.ikea.com/at/de/p/jaernvaeg-teppich-kurzflor-ornamente-rosa-beige-20595698/",
+   "price": 99.99,
+   "color": "beige / rosa",
    "hex": "#f4f3d7",
    "w": 230,
    "d": 160,
    "h": 1,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-10623220",
@@ -869,7 +837,7 @@
    "w": 230,
    "d": 160,
    "h": 1,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-20576435",
@@ -883,7 +851,7 @@
    "w": 230,
    "d": 160,
    "h": 1,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-80492616",
@@ -897,7 +865,7 @@
    "w": 230,
    "d": 160,
    "h": 1,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-50592354",
@@ -909,7 +877,7 @@
    "color": "weiß/anpassbare Farbe",
    "w": 3,
    "h": 132,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-80477734",
@@ -921,7 +889,7 @@
    "color": "grau",
    "hex": "#949494",
    "h": 160,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-70595667",
@@ -933,7 +901,7 @@
    "color": "beige",
    "hex": "#f4f3d7",
    "h": 156,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-79627268",
@@ -949,23 +917,7 @@
    "h": 100,
    "needsBase": false,
    "includesBase": true,
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "at-ik-40571248",
-   "slot": "bed",
-   "store": "ikea",
-   "name": "SLATTUM Bettgestell, gepolstert, Vissle dunkelgrau, 160x200 cm",
-   "url": "https://www.ikea.com/at/de/p/slattum-bettgestell-gepolstert-vissle-dunkelgrau-40571248/",
-   "price": 169,
-   "color": "grau",
-   "hex": "#949494",
-   "w": 164,
-   "d": 206,
-   "h": 85,
-   "needsBase": false,
-   "includesBase": true,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-90608126",
@@ -980,22 +932,7 @@
    "d": 208,
    "h": 113,
    "needsBase": true,
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "at-ik-69929233",
-   "slot": "bed",
-   "store": "ikea",
-   "name": "TARVA Bettgestell, Kiefer, 160x200 cm",
-   "url": "https://www.ikea.com/at/de/p/tarva-bettgestell-kiefer-s69929233/",
-   "price": 169,
-   "color": "beige",
-   "hex": "#f4f3d7",
-   "w": 168,
-   "d": 209,
-   "h": 92,
-   "needsBase": true,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-09626521",
@@ -1011,7 +948,38 @@
    "h": 101,
    "needsBase": false,
    "includesBase": true,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "at-ik-40571248",
+   "slot": "bed",
+   "store": "ikea",
+   "name": "SLATTUM Bettgestell, gepolstert, Vissle dunkelgrau, 160x200 cm",
+   "url": "https://www.ikea.com/at/de/p/slattum-bettgestell-gepolstert-vissle-dunkelgrau-40571248/",
+   "price": 169,
+   "color": "grau",
+   "hex": "#949494",
+   "w": 164,
+   "d": 206,
+   "h": 85,
+   "needsBase": false,
+   "includesBase": true,
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "at-ik-69929233",
+   "slot": "bed",
+   "store": "ikea",
+   "name": "TARVA Bettgestell, Kiefer, 160x200 cm",
+   "url": "https://www.ikea.com/at/de/p/tarva-bettgestell-kiefer-s69929233/",
+   "price": 169,
+   "color": "beige",
+   "hex": "#f4f3d7",
+   "w": 168,
+   "d": 209,
+   "h": 92,
+   "needsBase": true,
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-20404806",
@@ -1027,7 +995,7 @@
    "h": 100,
    "needsBase": false,
    "includesBase": true,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-09481354",
@@ -1041,7 +1009,7 @@
    "w": 140,
    "d": 200,
    "h": 4,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-90160211",
@@ -1055,7 +1023,7 @@
    "w": 90,
    "d": 200,
    "h": 4,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-40450680",
@@ -1071,7 +1039,7 @@
    "w": 160,
    "d": 200,
    "h": 24,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-40450623",
@@ -1086,7 +1054,7 @@
    "w": 160,
    "d": 200,
    "h": 20,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-70481473",
@@ -1100,7 +1068,7 @@
    "w": 160,
    "d": 200,
    "h": 16,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-80640513",
@@ -1114,7 +1082,7 @@
    "w": 160,
    "d": 200,
    "h": 24,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-20481710",
@@ -1128,7 +1096,7 @@
    "w": 160,
    "d": 200,
    "h": 24,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-00441758",
@@ -1142,7 +1110,7 @@
    "w": 117,
    "d": 55,
    "h": 176,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-40407922",
@@ -1156,7 +1124,7 @@
    "w": 117,
    "d": 50,
    "h": 190,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-70453762",
@@ -1170,7 +1138,7 @@
    "w": 117,
    "d": 55,
    "h": 176,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-40400478",
@@ -1184,7 +1152,7 @@
    "w": 78,
    "d": 50,
    "h": 190,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-70530609",
@@ -1198,7 +1166,7 @@
    "w": 98,
    "d": 57,
    "h": 190,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-50626250",
@@ -1212,7 +1180,7 @@
    "w": 98,
    "d": 60,
    "h": 190,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-20561740",
@@ -1227,7 +1195,7 @@
    "w": 53,
    "d": 43,
    "h": 69,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-40627684",
@@ -1241,7 +1209,7 @@
    "w": 42,
    "d": 41,
    "h": 56,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-80489322",
@@ -1255,7 +1223,7 @@
    "w": 40,
    "d": 40,
    "h": 59,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-00381764",
@@ -1269,7 +1237,7 @@
    "w": 40,
    "d": 39,
    "h": 65,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-10234942",
@@ -1283,19 +1251,7 @@
    "w": 39,
    "d": 41,
    "h": 53,
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "at-ik-80501258",
-   "slot": "lamps",
-   "store": "ikea",
-   "name": "BLIDVÄDER Tischleuchte, elfenbeinweiß Keramik/beige, 50 cm",
-   "url": "https://www.ikea.com/at/de/p/blidvaeder-tischleuchte-elfenbeinweiss-keramik-beige-80501258/",
-   "price": 49.99,
-   "color": "beige / weiß",
-   "hex": "#f4f3d7",
-   "h": 50,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-60573538",
@@ -1308,7 +1264,19 @@
    "hex": "#f4f3d7",
    "w": 18,
    "h": 30,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "at-ik-80501258",
+   "slot": "lamps",
+   "store": "ikea",
+   "name": "BLIDVÄDER Tischleuchte, elfenbeinweiß Keramik/beige, 50 cm",
+   "url": "https://www.ikea.com/at/de/p/blidvaeder-tischleuchte-elfenbeinweiss-keramik-beige-80501258/",
+   "price": 49.99,
+   "color": "beige / weiß",
+   "hex": "#f4f3d7",
+   "h": 50,
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-80096372",
@@ -1322,7 +1290,7 @@
    "regular": 19.99,
    "w": 25,
    "h": 24,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-60523765",
@@ -1336,7 +1304,7 @@
    "w": 59.5,
    "d": 57.2,
    "h": 85.5,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-70525467",
@@ -1350,7 +1318,7 @@
    "w": 59.5,
    "d": 62.8,
    "h": 85.5,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-10530259",
@@ -1364,7 +1332,7 @@
    "w": 49,
    "d": 28,
    "h": 135,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-60530266",
@@ -1378,7 +1346,7 @@
    "w": 96,
    "d": 17,
    "h": 90,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-70530256",
@@ -1392,7 +1360,7 @@
    "w": 49,
    "d": 28,
    "h": 93,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-50587692",
@@ -1407,7 +1375,7 @@
    "w": 88,
    "d": 30,
    "h": 122,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-10563711",
@@ -1421,7 +1389,7 @@
    "w": 16,
    "d": 2,
    "h": 5,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-60531893",
@@ -1435,7 +1403,7 @@
    "w": 50,
    "d": 8,
    "h": 13,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-40519887",
@@ -1449,7 +1417,18 @@
    "w": 28,
    "d": 2,
    "h": 3,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "at-ik-30543736",
+   "slot": "terrace",
+   "store": "ikea",
+   "name": "FURUÖN Esstisch mit 2 Stühlen + 2 Hockern, braun/für draußen",
+   "url": "https://www.ikea.com/at/de/p/furuoen-esstisch-mit-2-stuehlen-2-hockern-braun-fuer-draussen-30543736/",
+   "price": 149.99,
+   "color": "braun",
+   "hex": "#814820",
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-89615533",
@@ -1462,7 +1441,7 @@
    "w": 70,
    "d": 70,
    "h": 83,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-59544740",
@@ -1473,20 +1452,7 @@
    "price": 129.99,
    "color": "braun / grün",
    "hex": "#814820",
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "at-ik-19582499",
-   "slot": "terrace",
-   "store": "ikea",
-   "name": "NORRMANSÖ / NORRMANSÖ Tisch + 3 Stühle + 2 Bänke, für draußen Akazie/beige Akazie, 220x100 cm",
-   "url": "https://www.ikea.com/at/de/p/norrmansoe-norrmansoe-tisch-3-stuehle-2-baenke-fuer-draussen-akazie-beige-akazie-s19582499/",
-   "price": 799,
-   "color": "für draußen Akazie/beige Akazie",
-   "w": 220,
-   "d": 100,
-   "h": 83,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-90594855",
@@ -1501,22 +1467,7 @@
    "d": 2,
    "h": 250,
    "pack": 2,
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "at-ik-60491038",
-   "slot": "curtains",
-   "store": "ikea",
-   "name": "SILVERLÖNN Gardinenstore/Paar, weiß/mit Gardinenband, 145x250 cm",
-   "url": "https://www.ikea.com/at/de/p/silverloenn-gardinenstore-paar-weiss-mit-gardinenband-60491038/",
-   "price": 19.99,
-   "color": "weiß",
-   "hex": "#ffffff",
-   "w": 145,
-   "d": 2,
-   "h": 250,
-   "pack": 2,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-10559672",
@@ -1531,7 +1482,22 @@
    "d": 2,
    "h": 250,
    "pack": 2,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "at-ik-60491038",
+   "slot": "curtains",
+   "store": "ikea",
+   "name": "SILVERLÖNN Gardinenstore/Paar, weiß/mit Gardinenband, 145x250 cm",
+   "url": "https://www.ikea.com/at/de/p/silverloenn-gardinenstore-paar-weiss-mit-gardinenband-60491038/",
+   "price": 19.99,
+   "color": "weiß",
+   "hex": "#ffffff",
+   "w": 145,
+   "d": 2,
+   "h": 250,
+   "pack": 2,
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-90232331",
@@ -1546,7 +1512,19 @@
    "d": 2,
    "h": 250,
    "pack": 2,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "at-ik-30489683",
+   "slot": "rods",
+   "store": "ikea",
+   "name": "BEKRÄFTA Gardinenstangen-Set, schwarz, 120-210 cm 28 mm",
+   "url": "https://www.ikea.com/at/de/p/bekraefta-gardinenstangen-set-schwarz-30489683/",
+   "price": 19.99,
+   "color": "schwarz",
+   "hex": "#000000",
+   "w": 210,
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-30489536",
@@ -1558,19 +1536,7 @@
    "color": "weiß",
    "hex": "#ffffff",
    "w": 210,
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "at-ik-80489690",
-   "slot": "rods",
-   "store": "ikea",
-   "name": "BEKRÄFTA Gardinenstangen-Set, weiß, 120-210 cm 28 mm",
-   "url": "https://www.ikea.com/at/de/p/bekraefta-gardinenstangen-set-weiss-80489690/",
-   "price": 19.99,
-   "color": "weiß",
-   "hex": "#ffffff",
-   "w": 210,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-70117172",
@@ -1581,7 +1547,7 @@
    "price": 1.99,
    "color": "weiß",
    "hex": "#ffffff",
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-90585950",
@@ -1592,7 +1558,7 @@
    "price": 159,
    "color": "gelb",
    "hex": "#ffdb00",
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-20450520",
@@ -1603,19 +1569,7 @@
    "price": 29.99,
    "color": "weiß",
    "hex": "#ffffff",
-   "checked": "2026-12-13"
-  },
-  {
-   "id": "at-ik-29613301",
-   "slot": "pendant",
-   "store": "ikea",
-   "name": "GULLSUDARE / HAVSDJUP Hängeleuchte, weiß, 45 cm",
-   "url": "https://www.ikea.com/at/de/p/gullsudare-havsdjup-haengeleuchte-weiss-s29613301/",
-   "price": 7.98,
-   "color": "weiß",
-   "hex": "#ffffff",
-   "w": 45,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-ik-00508536",
@@ -1628,7 +1582,19 @@
    "hex": "#f4f3d7",
    "w": 27,
    "h": 28,
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "at-ik-29613301",
+   "slot": "pendant",
+   "store": "ikea",
+   "name": "GULLSUDARE / HAVSDJUP Hängeleuchte, weiß, 45 cm",
+   "url": "https://www.ikea.com/at/de/p/gullsudare-havsdjup-haengeleuchte-weiss-s29613301/",
+   "price": 7.98,
+   "color": "weiß",
+   "hex": "#ffffff",
+   "w": 45,
+   "checked": "2026-12-14"
   },
   {
    "id": "at-est-tv43",
@@ -1673,7 +1639,7 @@
    "d": 54.2,
    "h": 143.6,
    "model": "RF4142PW4",
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-koeck-wa6312",
@@ -1681,14 +1647,14 @@
    "store": "koeck",
    "name": "Exquisit WA6312-371A Waschmaschine, 6 kg, schmal (42,5 cm)",
    "url": "https://www.elektrokoeck.com/at/WA6312-371A-weiss/194897",
-   "price": 253.33,
+   "price": 253.32,
    "color": "weiß",
    "hex": "#ffffff",
    "w": 59.8,
    "d": 42.5,
    "h": 85,
    "model": "WA6312-371A",
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-koeck-hhc3u115",
@@ -1704,7 +1670,7 @@
    "h": 59.5,
    "model": "HHC3U115IN/E",
    "note": "Maße ungefähr (Nische 60 × 60 cm), auf der Seite prüfen",
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   },
   {
    "id": "at-neck-43pfs5500",
@@ -1734,7 +1700,7 @@
    "d": 55.5,
    "h": 142.6,
    "model": "KGC270-45-040E",
-   "checked": "2026-12-13"
+   "checked": "2026-12-14"
   }
  ]
 }
