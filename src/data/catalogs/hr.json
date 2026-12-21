@@ -1,7 +1,7 @@
 {
  "country": "hr",
  "currency": "EUR",
- "checked": "2026-12-20",
+ "checked": "2026-12-21",
  "stores": [
   {
    "id": "ikea",
@@ -17,19 +17,34 @@
  ],
  "products": [
   {
-   "id": "hr-ik-39581432",
+   "id": "hr-ik-79581430",
    "slot": "kitchen",
    "store": "ikea",
-   "name": "KNOXHULT Blok kuhinja, bijela, 220x61x220 cm",
-   "url": "https://www.ikea.com/hr/hr/p/knoxhult-blok-kuhinja-bijela-s39581432/",
-   "price": 270,
-   "color": "bijela",
-   "hex": "#ffffff",
+   "name": "KNOXHULT Blok kuhinja, tamno siva, 220x61x220 cm",
+   "url": "https://www.ikea.com/hr/hr/p/knoxhult-blok-kuhinja-tamno-siva-s79581430/",
+   "price": 315,
+   "color": "siva",
+   "hex": "#949494",
    "w": 220,
    "d": 61,
    "h": 220,
    "needsWorktop": false,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "hr-ik-79581128",
+   "slot": "kitchen",
+   "store": "ikea",
+   "name": "KNOXHULT Blok kuhinja, tamno siva, 220x61x220 cm",
+   "url": "https://www.ikea.com/hr/hr/p/knoxhult-blok-kuhinja-tamno-siva-s79581128/",
+   "price": 360,
+   "color": "siva",
+   "hex": "#949494",
+   "w": 220,
+   "d": 61,
+   "h": 220,
+   "needsWorktop": false,
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-19581112",
@@ -44,22 +59,7 @@
    "d": 61,
    "h": 220,
    "needsWorktop": false,
-   "checked": "2026-12-20"
-  },
-  {
-   "id": "hr-ik-39581130",
-   "slot": "kitchen",
-   "store": "ikea",
-   "name": "KNOXHULT Blok kuhinja, bijela, 220x61x220 cm",
-   "url": "https://www.ikea.com/hr/hr/p/knoxhult-blok-kuhinja-bijela-s39581130/",
-   "price": 315,
-   "color": "bijela",
-   "hex": "#ffffff",
-   "w": 220,
-   "d": 61,
-   "h": 220,
-   "needsWorktop": false,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-89614944",
@@ -74,7 +74,7 @@
    "d": 61,
    "h": 220,
    "needsWorktop": false,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-59158003",
@@ -87,7 +87,7 @@
    "hex": "#949494",
    "w": 46,
    "d": 40,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-99157501",
@@ -101,7 +101,7 @@
    "w": 46.6,
    "d": 30,
    "h": 16,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-90602025",
@@ -112,7 +112,7 @@
    "price": 69.99,
    "color": "boja nehrđajućeg čelika",
    "h": 26.7,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-60488781",
@@ -125,7 +125,7 @@
    "w": 26,
    "d": 26,
    "h": 36,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-00603500",
@@ -139,7 +139,7 @@
    "w": 21,
    "d": 21,
    "h": 36,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-90557725",
@@ -153,35 +153,49 @@
    "w": 59,
    "d": 52,
    "h": 5.3,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
-   "id": "hr-ik-10467093",
+   "id": "hr-ik-30637551",
    "slot": "hob",
    "store": "ikea",
-   "name": "MATMÄSSIG Indukcijsko kuhalište, IKEA 300 crna, 59 cm",
-   "url": "https://www.ikea.com/hr/hr/p/matmaessig-indukcijsko-kuhaliste-ikea-300-crna-10467093/",
-   "price": 399,
+   "name": "MATMÄSSIG Indukcijsko kuhalište, booster funkcija pojedinačni klizač/IKEA 500, 78 cm",
+   "url": "https://www.ikea.com/hr/hr/p/matmaessig-indukcijsko-kuhaliste-booster-funkcija-pojedinacni-klizac-ikea-500-30637551/",
+   "price": 349,
    "color": "crna",
    "hex": "#000000",
-   "w": 59,
+   "w": 78,
    "d": 52,
    "h": 4.9,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
-   "id": "hr-ik-10559460",
+   "id": "hr-ik-70637573",
    "slot": "hob",
    "store": "ikea",
-   "name": "KOLSTAN Indukcijsko kuhalište, IKEA 500 bijela, 58 cm",
-   "url": "https://www.ikea.com/hr/hr/p/kolstan-indukcijsko-kuhaliste-ikea-500-bijela-10559460/",
-   "price": 649,
+   "name": "MATMÄSSIG Indukcijsko kuhalište, booster funkcija/IKEA 300, 30 cm",
+   "url": "https://www.ikea.com/hr/hr/p/matmaessig-indukcijsko-kuhaliste-booster-funkcija-ikea-300-70637573/",
+   "price": 129,
+   "color": "crna",
+   "hex": "#000000",
+   "w": 30,
+   "d": 52,
+   "h": 4.8,
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "hr-ik-10600054",
+   "slot": "oven",
+   "store": "ikea",
+   "name": "LAGAN Ugradbena pećnica, bijela",
+   "url": "https://www.ikea.com/hr/hr/p/lagan-ugradbena-pecnica-bijela-10600054/",
+   "price": 189,
    "color": "bijela",
    "hex": "#ffffff",
-   "w": 58,
-   "d": 52,
-   "h": 5.8,
-   "checked": "2026-12-20"
+   "w": 59.4,
+   "d": 56.7,
+   "h": 59.5,
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-80600244",
@@ -197,35 +211,21 @@
    "w": 59.4,
    "d": 56.7,
    "h": 59.5,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
-   "id": "hr-ik-10600054",
+   "id": "hr-ik-10600247",
    "slot": "oven",
    "store": "ikea",
-   "name": "LAGAN Ugradbena pećnica, bijela",
-   "url": "https://www.ikea.com/hr/hr/p/lagan-ugradbena-pecnica-bijela-10600054/",
-   "price": 189,
-   "color": "bijela",
-   "hex": "#ffffff",
-   "w": 59.4,
-   "d": 56.7,
-   "h": 59.5,
-   "checked": "2026-12-20"
-  },
-  {
-   "id": "hr-ik-00600281",
-   "slot": "oven",
-   "store": "ikea",
-   "name": "STENABY Pećnica s ventilatorom, gril funkcija boja nehrđajućeg čelika/IKEA 300",
-   "url": "https://www.ikea.com/hr/hr/p/stenaby-pecnica-s-ventilatorom-gril-funkcija-boja-nehrdajuceg-celika-ikea-300-00600281/",
-   "price": 299,
+   "name": "FRILLESBO Pr pećn s ventil, dodana funkcija kuhanja na pari funkcija pečenja/boja nehrđajućeg čelika IKEA 500",
+   "url": "https://www.ikea.com/hr/hr/p/frillesbo-pr-pecn-s-ventil-dodana-funkcija-kuhanja-na-pari-funkcija-pecenja-boja-nehrdajuceg-celika-ikea-500-10600247/",
+   "price": 429,
    "color": "siva",
    "hex": "#949494",
-   "w": 59.5,
-   "d": 54.6,
-   "h": 59,
-   "checked": "2026-12-20"
+   "w": 59.4,
+   "d": 54.7,
+   "h": 58.9,
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-80388969",
@@ -238,7 +238,7 @@
    "hex": "#949494",
    "w": 59.8,
    "d": 47.1,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-10602369",
@@ -252,7 +252,7 @@
    "w": 59.8,
    "d": 45,
    "h": 27,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-40593132",
@@ -266,7 +266,7 @@
    "w": 52,
    "d": 45.8,
    "h": 14.9,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-30578801",
@@ -280,7 +280,7 @@
    "w": 55,
    "d": 57,
    "h": 83.2,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-00572867",
@@ -293,7 +293,7 @@
    "w": 54,
    "d": 55,
    "h": 125.5,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-70563237",
@@ -308,7 +308,21 @@
    "d": 115,
    "h": 75,
    "round": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "hr-ik-10562504",
+   "slot": "table",
+   "store": "ikea",
+   "name": "TONSTAD Produljivi stol, hrastov furnir, 80/120x70 cm",
+   "url": "https://www.ikea.com/hr/hr/p/tonstad-produljivi-stol-hrastov-furnir-10562504/",
+   "price": 229,
+   "color": "bež / smeđa",
+   "hex": "#f4f3d7",
+   "w": 80,
+   "d": 70,
+   "h": 75,
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-39578509",
@@ -322,21 +336,21 @@
    "w": 125,
    "d": 74,
    "h": 75,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
-   "id": "hr-ik-60600725",
+   "id": "hr-ik-30529467",
    "slot": "table",
    "store": "ikea",
-   "name": "TONSTAD Produljivi stol, krem, 80/120x70 cm",
-   "url": "https://www.ikea.com/hr/hr/p/tonstad-produljivi-stol-krem-60600725/",
-   "price": 199,
-   "color": "bijela",
-   "hex": "#ffffff",
-   "w": 80,
-   "d": 70,
+   "name": "PINNTORP Stol, svijetlo smeđi bajc/bijeli bajc bor, 125x75 cm",
+   "url": "https://www.ikea.com/hr/hr/p/pinntorp-stol-svijetlo-smedi-bajc-bijeli-bajc-bor-30529467/",
+   "price": 119,
+   "color": "smeđa / bijela",
+   "hex": "#814820",
+   "w": 125,
+   "d": 75,
    "h": 75,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-50620564",
@@ -351,21 +365,7 @@
    "d": 105,
    "h": 75,
    "round": true,
-   "checked": "2026-12-20"
-  },
-  {
-   "id": "hr-ik-30529467",
-   "slot": "table",
-   "store": "ikea",
-   "name": "PINNTORP Stol, svijetlo smeđi bajc/bijeli bajc bor, 125x75 cm",
-   "url": "https://www.ikea.com/hr/hr/p/pinntorp-stol-svijetlo-smedi-bajc-bijeli-bajc-bor-30529467/",
-   "price": 119,
-   "color": "smeđa / bijela",
-   "hex": "#814820",
-   "w": 125,
-   "d": 75,
-   "h": 75,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-30605423",
@@ -380,7 +380,24 @@
    "d": 47,
    "h": 77,
    "qty": 1,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "hr-ik-70516552",
+   "slot": "chairs",
+   "store": "ikea",
+   "name": "ODGER Stolica, crvena",
+   "url": "https://www.ikea.com/hr/hr/p/odger-stolica-crvena-70516552/",
+   "price": 64.99,
+   "color": "crvena",
+   "hex": "#f00f00",
+   "regular": 79.99,
+   "until": "2026-12-31",
+   "w": 45,
+   "d": 51,
+   "h": 81,
+   "qty": 1,
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-60566745",
@@ -395,22 +412,7 @@
    "d": 51,
    "h": 75,
    "qty": 1,
-   "checked": "2026-12-20"
-  },
-  {
-   "id": "hr-ik-80569998",
-   "slot": "chairs",
-   "store": "ikea",
-   "name": "ROSENTORP Stolica, bijela",
-   "url": "https://www.ikea.com/hr/hr/p/rosentorp-stolica-bijela-80569998/",
-   "price": 44.99,
-   "color": "bijela",
-   "hex": "#ffffff",
-   "w": 44,
-   "d": 53,
-   "h": 91,
-   "qty": 1,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-00590480",
@@ -425,66 +427,50 @@
    "d": 49,
    "h": 90,
    "qty": 1,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
-   "id": "hr-ik-59618217",
+   "id": "hr-ik-80569998",
    "slot": "chairs",
    "store": "ikea",
-   "name": "NORDMANSSKÄR Stolica, crna/Letafors žuto-bež",
-   "url": "https://www.ikea.com/hr/hr/p/nordmansskaer-stolica-crna-letafors-zuto-bez-s59618217/",
-   "price": 39.99,
-   "color": "žuta / crna",
-   "hex": "#ffdb00",
+   "name": "ROSENTORP Stolica, bijela",
+   "url": "https://www.ikea.com/hr/hr/p/rosentorp-stolica-bijela-80569998/",
+   "price": 44.99,
+   "color": "bijela",
+   "hex": "#ffffff",
    "w": 44,
-   "d": 58,
-   "h": 85,
+   "d": 53,
+   "h": 91,
    "qty": 1,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
-   "id": "hr-ik-49440597",
+   "id": "hr-ik-30618519",
    "slot": "sofa",
    "store": "ikea",
-   "name": "KIVIK Trosjed, Tibbleby bež/siva",
-   "url": "https://www.ikea.com/hr/hr/p/kivik-trosjed-tibbleby-bez-siva-s49440597/",
-   "price": 329,
-   "color": "bež / siva",
-   "hex": "#f4f3d7",
-   "regular": 429,
-   "until": "2027-03-03",
-   "w": 228,
-   "d": 95,
-   "h": 83,
-   "checked": "2026-12-20"
-  },
-  {
-   "id": "hr-ik-40618514",
-   "slot": "sofa",
-   "store": "ikea",
-   "name": "SALTMYRAN Trosjed, Öreryd sivo-bež",
-   "url": "https://www.ikea.com/hr/hr/p/saltmyran-trosjed-oereryd-sivo-bez-40618514/",
+   "name": "SALTMYRAN Trosjed, Öreryd plava",
+   "url": "https://www.ikea.com/hr/hr/p/saltmyran-trosjed-oereryd-plava-30618519/",
    "price": 199,
-   "color": "bež / siva",
-   "hex": "#f4f3d7",
+   "color": "plava",
+   "hex": "#0058a3",
    "w": 187,
    "d": 79,
    "h": 77,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
-   "id": "hr-ik-39508998",
+   "id": "hr-ik-79633759",
    "slot": "sofa",
    "store": "ikea",
-   "name": "EKTORP Trosjed, Hakebo tamno siva",
-   "url": "https://www.ikea.com/hr/hr/p/ektorp-trosjed-hakebo-tamno-siva-s39508998/",
+   "name": "EKTORP Trosjed, Blekinge bijela",
+   "url": "https://www.ikea.com/hr/hr/p/ektorp-trosjed-blekinge-bijela-s79633759/",
    "price": 399,
-   "color": "siva",
-   "hex": "#949494",
+   "color": "bež",
+   "hex": "#f4f3d7",
    "w": 218,
    "d": 88,
    "h": 88,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-50341148",
@@ -498,21 +484,7 @@
    "w": 225,
    "d": 105,
    "h": 83,
-   "checked": "2026-12-20"
-  },
-  {
-   "id": "hr-ik-10618501",
-   "slot": "sofa",
-   "store": "ikea",
-   "name": "GULLVALLA Trosjed, Silkeryd tamno siva-bež",
-   "url": "https://www.ikea.com/hr/hr/p/gullvalla-trosjed-silkeryd-tamno-siva-bez-10618501/",
-   "price": 229,
-   "color": "bež / siva",
-   "hex": "#f4f3d7",
-   "w": 182,
-   "d": 83,
-   "h": 78,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-89627526",
@@ -526,22 +498,34 @@
    "w": 205,
    "d": 88,
    "h": 90,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
-   "id": "hr-ik-00613165",
+   "id": "hr-ik-80618499",
+   "slot": "sofa",
+   "store": "ikea",
+   "name": "GULLVALLA Trosjed, Silkeryd sivo-zelena",
+   "url": "https://www.ikea.com/hr/hr/p/gullvalla-trosjed-silkeryd-sivo-zelena-80618499/",
+   "price": 229,
+   "color": "zelena",
+   "hex": "#3b7d22",
+   "w": 182,
+   "d": 83,
+   "h": 78,
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "hr-ik-60646592",
    "slot": "armchair",
    "store": "ikea",
-   "name": "STRANDMON Naslonjač, Tibbleby žuta",
-   "url": "https://www.ikea.com/hr/hr/p/strandmon-naslonjac-tibbleby-zuta-00613165/",
-   "price": 179,
-   "color": "Tibbleby žuta",
-   "regular": 219,
-   "until": "2026-12-31",
+   "name": "STRANDMON Naslonjač, Tibbleby tamno bež",
+   "url": "https://www.ikea.com/hr/hr/p/strandmon-naslonjac-tibbleby-tamno-bez-60646592/",
+   "price": 219,
+   "color": "Tibbleby tamno bež",
    "w": 82,
    "d": 96,
    "h": 101,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-20594750",
@@ -555,7 +539,7 @@
    "w": 76,
    "d": 72,
    "h": 68,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-29508852",
@@ -568,20 +552,34 @@
    "w": 76,
    "d": 78,
    "h": 80,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
-   "id": "hr-ik-80624344",
+   "id": "hr-ik-89641589",
    "slot": "armchair",
    "store": "ikea",
-   "name": "EKENÄSET Fotelja, efekt oraha/Kilanda svijetlo bež",
-   "url": "https://www.ikea.com/hr/hr/p/ekenaeset-fotelja-efekt-oraha-kilanda-svijetlo-bez-80624344/",
-   "price": 179,
-   "color": "efekt oraha/Kilanda svijetlo bež",
-   "w": 65,
-   "d": 74,
-   "h": 75,
-   "checked": "2026-12-20"
+   "name": "POÄNG Fotelja, brezov furnir/Gunnared svijetlo siva",
+   "url": "https://www.ikea.com/hr/hr/p/poaeng-fotelja-brezov-furnir-gunnared-svijetlo-siva-s89641589/",
+   "price": 129.99,
+   "color": "brezov furnir/Gunnared svijetlo siva",
+   "w": 68,
+   "d": 82,
+   "h": 100,
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "hr-ik-90449905",
+   "slot": "coffee",
+   "store": "ikea",
+   "name": "LACK Stolić, bijela, 90x55 cm",
+   "url": "https://www.ikea.com/hr/hr/p/lack-stolic-bijela-90449905/",
+   "price": 19.99,
+   "color": "bijela",
+   "hex": "#ffffff",
+   "w": 90,
+   "d": 55,
+   "h": 45,
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-80213309",
@@ -596,21 +594,7 @@
    "d": 75,
    "h": 45,
    "round": true,
-   "checked": "2026-12-20"
-  },
-  {
-   "id": "hr-ik-90449905",
-   "slot": "coffee",
-   "store": "ikea",
-   "name": "LACK Stolić, bijela, 90x55 cm",
-   "url": "https://www.ikea.com/hr/hr/p/lack-stolic-bijela-90449905/",
-   "price": 19.99,
-   "color": "bijela",
-   "hex": "#ffffff",
-   "w": 90,
-   "d": 55,
-   "h": 45,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-40500005",
@@ -624,21 +608,21 @@
    "w": 80,
    "d": 80,
    "h": 49,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
-   "id": "hr-ik-00104291",
+   "id": "hr-ik-80449901",
    "slot": "coffee",
    "store": "ikea",
-   "name": "LACK Stolić, crno-smeđa, 118x78 cm",
-   "url": "https://www.ikea.com/hr/hr/p/lack-stolic-crno-smeda-00104291/",
+   "name": "LACK Stolić, bijela, 118x78 cm",
+   "url": "https://www.ikea.com/hr/hr/p/lack-stolic-bijela-80449901/",
    "price": 39.99,
-   "color": "smeđa / crna",
-   "hex": "#814820",
+   "color": "bijela",
+   "hex": "#ffffff",
    "w": 118,
    "d": 78,
    "h": 45,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-10608998",
@@ -652,7 +636,7 @@
    "w": 90,
    "d": 90,
    "h": 41,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-59622912",
@@ -667,23 +651,7 @@
    "w": 180,
    "d": 42,
    "h": 38,
-   "checked": "2026-12-20"
-  },
-  {
-   "id": "hr-ik-40586508",
-   "slot": "tvunit",
-   "store": "ikea",
-   "name": "STOCKHOLM 2025 TV klupa i klizna vrata, hrastov furnir, 179x42x56 cm",
-   "url": "https://www.ikea.com/hr/hr/p/stockholm-2025-tv-klupa-i-klizna-vrata-hrastov-furnir-40586508/",
-   "price": 279,
-   "color": "bež",
-   "hex": "#f4f3d7",
-   "regular": 329,
-   "until": "2026-12-31",
-   "w": 178.8,
-   "d": 42,
-   "h": 56.2,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-00625521",
@@ -696,7 +664,7 @@
    "w": 90,
    "d": 36,
    "h": 45,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-90339290",
@@ -710,7 +678,7 @@
    "w": 150,
    "d": 36,
    "h": 54,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-00507056",
@@ -724,7 +692,21 @@
    "w": 181.4,
    "d": 42.1,
    "h": 45.1,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "hr-ik-80574099",
+   "slot": "tvunit",
+   "store": "ikea",
+   "name": "FRYKSÅS TV klupa, ratan, 157x41x49 cm",
+   "url": "https://www.ikea.com/hr/hr/p/fryksas-tv-klupa-ratan-80574099/",
+   "price": 299,
+   "color": "bež",
+   "hex": "#f4f3d7",
+   "w": 157,
+   "d": 41,
+   "h": 49,
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-30491718",
@@ -738,7 +720,7 @@
    "w": 140,
    "d": 37,
    "h": 75,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-80628667",
@@ -752,21 +734,7 @@
    "w": 157,
    "d": 47,
    "h": 88,
-   "checked": "2026-12-20"
-  },
-  {
-   "id": "hr-ik-60568725",
-   "slot": "sideboard",
-   "store": "ikea",
-   "name": "SKRUVBY Komoda, bijela, 120x38x90 cm",
-   "url": "https://www.ikea.com/hr/hr/p/skruvby-komoda-bijela-60568725/",
-   "price": 149,
-   "color": "bijela",
-   "hex": "#ffffff",
-   "w": 120.1,
-   "d": 37.5,
-   "h": 89.9,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-90506750",
@@ -779,7 +747,21 @@
    "w": 120,
    "d": 41,
    "h": 97,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "hr-ik-70568720",
+   "slot": "sideboard",
+   "store": "ikea",
+   "name": "SKRUVBY Komoda, crno-plava, 120x38x90 cm",
+   "url": "https://www.ikea.com/hr/hr/p/skruvby-komoda-crno-plava-70568720/",
+   "price": 149,
+   "color": "plava",
+   "hex": "#0058a3",
+   "w": 120.1,
+   "d": 37.5,
+   "h": 89.9,
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-10638716",
@@ -793,7 +775,21 @@
    "w": 230,
    "d": 160,
    "h": 1,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "hr-ik-10623220",
+   "slot": "rug",
+   "store": "ikea",
+   "name": "LOKALTÅG Tepih, niski flor, bež/siva, 160x230 cm",
+   "url": "https://www.ikea.com/hr/hr/p/lokaltag-tepih-niski-flor-bez-siva-10623220/",
+   "price": 59.99,
+   "color": "bež / siva",
+   "hex": "#f4f3d7",
+   "w": 230,
+   "d": 160,
+   "h": 1,
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-20624243",
@@ -807,21 +803,7 @@
    "w": 230,
    "d": 160,
    "h": 1,
-   "checked": "2026-12-20"
-  },
-  {
-   "id": "hr-ik-20630376",
-   "slot": "rug",
-   "store": "ikea",
-   "name": "KANARIEPALM Tepih, niski flor, krem, 160x230 cm",
-   "url": "https://www.ikea.com/hr/hr/p/kanariepalm-tepih-niski-flor-krem-20630376/",
-   "price": 149,
-   "color": "bijela",
-   "hex": "#ffffff",
-   "w": 230,
-   "d": 160,
-   "h": 1,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-30625713",
@@ -834,7 +816,7 @@
    "w": 230,
    "d": 160,
    "h": 1,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-00321317",
@@ -848,7 +830,7 @@
    "regular": 49.99,
    "until": "2026-12-31",
    "h": 155,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-60561936",
@@ -861,7 +843,7 @@
    "hex": "#f4f3d7",
    "w": 40,
    "h": 140,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-59385958",
@@ -873,7 +855,7 @@
    "color": "žuta / bijela",
    "hex": "#ffdb00",
    "h": 153,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-50607157",
@@ -890,39 +872,23 @@
    "d": 207,
    "h": 101,
    "needsBase": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
-   "id": "hr-ik-19627247",
+   "id": "hr-ik-49626519",
    "slot": "bed",
    "store": "ikea",
-   "name": "RAMNEFJÄLL Ojastučeni okvir kreveta, Idekulla bež/Luröy, 160x200 cm",
-   "url": "https://www.ikea.com/hr/hr/p/ramnefjaell-ojastuceni-okvir-kreveta-idekulla-bez-luroey-s19627247/",
-   "price": 230,
-   "color": "bež",
-   "hex": "#f4f3d7",
-   "w": 174,
-   "d": 210,
-   "h": 100,
-   "needsBase": false,
-   "includesBase": true,
-   "checked": "2026-12-20"
-  },
-  {
-   "id": "hr-ik-29628411",
-   "slot": "bed",
-   "store": "ikea",
-   "name": "STORKLINTA Okvir kreveta, efekt hrasta/Lönset, 160x200 cm",
-   "url": "https://www.ikea.com/hr/hr/p/storklinta-okvir-kreveta-efekt-hrasta-loenset-s29628411/",
-   "price": 309,
-   "color": "smeđa",
-   "hex": "#814820",
+   "name": "STORKLINTA Okvir kreveta, bijela/Luröy, 160x200 cm",
+   "url": "https://www.ikea.com/hr/hr/p/storklinta-okvir-kreveta-bijela-luroey-s49626519/",
+   "price": 199,
+   "color": "bijela",
+   "hex": "#ffffff",
    "w": 169,
    "d": 209,
    "h": 101,
    "needsBase": false,
    "includesBase": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-40571248",
@@ -938,7 +904,23 @@
    "h": 85,
    "needsBase": false,
    "includesBase": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "hr-ik-09607476",
+   "slot": "bed",
+   "store": "ikea",
+   "name": "RAMNEFJÄLL Ojastučeni okvir kreveta, Kilanda tamno plava/Luröy, 160x200 cm",
+   "url": "https://www.ikea.com/hr/hr/p/ramnefjaell-ojastuceni-okvir-kreveta-kilanda-tamno-plava-luroey-s09607476/",
+   "price": 230,
+   "color": "plava",
+   "hex": "#0058a3",
+   "w": 174,
+   "d": 210,
+   "h": 100,
+   "needsBase": false,
+   "includesBase": true,
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-60602442",
@@ -953,7 +935,7 @@
    "d": 206,
    "h": 66,
    "needsBase": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-10492672",
@@ -969,7 +951,7 @@
    "h": 86,
    "needsBase": false,
    "includesBase": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-90160211",
@@ -983,7 +965,7 @@
    "w": 90,
    "d": 200,
    "h": 4,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-39481357",
@@ -997,7 +979,7 @@
    "w": 160,
    "d": 200,
    "h": 4,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-40450680",
@@ -1013,7 +995,7 @@
    "w": 160,
    "d": 200,
    "h": 24,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-40450618",
@@ -1029,21 +1011,7 @@
    "w": 160,
    "d": 200,
    "h": 20,
-   "checked": "2026-12-20"
-  },
-  {
-   "id": "hr-ik-20481710",
-   "slot": "mattress",
-   "store": "ikea",
-   "name": "ÅNNELAND Hibridni madrac, tvrdi/bijela, 160x200 cm",
-   "url": "https://www.ikea.com/hr/hr/p/anneland-hibridni-madrac-tvrdi-bijela-20481710/",
-   "price": 549,
-   "color": "bijela",
-   "hex": "#ffffff",
-   "w": 160,
-   "d": 200,
-   "h": 24,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-30450751",
@@ -1057,7 +1025,21 @@
    "w": 160,
    "d": 200,
    "h": 28,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "hr-ik-20481710",
+   "slot": "mattress",
+   "store": "ikea",
+   "name": "ÅNNELAND Hibridni madrac, tvrdi/bijela, 160x200 cm",
+   "url": "https://www.ikea.com/hr/hr/p/anneland-hibridni-madrac-tvrdi-bijela-20481710/",
+   "price": 549,
+   "color": "bijela",
+   "hex": "#ffffff",
+   "w": 160,
+   "d": 200,
+   "h": 24,
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-60481647",
@@ -1071,35 +1053,7 @@
    "w": 160,
    "d": 200,
    "h": 20,
-   "checked": "2026-12-20"
-  },
-  {
-   "id": "hr-ik-00441758",
-   "slot": "wardrobe",
-   "store": "ikea",
-   "name": "KLEPPSTAD Ormar s 3 vrata, bijela, 117x55x176 cm",
-   "url": "https://www.ikea.com/hr/hr/p/kleppstad-ormar-s-3-vrata-bijela-00441758/",
-   "price": 139,
-   "color": "bijela",
-   "hex": "#ffffff",
-   "w": 117,
-   "d": 55,
-   "h": 176,
-   "checked": "2026-12-20"
-  },
-  {
-   "id": "hr-ik-80437234",
-   "slot": "wardrobe",
-   "store": "ikea",
-   "name": "KLEPPSTAD Ormar+2 vrata, bijela, 79x55x176 cm",
-   "url": "https://www.ikea.com/hr/hr/p/kleppstad-ormar-2-vrata-bijela-80437234/",
-   "price": 99.99,
-   "color": "bijela",
-   "hex": "#ffffff",
-   "w": 79,
-   "d": 55,
-   "h": 176,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-40407922",
@@ -1113,7 +1067,21 @@
    "w": 117,
    "d": 50,
    "h": 190,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "hr-ik-80437234",
+   "slot": "wardrobe",
+   "store": "ikea",
+   "name": "KLEPPSTAD Ormar+2 vrata, bijela, 79x55x176 cm",
+   "url": "https://www.ikea.com/hr/hr/p/kleppstad-ormar-2-vrata-bijela-80437234/",
+   "price": 99.99,
+   "color": "bijela",
+   "hex": "#ffffff",
+   "w": 79,
+   "d": 55,
+   "h": 176,
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-90437238",
@@ -1127,7 +1095,7 @@
    "w": 117,
    "d": 55,
    "h": 176,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-79503017",
@@ -1141,7 +1109,7 @@
    "w": 100,
    "d": 60,
    "h": 201.2,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-29502647",
@@ -1155,7 +1123,21 @@
    "w": 150,
    "d": 66,
    "h": 236.4,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "hr-ik-80331973",
+   "slot": "wardrobe",
+   "store": "ikea",
+   "name": "VUKU Ormar, bijela, 74x51x149 cm",
+   "url": "https://www.ikea.com/hr/hr/p/vuku-ormar-bijela-80331973/",
+   "price": 12.99,
+   "color": "bijela",
+   "hex": "#ffffff",
+   "w": 74,
+   "d": 51,
+   "h": 149,
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-00576318",
@@ -1169,7 +1151,7 @@
    "w": 37,
    "d": 28,
    "h": 45,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-40627684",
@@ -1183,7 +1165,7 @@
    "w": 42,
    "d": 41,
    "h": 56,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-20561740",
@@ -1199,7 +1181,7 @@
    "w": 53,
    "d": 43,
    "h": 69,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-10234942",
@@ -1213,21 +1195,21 @@
    "w": 39,
    "d": 41,
    "h": 53,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
-   "id": "hr-ik-80593597",
+   "id": "hr-ik-20570221",
    "slot": "night",
    "store": "ikea",
-   "name": "RÅDMANSÖ Noćni ormarić, smeđa efekt oraha, 54x38x58 cm",
-   "url": "https://www.ikea.com/hr/hr/p/radmansoe-nocni-ormaric-smeda-efekt-oraha-80593597/",
-   "price": 74.9,
-   "color": "smeđa",
-   "hex": "#814820",
-   "w": 54,
-   "d": 38,
-   "h": 58,
-   "checked": "2026-12-20"
+   "name": "GRÅFJÄLLET Noćni ormarić, antracit, 45x36x59 cm",
+   "url": "https://www.ikea.com/hr/hr/p/grafjaellet-nocni-ormaric-antracit-20570221/",
+   "price": 34.99,
+   "color": "siva",
+   "hex": "#949494",
+   "w": 45,
+   "d": 36,
+   "h": 59,
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-20637132",
@@ -1240,7 +1222,7 @@
    "w": 66,
    "d": 66,
    "h": 52,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-30321373",
@@ -1252,19 +1234,19 @@
    "color": "žuta / bijela",
    "hex": "#ffdb00",
    "h": 55,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
-   "id": "hr-ik-80501258",
+   "id": "hr-ik-49385685",
    "slot": "lamps",
    "store": "ikea",
-   "name": "BLIDVÄDER Stolna lampa, krem keramička/bež, 50 cm",
-   "url": "https://www.ikea.com/hr/hr/p/blidvaeder-stolna-lampa-krem-keramicka-bez-80501258/",
-   "price": 39.99,
-   "color": "bež / bijela",
-   "hex": "#f4f3d7",
-   "h": 50,
-   "checked": "2026-12-20"
+   "name": "RINGSTA / SKAFTET Stolna lampa, bijela/mjed, 41 cm",
+   "url": "https://www.ikea.com/hr/hr/p/ringsta-skaftet-stolna-lampa-bijela-mjed-s49385685/",
+   "price": 15.99,
+   "color": "žuta / bijela",
+   "hex": "#ffdb00",
+   "h": 41,
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-60523765",
@@ -1278,7 +1260,7 @@
    "w": 59.5,
    "d": 57.2,
    "h": 85.5,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-70525467",
@@ -1292,23 +1274,7 @@
    "w": 59.5,
    "d": 62.8,
    "h": 85.5,
-   "checked": "2026-12-20"
-  },
-  {
-   "id": "hr-ik-50587692",
-   "slot": "hall",
-   "store": "ikea",
-   "name": "GULLABERG Element za obuću, 2 odjeljka, bijela, 88x30x122 cm",
-   "url": "https://www.ikea.com/hr/hr/p/gullaberg-element-za-obucu-2-odjeljka-bijela-50587692/",
-   "price": 99.99,
-   "color": "bijela",
-   "hex": "#ffffff",
-   "regular": 129,
-   "until": "2027-03-03",
-   "w": 88,
-   "d": 30,
-   "h": 122,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-00397307",
@@ -1322,21 +1288,7 @@
    "w": 52,
    "d": 18,
    "h": 39,
-   "checked": "2026-12-20"
-  },
-  {
-   "id": "hr-ik-50530262",
-   "slot": "hall",
-   "store": "ikea",
-   "name": "STÄLL Element za obuću, 3 odjeljka, bijela, 79x29x148 cm",
-   "url": "https://www.ikea.com/hr/hr/p/staell-element-za-obucu-3-odjeljka-bijela-50530262/",
-   "price": 139,
-   "color": "bijela",
-   "hex": "#ffffff",
-   "w": 79,
-   "d": 29,
-   "h": 148,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-10530259",
@@ -1350,7 +1302,37 @@
    "w": 49,
    "d": 28,
    "h": 135,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "hr-ik-60530266",
+   "slot": "hall",
+   "store": "ikea",
+   "name": "STÄLL Element za obuću, 4 odjeljka, bijela, 96x17x90 cm",
+   "url": "https://www.ikea.com/hr/hr/p/staell-element-za-obucu-4-odjeljka-bijela-60530266/",
+   "price": 89.99,
+   "color": "bijela",
+   "hex": "#ffffff",
+   "regular": 109,
+   "until": "2026-12-31",
+   "w": 96,
+   "d": 17,
+   "h": 90,
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "hr-ik-80480393",
+   "slot": "hall",
+   "store": "ikea",
+   "name": "BRUSALI Element za obuću, 3 odjeljka, bijela, 61x30x130 cm",
+   "url": "https://www.ikea.com/hr/hr/p/brusali-element-za-obucu-3-odjeljka-bijela-80480393/",
+   "price": 79.99,
+   "color": "bijela",
+   "hex": "#ffffff",
+   "w": 61,
+   "d": 30,
+   "h": 130,
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-70238541",
@@ -1363,7 +1345,7 @@
    "hex": "#ffffff",
    "w": 43,
    "h": 1.2,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-60291708",
@@ -1377,7 +1359,7 @@
    "w": 19,
    "d": 7,
    "h": 78,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-10415594",
@@ -1390,7 +1372,7 @@
    "hex": "#ffffff",
    "w": 63,
    "h": 169,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-69898415",
@@ -1401,7 +1383,7 @@
    "price": 59.99,
    "color": "smeđa / crna",
    "hex": "#814820",
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-89575363",
@@ -1411,7 +1393,7 @@
    "url": "https://www.ikea.com/hr/hr/p/laeckoe-stol-i-2-stolice-vanjski-siva-kuddarna-svijetlosivo-bez-s89575363/",
    "price": 101.99,
    "color": "siva/Kuddarna svijetlosivo-bež",
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-59634665",
@@ -1421,21 +1403,7 @@
    "url": "https://www.ikea.com/hr/hr/p/laeckoe-vassholmen-stol-i-2-stolice-vanjski-siva-crna-bijela-s59634665/",
    "price": 189.99,
    "color": "siva crna/bijela",
-   "checked": "2026-12-20"
-  },
-  {
-   "id": "hr-ik-40602565",
-   "slot": "curtains",
-   "store": "ikea",
-   "name": "MÄSTERROT Zavjese, 1 par, bež/bijela točkasti uzorak/s gornjom trakom, 145x300 cm",
-   "url": "https://www.ikea.com/hr/hr/p/maesterrot-zavjese-1-par-bez-bijela-tockasti-uzorak-s-gornjom-trakom-00602567/",
-   "price": 17.99,
-   "color": "bež/bijela točkasti uzorak/s gornjom trakom",
-   "w": 145,
-   "d": 2,
-   "h": 300,
-   "pack": 2,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-90594855",
@@ -1450,7 +1418,7 @@
    "d": 2,
    "h": 300,
    "pack": 2,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-40597173",
@@ -1465,7 +1433,7 @@
    "d": 2,
    "h": 300,
    "pack": 2,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-60491038",
@@ -1480,7 +1448,21 @@
    "d": 2,
    "h": 300,
    "pack": 2,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "hr-ik-50641514",
+   "slot": "curtains",
+   "store": "ikea",
+   "name": "ROSENMANDEL Zavjese za zamračivanje,1par, tamno siva/s gornjom trakom, 135x300 cm",
+   "url": "https://www.ikea.com/hr/hr/p/rosenmandel-zavjese-za-zamracivanje-1par-tamno-siva-s-gornjom-trakom-50641514/",
+   "price": 27.99,
+   "color": "tamno siva/s gornjom trakom",
+   "w": 135,
+   "d": 2,
+   "h": 300,
+   "pack": 2,
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-89634089",
@@ -1491,7 +1473,7 @@
    "price": 17.99,
    "color": "sa zidnim/stropnim nosačima/sa završecima crna",
    "w": 385,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-09634074",
@@ -1502,7 +1484,7 @@
    "price": 14.98,
    "color": "sa zidnim/stropnim nosačima/sa završecima bijela",
    "w": 385,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-79634061",
@@ -1513,19 +1495,7 @@
    "price": 7.49,
    "color": "sa zidnim/stropnim nosačima/sa završecima bijela",
    "w": 120,
-   "checked": "2026-12-20"
-  },
-  {
-   "id": "hr-ik-79626914",
-   "slot": "pendant",
-   "store": "ikea",
-   "name": "KVÄLLSDOPP / SKAFTET Visilica, mjedeno, 52 cm",
-   "url": "https://www.ikea.com/hr/hr/p/kvaellsdopp-skaftet-visilica-mjedeno-s79626914/",
-   "price": 27.98,
-   "color": "žuta",
-   "hex": "#ffdb00",
-   "w": 52,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-70311697",
@@ -1538,7 +1508,31 @@
    "hex": "#f4f3d7",
    "w": 50,
    "h": 54,
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "hr-ik-00594341",
+   "slot": "pendant",
+   "store": "ikea",
+   "name": "NARRKOLV Visilica, ratan, 56 cm",
+   "url": "https://www.ikea.com/hr/hr/p/narrkolv-visilica-ratan-00594341/",
+   "price": 49.99,
+   "color": "bež",
+   "hex": "#f4f3d7",
+   "h": 14,
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "hr-ik-79626914",
+   "slot": "pendant",
+   "store": "ikea",
+   "name": "KVÄLLSDOPP / SKAFTET Visilica, mjedeno, 52 cm",
+   "url": "https://www.ikea.com/hr/hr/p/kvaellsdopp-skaftet-visilica-mjedeno-s79626914/",
+   "price": 27.98,
+   "color": "žuta",
+   "hex": "#ffdb00",
+   "w": 52,
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-ik-20450520",
@@ -1549,18 +1543,7 @@
    "price": 29.99,
    "color": "bijela",
    "hex": "#ffffff",
-   "checked": "2026-12-20"
-  },
-  {
-   "id": "hr-ik-90582758",
-   "slot": "pendant",
-   "store": "ikea",
-   "name": "RÖDFLIK Visilica, sivo-zelena",
-   "url": "https://www.ikea.com/hr/hr/p/roedflik-visilica-sivo-zelena-90582758/",
-   "price": 29.99,
-   "color": "siva / zelena",
-   "hex": "#949494",
-   "checked": "2026-12-20"
+   "checked": "2026-12-21"
   },
   {
    "id": "hr-chip-43e7s",
