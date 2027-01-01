@@ -22,8 +22,8 @@
     "@anthropic-ai/sdk": "^1.14.0",
     "lz-string": "^1.5.0",
     "oidn-webgpu": "^0.6.1",
-    "three": "^0.187.0",
-    "three-gpu-pathtracer": "^0.0.28",
+    "three": "^0.188.0",
+    "three-gpu-pathtracer": "^0.0.31",
     "three-mesh-bvh": "^0.10.0"
   },
   "devDependencies": {
@@ -31,7 +31,7 @@
     "@biomejs/biome": "2.6.9",
     "@playwright/test": "^1.65.1",
     "@types/node": "^26.6.11",
-    "@types/three": "^0.187.0",
+    "@types/three": "^0.188.0",
     "jsdom": "^31.0.1",
     "typescript": "^7.0.2",
     "vite": "^8.4.0",
