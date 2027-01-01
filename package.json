@@ -21,7 +21,7 @@
   "dependencies": {
     "@anthropic-ai/sdk": "^1.14.0",
     "lz-string": "^1.5.0",
-    "oidn-webgpu": "^0.6.1",
+    "oidn-webgpu": "^0.7.1",
     "three": "^0.187.0",
     "three-gpu-pathtracer": "^0.0.28",
     "three-mesh-bvh": "^0.10.0"
